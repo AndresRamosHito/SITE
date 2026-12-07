@@ -4,7 +4,7 @@
   <url><loc>https://www.orchidarc.org/expeditions</loc></url>
   <url><loc>https://www.orchidarc.org/about</loc></url>
   <url><loc>https://www.orchidarc.org/reserve</loc></url>
-  <url><loc>https://www.orchidarc.org/films</loc></url>
+  <url><loc>https://www.orchidarc.org/films</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.orchidarc.org/gallery</loc></url>
   <url><loc>https://www.orchidarc.org/herbarium</loc></url>
   <url><loc>https://www.orchidarc.org/research</loc></url>
@@ -13,7 +13,7 @@
   <url><loc>https://www.orchidarc.org/store</loc></url>
   <url><loc>https://www.orchidarc.org/socials</loc></url>
   <url><loc>https://www.orchidarc.org/mexico-tours</loc></url>
-  <url><loc>https://www.orchidarc.org/orchids-of-mexico</loc></url>
+  <url><loc>https://www.orchidarc.org/orchids-of-mexico</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.orchidarc.org/lepanthes</loc></url>
   <url><loc>https://www.orchidarc.org/lcdp</loc></url>
   <url><loc>https://www.orchidarc.org/lcdp-en</loc></url>
@@ -51,3 +51,4 @@
   <url><loc>https://www.orchidarc.org/support/</loc></url>
   <url><loc>https://www.orchidarc.org/terms/</loc></url>
 </urlset>
+
