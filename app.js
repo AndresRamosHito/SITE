@@ -8,7 +8,7 @@
     const slug = window.location.pathname.split('/').pop() || 'index';
     const page = slug.includes('.') ? slug : slug + '.html';
     const links = document.getElementById('navlinks');
-    if (links && !links.querySelector('a[href="expeditions.html"], a[href="/expeditions.html"]')) {
+    if (links && !links.querySelector('a[href="expeditions.html"], a[href="/expeditions.html"], a[href="expediciones.html"], a[href="/expediciones.html"]')) {
       const a = document.createElement('a');
       a.href = page === 'index.html' ? 'expeditions.html' : '/expeditions.html';
       a.textContent = 'Expeditions';
