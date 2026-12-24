@@ -1,0 +1,11 @@
+.git
+.gitignore
+.assetsignore
+node_modules
+wrangler.jsonc
+Claude outputs
+tools
+build.py
+download_images.py
+README.md
+ROUTES_FIX_README.md
