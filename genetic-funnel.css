@@ -13,3 +13,38 @@
 .chart-legend{font-size:15px!important}.chart-panel .chart-footnote{font:400 14.5px/1.5 Assistant,"Segoe UI",sans-serif!important}
 @media(max-width:520px){.gf-set{grid-template-columns:repeat(5,1fr);padding-inline:16px}.gf-set span{grid-column:1/-1}.funnel-plate #gf-read{padding-inline:18px}.funnel-plate figcaption{padding-inline:18px!important}}
 .gf-words text{font-family:Cambria,Georgia,"Times New Roman",serif!important}
+/* When does one father matter? Dark Academia plate */
+.sb{margin:34px 0 10px;padding:38px 40px 34px;border:2px solid #E2B54A;outline:1px solid #E2B54A;outline-offset:-10px;background:radial-gradient(ellipse at 50% 20%,#3D1638 0,#2A0C26 48%,#1C0619 88%);color:#fff;font:400 17px/1.5 Assistant,"Segoe UI",sans-serif}
+.sb button{appearance:none;min-height:44px;padding:9px 18px;border:1px solid #E2B54A;border-radius:999px;background:transparent;color:#fff;font:700 16px/1.1 Assistant,"Segoe UI",sans-serif;cursor:pointer}
+.sb button:hover{background:#3D1638}.sb button[aria-pressed=true]{background:#E2B54A;color:#1C0619}.sb button:focus-visible,.sb input:focus-visible{outline:3px solid #FF5FAE;outline-offset:3px}
+.sb__pre{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.sb__fields{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:26px 0 6px}.sb figure{margin:0}.sb figcaption{font:700 20px/1.25 Cambria,Georgia,serif!important;color:#fff!important;text-align:center;margin-bottom:12px;letter-spacing:0!important}.sb__fields svg{display:block;width:100%;height:auto;aspect-ratio:1.12}
+.sb__none{font:italic 21px Georgia,serif;fill:#F6E9D2}
+.paternity-article .sb p{color:#D9C8D6;font-size:15.5px;line-height:1.5}.paternity-article .sb .sb__key{max-width:74ch;margin:4px auto 0;text-align:center}
+.paternity-article .sb .sb__say{max-width:44ch;min-height:4.1em;margin:22px auto 26px;color:#fff;font:700 21px/1.36 Cambria,Georgia,serif;text-align:center}
+.sb__low{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;padding-top:28px;border-top:1px solid rgba(226,181,74,.6)}
+.sb__row{margin-bottom:22px}.sb__row>span:first-child,.sb__row label{display:block;margin-bottom:10px;font:700 17px/1.3 Assistant,"Segoe UI",sans-serif;color:#F6E9D2}.sb__row>div{display:flex;flex-wrap:wrap;gap:8px}.sb__row output{float:right;font:700 20px/1 Cambria,Georgia,serif;color:#fff}
+.sb input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:0;background:none;cursor:pointer;--p:100%}
+.sb input::-webkit-slider-runnable-track{height:6px;border:1px solid #E2B54A;background:linear-gradient(90deg,#E2B54A var(--p),transparent var(--p))}.sb input::-moz-range-track{height:4px;border:1px solid #E2B54A;background:linear-gradient(90deg,#E2B54A var(--p),transparent var(--p))}
+.sb input::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border:0;background:#fff;clip-path:polygon(50% 0,64.6% 14.6%,85.4% 14.6%,85.4% 35.4%,100% 50%,85.4% 64.6%,85.4% 85.4%,64.6% 85.4%,50% 100%,35.4% 85.4%,14.6% 85.4%,14.6% 64.6%,0 50%,14.6% 35.4%,14.6% 14.6%,35.4% 14.6%)}
+.sb input::-moz-range-thumb{width:28px;height:28px;border:0;border-radius:0;background:#fff;clip-path:polygon(50% 0,64.6% 14.6%,85.4% 14.6%,85.4% 35.4%,100% 50%,85.4% 64.6%,85.4% 85.4%,64.6% 85.4%,50% 100%,35.4% 85.4%,14.6% 85.4%,14.6% 64.6%,0 50%,14.6% 35.4%,14.6% 14.6%,35.4% 14.6%)}
+.sb__ends{display:flex;justify-content:space-between;color:#D9C8D6;font-size:15px}.sb__ends i{font-style:normal}
+.sb__out{margin:0;border-top:1px solid rgba(226,181,74,.6)}.sb__out>div{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(226,181,74,.3)}.sb__out dt{color:#F6E9D2;font-size:16px;line-height:1.35}.sb__out dd{margin:0;text-align:right}.sb__out b{display:block;font:700 1.55rem/1.1 Cambria,Georgia,serif;color:#fff}.sb__out small{display:block;margin-top:3px;font-size:14.5px;color:#D9C8D6}
+.sb__chart svg{display:block;width:100%}.sb__t{font:400 14.5px Assistant,"Segoe UI",sans-serif;fill:#D9C8D6}.sb__pt{cursor:pointer}
+.paternity-article .sb .sb__foot{margin:22px 0 0;max-width:none;font-size:15px}
+/* page additions, December 2026 */
+.pack-note{display:grid;grid-template-columns:1fr 1.5fr;gap:18px 44px;margin-top:34px;padding-top:28px;border-top:1px solid #9A7420}.pack-note h3{margin:0}.paternity-article .pack-note p{margin:0 0 14px}
+.predict{margin:26px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 44px}.predict li{padding:20px 0;border-top:1px solid #9A7420;margin:0}.predict strong{display:block;margin-bottom:6px;font:700 1.35rem/1.2 Cambria,Georgia,serif;color:#1C0619}
+.mother-dot{background:none!important;border-top:3px dashed #5B4A58;height:0!important;width:22px;display:inline-block}
+.manuscript-citation strong{font-size:1.15em}
+@media(max-width:900px){.sb__low{grid-template-columns:1fr;gap:30px}}
+@media(max-width:820px){.pack-note,.predict{grid-template-columns:1fr}}
+@media(max-width:520px){.sb{margin-inline:-8px;padding:28px 18px 26px}.sb__pre{display:grid;justify-content:stretch}.sb__fields{gap:10px}.sb figcaption{font-size:16.5px!important}.paternity-article .sb .sb__say{font-size:19px;min-height:6.8em}.sb button{padding:9px 14px}}
+.bar{text-decoration:overline;text-decoration-thickness:1px;text-underline-offset:0}
+.predict-h{margin:44px 0 0!important}
+.result-row small,#reduction-ci,.chart-top .mini-label,.explore-bottom,.funnel-result .mini-label,.paired-stats span,.share-math .mini-label,.range-ends,.explore-controls label{font-size:15px!important;font-weight:400!important;letter-spacing:0!important;line-height:1.5!important}
+.explore-controls label{font-weight:700!important}.result-summary .eyebrow{font-size:.68rem!important}
+.metric-tabs button,.share-buttons button{font-size:15px!important;min-height:44px}.paternity-article .small-note{font-size:15px!important;line-height:1.5!important}
+.mechanism-section .eyebrow,.mechanism-section .decomposition span{color:#E9D3B0!important}.mechanism-section .decomposition span{font-size:15px!important}
+.paternity-hero .hero-status,.data-details summary,.story-links,.text-link,.quiet-link{font-size:15px!important}
+@media(max-width:820px){.paternity-article{overflow-wrap:break-word}}

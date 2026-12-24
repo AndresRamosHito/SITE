@@ -5,7 +5,7 @@
 'use strict';
 var svg=document.getElementById('hero-funnel');if(!svg)return;
 var NS='http://www.w3.org/2000/svg',calm=matchMedia('(prefers-reduced-motion:reduce)').matches,N=40;
-var ROWS=[{f:2.5,n:1,s:21.1,g:42},{f:5,n:2,s:35.5,g:61},{f:10,n:4,s:53.7,g:77.6},{f:25,n:10,s:74.8,g:91.8},{f:50,n:20,s:87.5,g:96.5}];
+var ROWS=[{f:2.5,n:1,s:21.3,g:42.4},{f:5,n:2,s:35.5,g:60.6},{f:10,n:4,s:53.1,g:76.8},{f:25,n:10,s:75.6,g:91.7},{f:50,n:20,s:88.1,g:97.9}];
 var GLASS=['#FF5FAE','#FFC72C','#5FE0D2','#9DB8FF','#FF8A4C','#C9A2FF','#B7E063','#FF6B78','#F2A7D0','#E0B25A','#2FB7A8','#6E93FF','#D9632A','#9A63E6','#86B738','#D6334A','#FFD9EA','#FFE79A','#B4F2EA','#D3DEFF'];
 /* the order in which flowers succeed; each larger set contains the smaller ones */
 var ORDER=[23,9,33,16,4,37,28,13,20,1,35,7,26,18,31,11,39,2,22,15,5,30,10,24,36,0,19,27,12,34,8,21,38,3,29,14,32,6,25,17];

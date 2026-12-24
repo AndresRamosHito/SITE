@@ -85,7 +85,7 @@ body.rec #storyhead,body.rec #bar,body.rec #frame-kind{display:none}body.rec #st
       <button id="caps" aria-pressed="true">Captions</button>
     </div>
   </div>
-</div><aside id="presenter-notes" hidden><span class="note-label">Presenter reference · N to close</span><h2 id="note-title"></h2><p class="note-caveat" id="note-caveat"></p><ol id="transcript"></ol><span class="note-label">Key terms</span><div class="glossary"><span>Paternity</span><span lang="ja">父性</span><span>Genetic drift</span><span lang="ja">遺伝的浮動</span><span>Effective population size</span><span lang="ja">有効集団サイズ</span><span>Recruitment</span><span lang="ja">新規個体の加入</span><span>Pollinium</span><span lang="ja">花粉塊</span><span>Fruit set</span><span lang="ja">結実率</span></div><p>Based on the October 2026 manuscript by Andres E. Ramos R., Tatiana Arias and Tetsuo Yamaguchi. This presentation is a conceptual guide. The miniature population is a teaching illustration; reported results come from the manuscript's 100-replicate experiments.</p><section class="presenter-summary" aria-labelledby="story-about-heading">
+</div><aside id="presenter-notes" hidden><span class="note-label">Presenter reference · N to close</span><h2 id="note-title"></h2><p class="note-caveat" id="note-caveat"></p><ol id="transcript"></ol><span class="note-label">Key terms</span><div class="glossary"><span>Paternity</span><span lang="ja">父性</span><span>Genetic drift</span><span lang="ja">遺伝的浮動</span><span>Effective population size</span><span lang="ja">有効集団サイズ</span><span>Recruitment</span><span lang="ja">新規個体の加入</span><span>Pollinium</span><span lang="ja">花粉塊</span><span>Fruit set</span><span lang="ja">結実率</span></div><p>Based on the December 2026 manuscript by Andres E. Ramos R., Tatiana Arias and Tetsuo Yamaguchi. This presentation is a conceptual guide. The miniature population is a teaching illustration; reported results come from the manuscript's 100-replicate experiments.</p><section class="presenter-summary" aria-labelledby="story-about-heading">
 <h2 id="story-about-heading">How to read this visual story</h2>
 <p>This animation explains how orchid pollinaria can concentrate paternity within a fruit and how differences in paternal contributions can affect the genetic composition of future generations. It begins with flower and pollinator interactions, follows pollen transfer and fertilisation, and then moves from individual capsules to populations of adults. The same capsule can contain many seeds without necessarily having many fathers. Conversely, genetic diversity within a population depends on contributions from multiple maternal and paternal lineages across fruits and generations.</p>
 <p>The small populations shown in the animation are illustrative. They are not field observations or estimates of the numbers of orchids at a particular site. The accompanying manuscript uses stochastic, individual-based simulations to explore how paternity, flowering opportunity and recruitment influence genetic outcomes. Numerical results should be interpreted in the context of those specified models, rather than treated as universal values for orchid species. Use the chapter controls and captions to distinguish the schematic demonstration from the reported experiments.</p>
@@ -95,7 +95,7 @@ body.rec #storyhead,body.rec #bar,body.rec #frame-kind{display:none}body.rec #st
 "use strict";
 /* =====================================================================
    Pollinaria and paternity: a visual story of the orchid paternity model.
-   Version 3 (October 2026): reconciled with the final manuscript and
+   Version 4 (December 2026): reconciled with the 23 December manuscript and
    Supporting Information, "Orchid paternity: pollinaria, single-sire fruits
    and pollination-dependent genetic funnels".
    Every frame is a pure function of time t, so the timeline
@@ -905,7 +905,7 @@ chapter("How many seeds per fruit?",31,[
   [8.2,"An orchid capsule holds thousands to millions of dust-like seeds, all fertilised by pollen delivered in very few deposits."],
   [12,"In the model, the four orchid regimes share one nominal seed number, a million, so that only paternity differs. The milkweed comparison uses 120."],
   [17.4,"Seed number decides whether a population persists, not how deep the funnel is. At 12% fruit set, no population persisted with 250,000 seeds per capsule or fewer; all did with 500,000 or more."],
-  [25,"Above that threshold, male skew did not change with seed number. What shapes the funnel is how many fruits recruit, not how many seeds each one holds."]],
+  [25,"Above that threshold, male skew did not change with seed number. Among many-seeded fruits, what shapes the funnel is how many fruits recruit, not how many seeds each one holds."]],
 function(t){
   closeupBg();
   const x0=560,x1=1330,lo=1,hi=7,X=v=>lerp(x0,x1,(Math.log10(v)-lo)/(hi-lo));
@@ -1076,7 +1076,7 @@ chapter("Dust seeds and fungi",22,[
   [4.6,"An orchid seed has almost no food reserve. It can only germinate with a compatible mycorrhizal fungus in the soil."],
   [8,"In the model, each capsule's seeds share one fate: half the capsules recruit nothing, the rest recruit together."],
   [11,"Where it works, seedlings establish. Each carries one maternal and one paternal allele."],
-  [15.2,"This is the extreme case of shared fate. With independent seeds, the effect of single sires halves at 25% fruit set but stays large at low fruit set."]],
+  [15.2,"This is the extreme case of shared fate. With independent seeds, the effect of single sires nearly halves at 25% fruit set but stays large at low fruit set."]],
 function(t){
   background(t);const sp=eseg(t,0.2,1.2),mk8=eseg(t,7.6,8.4);
   for(let i=0;i<8;i++)plant(PX(i),1,meadowFruit(i,99,{split:sp,mark:mk8,grey:t>7.6}));
@@ -1208,11 +1208,11 @@ function(t){
     fade(eseg(t,27,27.8),()=>text("predicted; the simulations gave 5.67 and 4.49, within about 1%",800,616,16,INK2,"center",700));});
 });
 
-/* ---------- few fruits, few fathers (final manuscript: pollination opportunity, Table 3) ---------- */
+/* ---------- few fruits, few fathers (manuscript: pollination opportunity, Table 4) ---------- */
 /* illustration: the same 24 seedlings from 12 capsules or from 3, coloured by father */
 const FN={sm:[0,1,2,3,4,5,7,1,3,5,0,2].map(f=>[f,f]),mm:[[0,4],[1,1],[2,7],[3,0],[4,4],[5,2],[7,5],[1,3],[3,3],[5,7],[0,2],[2,1]],
   sf:[2,5,0].map(f=>Array(8).fill(f)),mf:[[2,2,2,4,4,2,7,2],[5,5,3,5,7,3,5,5],[0,0,7,0,4,0,0,3]]};
-const T3F=[0.5,0.25,0.1,0.05,0.025],T3R=["0.95","1.91","4.78","9.63","19.4"],T3S=[87.5,74.8,53.7,35.5,21.1],T3G=[96.5,91.8,77.6,61.0,42.0];
+const T3F=[0.5,0.25,0.1,0.05,0.025],T3R=["0.95","1.91","4.78","9.63","19.4"],T3S=[88.1,75.6,53.1,35.5,21.3],T3G=[97.9,91.7,76.8,60.6,42.4];
 function fnCell(cx,cy,caps,colour,a,hl){
   fade(a,()=>{rrect(cx-280,cy-112,560,224,16);ctx.fillStyle=hl>0?`rgba(255,255,255,${0.10+0.08*hl})`:"rgba(255,255,255,0.08)";ctx.fill();
     if(hl>0){ctx.strokeStyle=`rgba(242,182,50,${hl})`;ctx.lineWidth=3;ctx.stroke();}
@@ -1228,8 +1228,8 @@ chapter("Few fruits, few fathers",58,[
   [4.5,"Orchids often set few fruits, because pollinators are scarce or deceived. Here the same 24 seedlings come from many capsules, then from only a few."],
   [11,"With few capsules, each sends many siblings into the next generation. With single sires, few capsules means few fathers."],
   [17,"Mixed paternity spreads each capsule's siblings over several fathers, and so buffers the loss of fruits."],
-  [22.6,"In the model, as fruit set fell from 50% to 2.5%, the effective number of fathers fell from 87.5 to 21.1 with single sires, but only from 96.5 to 42.0 with granular pollen."],
-  [30.4,"The loss due to single paternity rose from 9% to 50%. At fruit set like the 3.8% recorded for Phalaenopsis pulcherrima, it was 42 to 50%."],
+  [22.6,"In the model, as fruit set fell from 50% to 2.5%, the effective number of fathers fell from 88.1 to 21.3 with single sires, but only from 97.9 to 42.4 with granular pollen."],
+  [30.4,"The loss due to single paternity rose from 10% to 50%. At fruit set like the 3.8% recorded for Phalaenopsis pulcherrima, it was 42 to 50%."],
   [37.4,"Strictly, what sets the funnel is sibship size: how many offspring each successful capsule sends on. In orchids, low fruit set is the main route to large sibships."],
   [44.4,"This holds while space, not seed, limits recruitment. If pollination failure pushes recruitment below replacement, the population declines: the constraint is demographic before it is genetic."],
   [51.4,"This is the genetic funnel: few recruiting fruits concentrate each generation on few effective fathers, so pollinator limitation becomes a genetic constraint too."]],
@@ -1248,11 +1248,11 @@ function(t){
     lab(C1,R1,FN.sm,eseg(t,3.6,4.4));lab(C2,R1,FN.mm,eseg(t,3.6,4.4));lab(C1,R2,FN.sf,eseg(t,12.6,13.4));lab(C2,R2,FN.mf,eseg(t,18.6,19.4));
     fade(eseg(t,2.6,3.4),()=>text("each dot is a seedling, coloured by its father (illustration)",C1+300,692,17,"rgba(255,255,255,0.8)","center",700));
   });
-  /* model results: Table 3 */
+  /* model results: Table 4 */
   fade(out,()=>{
     card(150,64,1300,622,20);
     text("effective number of fathers, by fruit set",800,104,28,C.ink,"center",800);
-    text("500-plant model populations at generation 50; fixed expected potential recruitment at every fruit set",800,136,17,INK2,"center",700);
+    text("500-plant model populations over generations 10 to 50; fixed expected potential recruitment at every fruit set",800,136,17,INK2,"center",700);
     const L0=Math.log10(0.5),L1=Math.log10(0.025),X=f=>lerp(432,1240,(Math.log10(f)-L0)/(L1-L0)),Y=v=>lerp(560,200,v/100);
     ctx.lineWidth=1;[0,25,50,75,100].forEach(v=>{ctx.strokeStyle=v?"rgba(0,0,0,0.08)":"rgba(0,0,0,0.3)";ctx.beginPath();ctx.moveTo(380,Y(v));ctx.lineTo(1260,Y(v));ctx.stroke();text(String(v),366,Y(v),15,INK2,"right",700);});
     T3F.forEach((f,i)=>{text(`${+(f*100).toFixed(1)}%`,X(f),588,17,C.ink,"center",800);text(T3R[i],X(f),614,15,INK2,"center",700);});
@@ -1265,15 +1265,45 @@ function(t){
     const u=eseg(t,23.2,27.2);draw(T3G,BLUE,u);draw(T3S,PINK,u);
     fade(eseg(t,23.4,24.2),()=>{ctx.lineWidth=4;ctx.strokeStyle=PINK;ctx.beginPath();ctx.moveTo(430,488);ctx.lineTo(460,488);ctx.stroke();text("one sire per capsule",470,488,17,C.ink,"left",800);
       ctx.strokeStyle=BLUE;ctx.beginPath();ctx.moveTo(430,516);ctx.lineTo(460,516);ctx.stroke();text("granular pollen",470,516,17,C.ink,"left",800);});
-    fade(eseg(t,27,27.8),()=>{text("96.5",X(0.5)+12,Y(96.5)-17,17,BLUE,"left",800);text("87.5",X(0.5)+12,Y(87.5)+27,17,PINK,"left",800);
-      text("42.0",X(0.025)+26,Y(42),18,BLUE,"left",800);text("21.1",X(0.025)+26,Y(21.1),18,PINK,"left",800);});
+    fade(eseg(t,27,27.8),()=>{text("97.9",X(0.5)+12,Y(97.9)-17,17,BLUE,"left",800);text("88.1",X(0.5)+12,Y(88.1)+27,17,PINK,"left",800);
+      text("42.4",X(0.025)+26,Y(42.4),18,BLUE,"left",800);text("21.3",X(0.025)+26,Y(21.3),18,PINK,"left",800);});
     const br=(f,a,b,lab,al,side)=>fade(al,()=>{const x=side<0?X(f)-14:X(f)+74,d=side<0?6:-6;ctx.strokeStyle=C.ink;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(x+d,Y(a));ctx.lineTo(x,Y(a));ctx.lineTo(x,Y(b));ctx.lineTo(x+d,Y(b));ctx.stroke();text(lab,side<0?x-10:x+10,(Y(a)+Y(b))/2,20,C.ink,side<0?"right":"left",800);});
-    br(0.5,96.5,87.5,"−9%",eseg(t,30.6,31.4),-1);br(0.025,42,21.1,"−50%",eseg(t,31.2,32),1);
+    br(0.5,97.9,88.1,"−10%",eseg(t,30.6,31.4),-1);br(0.025,42.4,21.3,"−50%",eseg(t,31.2,32),1);
     fade(eseg(t,33.4,34.2),()=>{const x=X(0.038);ctx.strokeStyle="rgba(0,0,0,0.45)";ctx.lineWidth=1.5;ctx.setLineDash([5,5]);ctx.beginPath();ctx.moveTo(x,Y(100));ctx.lineTo(x,Y(0));ctx.stroke();ctx.setLineDash([]);
       text("Phalaenopsis pulcherrima",x-10,Y(97),16,C.ink,"right",800,true);text("natural fruit set 3.8%",x-10,Y(97)+22,15,INK2,"right",700);});
     fade(eseg(t,37.6,38.4)*(1-eseg(t,50.8,51.4)),()=>{rrect(160,598,1110,30,10);ctx.strokeStyle=C.gold;ctx.lineWidth=3;ctx.stroke();});
-    fade(eseg(t,51.6,52.4),()=>{circ(X(0.025),Y(21.1),15,null,C.gold,4);});
+    fade(eseg(t,51.6,52.4),()=>{circ(X(0.025),Y(21.3),15,null,C.gold,4);});
   });
+});
+
+/* ---------- one seed, one father (manuscript: Figure 1C and Figure 6) ---------- */
+const ONE3=[{h:"One capsule, one father",k:"3",p:"1",r:"3",c:[2,2,2,2]},{h:"One capsule, four fathers",k:"3",p:"0.25",r:"0.75",c:[2,0,5,7]},{h:"Four fruits, one seed each",k:"0",p:"1",r:"0",c:[2,0,5,7],one:true}];
+const ONECOL=[PINK,"#D9A21B","#0B7A70",BLUE];
+function onePlant(x,y,col,s){ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(0,16);ctx.bezierCurveTo(-6,5,-24,3,-24,-14);ctx.bezierCurveTo(-10,-14,-2,0,0,16);ctx.moveTo(0,16);ctx.bezierCurveTo(6,5,24,3,24,-14);ctx.bezierCurveTo(10,-14,2,0,0,16);ctx.moveTo(0,16);ctx.bezierCurveTo(-9,0,-7,-20,0,-30);ctx.bezierCurveTo(7,-20,9,0,0,16);ctx.fill();ctx.restore();}
+chapter("One seed, one father",38,[
+  [0,"Does one father per fruit always make a funnel? Compare three ways to raise four new plants."],
+  [5.5,"One capsule with one father sends on four siblings. All four share that father."],
+  [11,"One capsule with four fathers also sends on four siblings, but their ancestry is spread out."],
+  [16.5,"Now four fruits with one seed each. Every fruit has a single father, yet the four plants have four fathers."],
+  [23,"Avocado and mango usually carry one seed. One seed cannot send on two siblings, so in the model single paternity then had no detectable effect."],
+  [31,"From one seed per fruit to a million, the effect followed one number: how many siblings recruit together."]],
+function(t){
+  closeupBg();
+  ONE3.forEach((q,i)=>{const t0=[5.2,10.7,16.2][i],cx=330+i*470;
+    fade(eseg(t,0.4+i*0.5,1.2+i*0.5),()=>{card(cx-215,64,430,622,20);text(q.h,cx,108,24,C.ink,"center",800);
+      ctx.strokeStyle="#8A6A3B";ctx.lineWidth=3;ctx.fillStyle="#EFE3C8";
+      if(q.one)for(let j=0;j<4;j++){ell(cx-135+j*90,215,34,48,0,"#EFE3C8","#8A6A3B",3);}
+      else{ell(cx,215,168,72,0,"#EFE3C8","#8A6A3B",3);}});
+    fade(eseg(t,t0,t0+0.8),()=>{
+      if(q.one)for(let j=0;j<4;j++)circ(cx-135+j*90,215,15,ONECOL[j]);
+      else{const R=mk(41);for(let r=0;r<5;r++)for(let k=0;k<13;k++){const x=cx-138+k*23,y=171+r*22;if(Math.hypot((x-cx)/152,(y-215)/60)<1)circ(x,y,6.2,i===0?ONECOL[0]:ONECOL[Math.floor(R()*4)]);}}});
+    fade(eseg(t,t0+0.9,t0+1.7),()=>{ctx.strokeStyle="rgba(0,0,0,0.45)";ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(cx,302);ctx.lineTo(cx,344);ctx.moveTo(cx-9,335);ctx.lineTo(cx,346);ctx.lineTo(cx+9,335);ctx.stroke();
+      for(let j=0;j<4;j++)onePlant(cx-135+j*90,406,ONECOL[i===0?0:j],1.15);});
+    fade(eseg(t,t0+2,t0+2.8),()=>{text("siblings beside each plant",cx-180,488,18,INK2,"left",700);text(q.k,cx+180,488,24,C.ink,"right",800);
+      text("chance that seeds share a father",cx-180,530,18,INK2,"left",700);text(q.p,cx+180,530,24,C.ink,"right",800);});
+    fade(eseg(t,t0+3,t0+3.8),()=>{ctx.strokeStyle="rgba(0,0,0,0.25)";ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(cx-180,560);ctx.lineTo(cx+180,560);ctx.stroke();
+      text("effect on male skew",cx-180,606,20,C.ink,"left",800);text(q.r,cx+180,606,46,PINK,"right",800);text("siblings × shared fatherhood",cx,652,16,INK2,"center",700);});});
+  fade(eseg(t,31,32),()=>{ctx.strokeStyle=C.gold;ctx.lineWidth=5;for(let i=0;i<3;i++){const cx=330+i*470;ctx.strokeRect(cx-196,464,392,42);}});
 });
 
 /* 15 */
@@ -1310,21 +1340,21 @@ function(t){
     text("30 plants each, v3.3 regime settings; far smaller than the model's 500, for illustration",800,488,18,"#6B6B6B","center",700);});
 });
 
-/* ---------- the full model (final manuscript: closed reference, Table 2) ---------- */
+/* ---------- the full model (manuscript: closed reference, Table 3) ---------- */
 const REG4=[["one sire per capsule (strict)",PINK],["low sire",PINK2],["granular pollen",BLUE],["high mixing",BLUE2]];
-const FULL=[{title:"effective number of fathers",lo:0,hi:100,v:[76.6,78.6,90.9,98.3],d:1,t0:6.6,note:"−15.7% with one sire"},
-  {title:"inbreeding effective size",lo:0,hi:200,v:[160,162,187,198],d:0,t0:13.6,note:"−14.7% with one sire"},
+const FULL=[{title:"effective number of fathers",lo:0,hi:100,v:[75.8,78.3,91.9,98.7],d:1,t0:6.6,note:"−17.5% with one sire"},
+  {title:"inbreeding effective size",lo:0,hi:200,v:[160,162,187,198],d:0,t0:13.6,note:"about −10%, pooled over six sets"},
   {title:"founder-allele diversity",lo:0.80,hi:0.90,v:[0.856,0.862,0.875,0.881],d:3,t0:19.6,note:"15% more homozygosity",trunc:true}];
 chapter("The full model: 500 plants",34,[
   [0,"The full model follows 500 plants for 50 generations, in 100 populations for each kind of paternity. Everything except paternity is the same."],
-  [6.5,"Single sires raise male skew from 4.54 to 5.60. Put another way, the effective number of fathers falls from 90.9 to 76.6, by 15.7%."],
-  [13.5,"Drift speeds up by about as much: the inbreeding effective size falls from 187 to 160, by 14.7%."],
+  [6.5,"Single sires raise male skew from 4.49 to 5.66. Put another way, the effective number of fathers falls from 91.9 to 75.8, by 17.5%."],
+  [13.5,"Drift responds less. Here the inbreeding effective size falls from 187 to 160; pooled over six independent sets of runs, the loss is about 10%."],
   [19.5,"Founder-allele diversity falls only from 0.875 to 0.856, though that is 15% more homozygosity. The gap is about half the spread among single populations."],
   [26.5,"So the funnel shows in effective size, not in the diversity of one site. The four regimes line up in order of how often two seeds of a fruit share a father."]],
 function(t){
   closeupBg();
   fade(eseg(t,0.3,1.1),()=>{card(140,64,1320,640,20);
-    text("generation 50, means of 100 model populations of 500 plants, no input from outside",800,104,18,INK2,"center",700);
+    text("100 model populations of 500 plants, no input from outside; fathers over generations 10 to 50, diversity at generation 50",800,104,18,INK2,"center",700);
     let lx=250;REG4.forEach(([n,c])=>{rrect(lx,130,22,22,5);ctx.fillStyle=c;ctx.fill();text(n,lx+32,141,17,C.ink,"left",800);ctx.font=`800 17px ${FONT}`;lx+=ctx.measureText(n).width+80;});});
   FULL.forEach((P,pi)=>{const cx=380+pi*420,base=560,top=250,Y=v=>lerp(base,top,(v-P.lo)/(P.hi-P.lo));
     fade(eseg(t,P.t0-0.4,P.t0+0.4),()=>{
@@ -1350,7 +1380,7 @@ chapter("Pollen and plants from outside",32,[
   [0,"Real populations are rarely closed. Pollinators can arrive carrying pollinaria from another population."],
   [5.6,"The model also adds adult immigrants, with new alleles, to the recruitment pool before density regulation. It does not simulate their dispersal route."],
   [11,"The model includes both: x, the share of sires from outside, and m, the rate of immigration."],
-  [16,"More input keeps diversity high and the regimes closer. Single sires still leave 15 to 27% fewer effective fathers, and homozygosity stays higher."],
+  [16,"More input keeps diversity high and the regimes closer. Single sires still leave 17 to 27% fewer effective fathers, and homozygosity stays higher."],
   [21.6,"Even donors, not outside input, made the loss of fathers largest: when donor access is even, sibling packaging matters more."],
   [26.4,"In the model every outside contribution brings new alleles, an effectively unlimited source, so differences under high input are compressed by design."]],
 function(t){
@@ -1381,7 +1411,7 @@ const PRED=[
 chapter("What to look for",40,[
   [0,"The model leads to predictions that can be tested in real orchids, with progeny arrays and estimates of effective size."],
   [4.5,"First, where pollinator decline lowers fruit set, effective size should fall more in hard-pollinium orchids than in species with mixed paternity."],
-  [11.5,"Second, within clades and habitats, deceptive orchids with low fruit set should have smaller effective size, for their census size, than rewarding relatives."],
+  [11.5,"Second, within clades and habitats, and allowing for flower number, deceptive orchids with low fruit set should have smaller effective size, for their census size, than rewarding relatives."],
   [18,"Third, pleurothallids such as Lepanthes and Dracula should have the deepest funnels. Their capsules have not yet been studied with progeny arrays."],
   [25,"Fourth, a direct test: genotyping seedlings around mapped mothers would show how often recruits are full siblings, the sibship size the funnel depends on."],
   [32,"Finally, a hypothesis: with no competition among donors inside the fruit, heritable male success must act earlier, through how the pollinarium is removed, carried and placed."]],
@@ -1399,7 +1429,7 @@ function(t){
 chapter("What to remember",17,[[0,""]],function(t){
   newGen(t);ctx.fillStyle="rgba(15,25,20,0.45)";ctx.fillRect(0,0,W,H);
   const L=["The sampled hard-pollinium orchids had single-sire capsules. Soft and sectile pollinia can allow several sires.",
-           "When many siblings from a capsule recruit together, a few fathers leave many offspring and drift speeds up.",
+           "When siblings from a capsule recruit together, a few fathers leave many offspring and drift speeds up. One-seeded fruits have no such effect.",
            "The fewer capsules a generation comes from, the deeper this genetic funnel.",
            "Pollen and seeds from outside keep diversity high, but homozygosity stays higher with single sires."];
   L.forEach((s,i)=>{const a=eseg(t,0.6+i*3.2,1.6+i*3.2);const y=60+i*172;fade(a,()=>{card(240,y,1120,152,18);
@@ -1414,7 +1444,7 @@ CH.unshift({name:"Orchid paternity: the genetic funnel",dur:14,caps:[[0,"How can
  text("ORCHIDARC / RESEARCH",108,160,19,"#d6bb87","left",500);ctx.fillStyle="#d6bb87";ctx.fillRect(108,195,64,2);
  ctx.font="400 88px Georgia,serif";ctx.textAlign="left";ctx.textBaseline="alphabetic";ctx.fillStyle="#f2ecdf";ctx.fillText("Orchid",102,316);ctx.fillText("paternity",102,410);ctx.font="italic 58px Georgia,serif";ctx.fillStyle="#d6bb87";ctx.fillText("The genetic funnel",104,488);
  para("From a pollen package to the fathers of the next generation.",108,572,560,27,"#d7e2d5",38,"left",400);
- fade(eseg(t,4,6),()=>{text("A visual companion to the October 2026 manuscript",108,696,18,"#a6baa7","left",400);text("Andres E. Ramos R. · Tatiana Arias · Tetsuo Yamaguchi",108,730,17,"#a6baa7","left",400);});
+ fade(eseg(t,4,6),()=>{text("A visual companion to the December 2026 manuscript",108,696,18,"#a6baa7","left",400);text("Andres E. Ramos R. · Tatiana Arias · Tetsuo Yamaguchi",108,730,17,"#a6baa7","left",400);});
 }});
 let acc=0;CH.forEach(c=>{c.start=acc;acc+=c.dur;});const TOTAL=acc;
 
@@ -1436,7 +1466,7 @@ function render(){
 const $=id=>document.getElementById(id);
 const fmtT=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,"0")}`;
 let lastChapter=-1;
-function frameKind(ci){const n=CH[ci].name;if(n==="Many generations, two populations")return "Selected miniature teaching trajectory · 30 adults";if(["Few fruits, few fathers","The full model: 500 plants","Two sources of male skew"].includes(n))return "Manuscript model results / analytical explanation";if(["Anchoring to real plants","A closer look: Chiloglottis"].includes(n))return "Primary-study evidence / schematic illustration";if(n==="What to look for")return "Predictions and a separately labelled hypothesis";return "Conceptual illustration · not a simulation of pollen transport";}
+function frameKind(ci){const n=CH[ci].name;if(n==="Many generations, two populations")return "Selected miniature teaching trajectory · 30 adults";if(["Few fruits, few fathers","The full model: 500 plants","Two sources of male skew","One seed, one father"].includes(n))return "Manuscript model results / analytical explanation";if(["Anchoring to real plants","A closer look: Chiloglottis"].includes(n))return "Primary-study evidence / schematic illustration";if(n==="What to look for")return "Predictions and a separately labelled hypothesis";return "Conceptual illustration · not a simulation of pollen transport";}
 function ui(ci){$("time").textContent=fmtT(T)+" / "+fmtT(TOTAL);$("scrub").value=Math.round(T/TOTAL*1000);$("scrub").setAttribute("aria-valuetext",fmtT(T)+", "+CH[ci].name);$("chap").textContent=(ci+1)+". "+CH[ci].name;$("play").textContent=playing?"Pause":"Play";$("play").setAttribute("aria-label",playing?"Pause story":"Play story");
  if(lastChapter!==ci){lastChapter=ci;$("chapterjump").value=ci;$("frame-kind").textContent=frameKind(ci);$("note-title").textContent=CH[ci].name;$("note-caveat").textContent=frameKind(ci)+(ci===21?". This illustrative trajectory was selected for teaching. Use the next chapter for the archived 500-adult results.":". The model has discrete generations and excludes selfing, clonality, dormancy and seed banks.");$("transcript").replaceChildren(...CH[ci].caps.filter(x=>x[1]).map(([ts,cap])=>{const li=document.createElement("li");li.textContent=cap;li.dataset.at=ts;return li;}));}
  const cc=currentCaption(ci,T-CH[ci].start);for(const li of $("transcript").children)li.classList.toggle("now",li.textContent===cc.cap);

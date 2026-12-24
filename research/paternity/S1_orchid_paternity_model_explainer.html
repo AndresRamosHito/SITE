@@ -278,7 +278,8 @@ table.rt th:last-child{font-size:13px}
 /* per-scene type size for denser right columns */
 #s-ae .eq,#s-skew .eq,#s-div .eq{font-size:25px}
 #s-ae .eq .gloss,#s-skew .eq .gloss,#s-div .eq .gloss,#s-rec .eq .gloss{font-size:17px;margin-bottom:18px}
-#s-decomp .eq,#s-fruit .eq,#s-estc .eq{font-size:24px}
+#s-decomp .eq,#s-fruit .eq,#s-estc .eq,#s-seed .eq{font-size:24px}
+.s-tail{stroke:var(--tail)}
 #s-decomp .eq .gloss,#s-fruit .eq .gloss,#s-estc .eq .gloss,#s-bound .eq .gloss,#s-res .eq .gloss,#s-pred .eq .gloss{font-size:17px;margin-bottom:18px}
 #s-decomp .eq .line.big{font-size:32px}
 /* open settings: 2 x 2 factorial */
@@ -321,7 +322,8 @@ ol.preds li b{font-weight:600}
 #s-pat table.rt td{padding-top:4px;padding-bottom:3px}
 #s-div .eq .gloss,#s-fruit .eq .gloss{margin-bottom:14px;line-height:1.48}
 #s-div .eq .line{margin-bottom:2px}
-#s-div .eq .gloss,#s-estc .eq .gloss{font-size:16px;line-height:1.45;margin-bottom:11px}
+#s-div .eq .gloss,#s-estc .eq .gloss,#s-seed .eq .gloss{font-size:16px;line-height:1.45;margin-bottom:11px}
+#s-seed .eq .gloss{max-width:none;margin-bottom:15px}
 #s-estc .eq .line{margin-bottom:2px}
 #s-impl .fnlist{margin-bottom:18px}
 #s-impl .fnlist span{line-height:1.42}
@@ -432,18 +434,18 @@ body:not(.first) #atlas-nav{top:91px;}body.rec #atlas-nav{visibility:hidden}butt
 <header id="hd"><span class="no" id="sno"></span><span id="ptag">Primer</span><h2 id="stitle"></h2><nav id="plinks" aria-label="Primer pages"></nav></header>
 <div id="help" aria-hidden="true"><span><kbd>→</kbd>next</span><span><kbd>←</kbd>back</span><span><kbd>R</kbd>replay</span><span><kbd>A</kbd>autoplay</span><span><kbd>+</kbd><kbd>−</kbd>dwell</span><span><kbd>N</kbd>script</span><span><kbd>P</kbd>primer</span><span><kbd>H</kbd>hide controls</span><span><kbd>F</kbd>full screen</span><span><kbd>T</kbd>theme</span></div>
 
-<!-- Scene text follows the final manuscript and Supporting Information
-     (Orchid paternity: pollinaria, single-sire fruits and pollination-dependent genetic funnels). -->
+<!-- Scene text follows the 23 December 2026 manuscript and Supporting Information
+     (Within-fruit paternity, sibship size and genetic drift: orchids as an extreme case). -->
 
 <!-- TITLE -->
 <section class="scene two" id="s-title" data-title="" data-short="Model">
   <div>
     <div class="rule" aria-hidden="true"></div>
-    <p class="eyebrow">Companion to <cite>Orchid paternity: pollinaria, single-sire fruits and pollination-dependent genetic funnels</cite></p>
+    <p class="eyebrow">Companion to <cite>Within-fruit paternity, sibship size and genetic drift: orchids as an extreme case</cite></p>
     <h1 class="display">The orchid paternity model</h1>
     <p class="lede b" data-b="1">A stochastic, individual-based simulation of diploid adults through 50 discrete, non-overlapping generations, without clonal growth, dormancy or a seed bank. Every scenario is neutral and cross-only: the mother is excluded from her own donor pool, so the model describes outcrossing, as in self-incompatible orchids.</p>
     <p class="lede b" data-b="2">Paternity regimes are specified distributions, not fitted species or evolving traits: single-sire fractions are set by the regime rather than emerging from it, and pollen transport is not simulated.</p>
-    <p class="small meta">Engine <code>pollinaria_model_v3_3.py</code>, release v3.3.0 (<code>params_v3_3_final.json</code>), with the 2026 pollination-opportunity, factorial and establishment-correlation runs.</p>
+    <p class="small meta">Engine <code>pollinaria_model_v3_3.py</code>, release v3.3.0 (<code>params_v3_3_final.json</code>), with the 2026 pollination-opportunity, factorial and establishment-correlation runs, and engine v3.4.0 for seed number and donor dominance.</p>
   </div>
   <svg class="vis" id="v-title" viewBox="0 0 532 470" role="img" aria-label="K = 500 adults, one dot each"></svg>
 </section>
@@ -676,7 +678,7 @@ body:not(.first) #atlas-nav{top:91px;}body.rec #atlas-nav{visibility:hidden}butt
     </div>
     <div class="b" data-b="4">
       <p class="line">ΔCV<span class="ss"><span>2</span><span>m</span></span> ≈ (<i>π̄</i><sub>1</sub> − <i>π̄</i><sub>2</sub>)/(<i>φLfq</i>)</p>
-      <p class="gloss">Flowering, flower number, fruit set and the gate act only through their product <i class="m">φLfq</i>, that is, through sibship size, while recruitment is limited by density rather than seed supply. The prediction matched the all-generation mean CV²ₘ within 1.1% in every regime. The milkweed comparison, with fewer and larger sibships (<i class="m">r̄</i> = 4.37), had the highest skew.</p>
+      <p class="gloss">Flowering, flower number, fruit set and the gate act only through their product <i class="m">φLfq</i>, that is, through sibship size, while recruitment is limited by density rather than seed supply. The prediction matched mean CV²ₘ over generations 10–50 within 1.1% in every regime. The milkweed comparison, with fewer and larger sibships (<i class="m">r̄</i> = 4.37), had the highest skew.</p>
     </div>
   </div>
 </section>
@@ -698,19 +700,19 @@ body:not(.first) #atlas-nav{top:91px;}body.rec #atlas-nav{visibility:hidden}butt
       <p class="line">retention = #{ identities &lt; <i>K</i> still present }</p>
       <p class="gloss">Founder retention counts generation-zero founders whose marker ancestry persists; identity richness also counts identities introduced later and can stay high while original founders disappear.</p>
     </div>
-    <p class="gloss b" data-b="4">Summary convention: Aₑ and single-sire fractions average generations 1–50 within replicates; <i class="m">π̄</i> uses fruits sampled every fifth generation; <i class="m">N</i><sub>eH</sub> uses generations 10–50; everything else describes generation 50. Intervals are 95% percentile bootstrap intervals of replicate means (1,000 resamples); contrasts between regimes resample each regime’s replicates independently.</p>
+    <p class="gloss b" data-b="4">Summary convention: CV²ₘ, Mₑ and Fₑ average generations 10–50 within replicates; Aₑ and single-sire fractions average generations 1–50; <i class="m">π̄</i> uses fruits sampled every fifth generation; <i class="m">N</i><sub>eH</sub> uses generations 10–50; <i class="m">H</i> and founder retention describe generation 50. Intervals are 95% percentile bootstrap intervals of replicate means (1,000 resamples); contrasts between regimes resample each regime’s replicates independently.</p>
   </div>
 </section>
 
 <!-- RESULTS -->
-<section class="scene two" id="s-res" data-title="Closed reference at generation 50" data-short="Results">
+<section class="scene two" id="s-res" data-title="Closed reference results" data-short="Results">
   <svg class="vis" id="v-res" viewBox="0 0 860 640"></svg>
   <div class="eq">
     <p class="gloss b" data-b="1">Demography and recruitment are held constant; only the paternity regime differs. <i class="m">K</i> = 500, no external pollen or immigration, 100 populations per regime.</p>
     <p class="gloss b" data-b="2">Concentrating paternity concentrates siblings among fathers, and their contributions vary more after recruitment.</p>
-    <p class="gloss b" data-b="3">Strict paternity raised CV²ₘ from 4.54 to 5.60 and lowered Mₑ from 90.9 to 76.6, a reduction of 15.7% [13.6, 17.9]. The four regimes form a series that is monotonic in <i class="m">π̄</i>.</p>
+    <p class="gloss b" data-b="3">Strict paternity raises CV²ₘ from 4.49 [4.47, 4.51] to 5.66 [5.64, 5.69] and lowers Mₑ from 91.9 to 75.8, a reduction of 17.5% [17.1, 17.9]. The four regimes form a series that is monotonic in <i class="m">π̄</i>.</p>
     <p class="gloss b" data-b="4"><i class="m">H</i> was 0.856 under strict paternity and 0.875 under granular pollen: a difference of 0.0191 [0.0093, 0.0294], or 15.2% [7.3, 24.3] more homozygosity.</p>
-    <p class="gloss b" data-b="5"><i class="m">N</i><sub>eH</sub> fell from 187 to 160, a 14.7% [5.5, 22.8] reduction that matches the 15.7% reduction in Mₑ. Strict paternity also retained fewer original founders: 13.08 against 14.96.</p>
+    <p class="gloss b" data-b="5"><i class="m">N</i><sub>eH</sub> falls from 187 to 160 in this replicate set, by 14.7% [5.5, 22.8]. Pooled over six independent sets the reduction is 10.3% [6.7, 14.0], about three-fifths of that in Mₑ; the pooled value is the better estimate. Strict paternity also retains fewer original founders: 13.08 against 14.96.</p>
     <p class="gloss b" data-b="6">Mean Mₑ is computed per replicate and then averaged, so it need not equal 500 / (1 + mean CV²ₘ). Bootstrap intervals describe simulation uncertainty under chosen parameters, not uncertainty across orchid taxa.</p>
   </div>
 </section>
@@ -725,11 +727,11 @@ body:not(.first) #atlas-nav{top:91px;}body.rec #atlas-nav{visibility:hidden}butt
     </div>
     <div class="b" data-b="2">
       <p class="line"><i>r̄</i>: 0.95 → 19.4 recruits per establishing fruit</p>
-      <p class="gloss">Mₑ fell in every regime, most steeply under single paternity: from 87.5 to 21.1 under strict paternity, but only from 96.5 to 42.0 under granular pollen. Dashed lines: Mₑ = <i class="m">K</i>/[1 + (1 + 1/<i class="m">a</i>)/<i class="m">φ</i> + <i class="m">π̄</i>/(<i class="m">φLfq</i>)].</p>
+      <p class="gloss">Mₑ fell in every regime, most steeply under single paternity: from 88.1 to 21.3 under strict paternity, but only from 97.9 to 42.4 under granular pollen. Dashed lines: Mₑ = <i class="m">K</i>/[1 + (1 + 1/<i class="m">a</i>)/<i class="m">φ</i> + <i class="m">π̄</i>/(<i class="m">φLfq</i>)].</p>
     </div>
-    <p class="gloss b" data-b="3">The strict-paternity reduction in Mₑ rose from 9.3% [6.9, 11.6] to 49.8% [47.2, 52.4], following the analytical expectation (all-generation CV²ₘ within 1.2% in all 15 cells). Drift followed, less steeply and with wider intervals: the <i class="m">N</i><sub>eH</sub> reduction was 9.4% at <i class="m">f</i> = 0.50 and 27.6% at <i class="m">f</i> = 0.025, and its interval included zero at <i class="m">f</i> = 0.10.</p>
-    <p class="gloss b" data-b="4">The effective number of mothers, which does not depend on paternity, fell from 147–150 to 23. At <i class="m">f</i> = 0.025 the effective number of fathers under strict paternity (21.1) had converged on it, because each fruit then contributes one mother and one father.</p>
-    <p class="gloss b" data-b="5">The <i class="m">f</i> = 0.25 cells repeat the closed-reference conditions with independent seeds: their 18.5% reduction differs from 15.7% by 2.9 percentage points [−0.3, 5.8], within replicate-set variation.</p>
+    <p class="gloss b" data-b="3">The strict-paternity reduction in Mₑ rises from 10.0% [9.7, 10.3] to 49.7% [49.3, 50.1], following the analytical expectation (mean CV²ₘ within 1.2% in all 15 cells). Drift followed, less steeply and with wider intervals: the <i class="m">N</i><sub>eH</sub> reduction was 9.4% at <i class="m">f</i> = 0.50 and 27.6% at <i class="m">f</i> = 0.025, and its interval included zero at <i class="m">f</i> = 0.10. Pooled over five sets it is 24.6% [19.0, 30.2] at the lowest fruit set.</p>
+    <p class="gloss b" data-b="4">The effective number of mothers, which does not depend on paternity, falls from 148–149 to 23. At <i class="m">f</i> = 0.025 the effective number of fathers under strict paternity (21.3) had converged on it, because each fruit then contributes one mother and one father.</p>
+    <p class="gloss b" data-b="5">The <i class="m">f</i> = 0.25 cells repeat the closed-reference conditions with independent seeds: their 17.5% reduction in Mₑ matches the reference value within 0.1 percentage points.</p>
   </div>
 </section>
 
@@ -743,14 +745,31 @@ body:not(.first) #atlas-nav{top:91px;}body.rec #atlas-nav{visibility:hidden}butt
     </div>
     <div class="b" data-b="2">
       <p class="line">packaging = <i>π̄</i>[<i>q</i> + <i>ρ</i>(1 − <i>q</i>)]/(<i>φLfq</i>)</p>
-      <p class="gloss">Relaxing the gate shrinks sibling packaging by the predicted factor; the generalised decomposition predicted all-generation CV²ₘ within 2.2% in all 16 cells.</p>
+      <p class="gloss">Relaxing the gate shrinks sibling packaging by the predicted factor; the generalised decomposition predicts mean CV²ₘ within 2.2% in all 16 cells.</p>
     </div>
-    <p class="gloss b" data-b="3">At <i class="m">f</i> = 0.25 the Mₑ reduction fell from 18.5% with the gate to 9.0% [6.7, 11.4] with independent establishment, and the reductions in <i class="m">N</i><sub>eH</sub> (3.4%) and homozygosity (3.9%) were no longer distinguishable from zero.</p>
-    <p class="gloss b" data-b="4">At <i class="m">f</i> = 0.025 the Mₑ reduction stayed at 44–50% and the <i class="m">N</i><sub>eH</sub> reduction at 22–28% at every level of correlation, all intervals excluding zero. Shared establishment sets the size of the diversity effect at high fruit set, but not the existence of the funnel at low fruit set.</p>
+    <p class="gloss b" data-b="3">At <i class="m">f</i> = 0.25 the Mₑ reduction falls from 17.5% with the gate to 10.1% [9.7, 10.4] with independent establishment, and the reductions in <i class="m">N</i><sub>eH</sub> (3.4%) and homozygosity (3.9%) were no longer distinguishable from zero.</p>
+    <p class="gloss b" data-b="4">At <i class="m">f</i> = 0.025 the Mₑ reduction stays at 41–50% and the <i class="m">N</i><sub>eH</sub> reduction at 22–28% at every level of correlation, all intervals excluding zero. Shared establishment sets the size of the diversity effect at high fruit set, but not the existence of the funnel at low fruit set.</p>
     <div class="b" data-b="5">
       <p class="line">ΔCV<span class="ss"><span>2</span><span>m</span></span> ≈ Δ<i>π̄</i> · <i>r̄</i><sub>eff</sub>, <i>r̄</i><sub>eff</sub> = <i>r̄</i>[<i>q</i> + <i>ρ</i>(1 − <i>q</i>)]</p>
-      <p class="gloss">Across the five fruit sets, the closed reference and the six correlation cells, the strict-minus-granular difference in all-generation CV²ₘ followed this line (slope 1.006; R² 0.9998; largest deviation 2.2%; Figure S2): fruit set, establishment and its correlation act on the paternity effect only through sibship size.</p>
+      <p class="gloss">Across the five fruit sets, the closed reference and the six correlation cells, the strict-minus-granular difference in mean CV²ₘ follows this line (slope 1.007; R² 0.9998; largest deviation 2.8%; Figure S2): fruit set and establishment correlation act on the paternity effect only through sibship size.</p>
     </div>
+  </div>
+</section>
+
+<!-- SEED NUMBER -->
+<section class="scene two" id="s-seed" data-title="One seed, one father, no funnel" data-short="Seeds">
+  <svg class="vis" id="v-seed" viewBox="0 0 860 640"></svg>
+  <div class="eq">
+    <div class="b" data-b="1">
+      <p class="line"><i>κ</i> = (1 − 1/<i>S</i>)[<i>q</i> + <i>ρ</i>(1 − <i>q</i>)]/(<i>φLfq</i>)</p>
+      <p class="gloss"><i class="m">κ</i> is the expected number of fruit-mates of a retained recruit. Engine v3.4.0 draws recruits as a binomial of the seeds, so a fruit cannot yield more recruits than it has seeds, and <i class="m">κ</i> cannot exceed <i class="m">S</i> − 1.</p>
+    </div>
+    <div class="b" data-b="2">
+      <p class="line">ΔCV<span class="ss"><span>2</span><span>m</span></span> ≈ Δ<i>π̄</i> · <i>κ</i></p>
+      <p class="gloss">From one to 10<sup>6</sup> seeds per fruit, the strict-minus-granular difference in mean CV²ₘ follows this line (slope 0.998 [0.993, 1.003]; 34 comparisons; Figure 6). Empirical <i class="m">κ</i> lies within 4.6% of the formula in all 136 cells.</p>
+    </div>
+    <p class="gloss b" data-b="3">Fruits with one seed are always single-sired and never gave more than one retained recruit (4.2 × 10<sup>8</sup> fruits), so <i class="m">κ</i> = 0. Strict and granular paternity do not differ: ΔCV²ₘ is 0.010 [−0.008, 0.029] with independent and −0.012 [−0.029, 0.006] with shared establishment.</p>
+    <p class="gloss b" data-b="4">Paternity can still be concentrated among fruits. When a mother’s preferred donor sires three-quarters of her fruits, CV²ₘ rises by 0.80 [0.78, 0.82] under strict and 0.07 [0.05, 0.09] under granular paternity, with similar values at 1, 16 and 10<sup>5</sup> seeds. Its effect on <i class="m">N</i><sub>eH</sub> is not detectable with 100 replicates (Table S5).</p>
   </div>
 </section>
 
@@ -762,23 +781,23 @@ body:not(.first) #atlas-nav{top:91px;}body.rec #atlas-nav{visibility:hidden}butt
     <div class="fh col b" data-b="1"><b>higher external input</b><span><i class="m">x</i> = 0.25, <i class="m">m</i> = 0.03</span></div>
     <div class="fh row b" data-b="1"><b>uneven donors</b><span><i class="m">a</i> = 0.6</span></div>
     <div class="fcell b k150lo" data-b="1"><span class="fname">lower input</span>
-      <div class="kk"><span class="kl"><i class="m">K</i> = 150</span><span class="me">28.4 → 23.0</span><span class="red">−19.1%</span><span class="hh">0.714 → 0.688</span></div>
-      <div class="kk"><span class="kl"><i class="m">K</i> = 500</span><span class="me">90.3 → 75.2</span><span class="red">−16.7%</span><span class="hh">0.899 → 0.888</span></div></div>
+      <div class="kk"><span class="kl"><i class="m">K</i> = 150</span><span class="me">28.3 → 23.3</span><span class="red">−17.4%</span><span class="hh">0.714 → 0.688</span></div>
+      <div class="kk"><span class="kl"><i class="m">K</i> = 500</span><span class="me">91.5 → 75.3</span><span class="red">−17.7%</span><span class="hh">0.899 → 0.888</span></div></div>
     <div class="fcell b inp" data-b="1"><span class="fname">input only</span>
-      <div class="kk"><span class="kl"><i class="m">K</i> = 150</span><span class="me">25.7 → 21.7</span><span class="red">−15.5%</span><span class="hh">0.970 → 0.967</span></div>
-      <div class="kk"><span class="kl"><i class="m">K</i> = 500</span><span class="me">82.8 → 65.4</span><span class="red">−21.1%</span><span class="hh">0.990 → 0.990</span></div></div>
-    <div class="fh row b ev" data-b="1"><b>even donors</b><span><i class="m">a</i> = 3</span><em>Mₑ reduction 25.2–27.1% in all four cells</em></div>
+      <div class="kk"><span class="kl"><i class="m">K</i> = 150</span><span class="me">25.7 → 20.6</span><span class="red">−20.0%</span><span class="hh">0.970 → 0.967</span></div>
+      <div class="kk"><span class="kl"><i class="m">K</i> = 500</span><span class="me">83.0 → 66.0</span><span class="red">−20.4%</span><span class="hh">0.990 → 0.990</span></div></div>
+    <div class="fh row b ev" data-b="1"><b>even donors</b><span><i class="m">a</i> = 3</span><em>Mₑ reduction 24.5–27.3% in all four cells</em></div>
     <div class="fcell b even" data-b="1"><span class="fname">even donors only</span>
-      <div class="kk"><span class="kl"><i class="m">K</i> = 150</span><span class="me">42.0 → 31.4</span><span class="hh">0.778 → 0.702</span></div>
-      <div class="kk"><span class="kl"><i class="m">K</i> = 500</span><span class="me">139.1 → 102.8</span><span class="hh">0.918 → 0.910</span></div></div>
+      <div class="kk"><span class="kl"><i class="m">K</i> = 150</span><span class="me">41.9 → 31.7</span><span class="hh">0.778 → 0.702</span></div>
+      <div class="kk"><span class="kl"><i class="m">K</i> = 500</span><span class="me">138.4 → 103.9</span><span class="hh">0.918 → 0.910</span></div></div>
     <div class="fcell b even inp" data-b="1"><span class="fname">higher input</span>
-      <div class="kk"><span class="kl"><i class="m">K</i> = 150</span><span class="me">36.5 → 26.7</span><span class="hh">0.973 → 0.969</span></div>
-      <div class="kk"><span class="kl"><i class="m">K</i> = 500</span><span class="me">119.7 → 87.2</span><span class="hh">0.992 → 0.990</span></div></div>
-    <p class="fkey b" data-b="1"><span class="me">Mₑ</span> and <span class="hh">H</span>: granular → strict, generation-50 means (Table S3)</p>
+      <div class="kk"><span class="kl"><i class="m">K</i> = 150</span><span class="me">36.4 → 26.6</span><span class="hh">0.973 → 0.969</span></div>
+      <div class="kk"><span class="kl"><i class="m">K</i> = 500</span><span class="me">119.9 → 87.2</span><span class="hh">0.992 → 0.990</span></div></div>
+    <p class="fkey b" data-b="1"><span class="me">Mₑ</span> and <span class="hh">H</span>: granular → strict; Mₑ over generations 10–50, <i class="m">H</i> at generation 50 (Table S3)</p>
   </div>
   <div class="eq">
-    <p class="gloss b" data-b="1">In all eight open settings strict paternity reduced Mₑ, by 15.5–27.1%, and every interval excluded zero (closed reference: 15.7%). The four settings form a factorial that separates external input from donor evenness.</p>
-    <p class="gloss b" data-b="2">Donor evenness drives the larger reductions: with even weights (<i class="m">a</i> = 3) they were 25.2–27.1%, with or without input, because even weights shrink the donor-access term and leave sibling packaging a larger share of male skew. Input alone changed the reduction by less than five percentage points.</p>
+    <p class="gloss b" data-b="1">In all eight open settings strict paternity reduces Mₑ, by 17.4–27.3%, and every interval excludes zero (closed reference: 17.5%). The four settings form a factorial that separates external input from donor evenness.</p>
+    <p class="gloss b" data-b="2">Donor evenness drives the larger reductions: with even weights (<i class="m">a</i> = 3) they are 24.5–27.3%, with or without input, because even weights shrink the donor-access term and leave sibling packaging a larger share of male skew. Input alone raises the reduction by 2.6–2.7 percentage points.</p>
     <p class="gloss b" data-b="3">Input compresses the diversity difference: Δ<i class="m">H</i> fell from 0.0259 and 0.0116 under lower input to 0.0033 and 0.0009 with input only (<i class="m">K</i> = 150 and 500), whereas even donors alone left it large (0.0759 and 0.0081). Input replaced original ancestry: fewer than 0.15 founders remained, and <i class="m">H</i> approached its ceiling.</p>
     <p class="gloss b" data-b="4">Homozygosity stayed higher under strict paternity in every setting, by 9.0–34.2%; only at <i class="m">K</i> = 150 with lower input did the intervals for Δ<i class="m">H</i> and homozygosity include zero. External input compresses the diversity difference; every external contribution brings new alleles, so the external source is effectively unlimited, and absolute differences under high input should be read in that light.</p>
   </div>
@@ -802,6 +821,7 @@ python pollinaria_model_v3_3.py <span class="cn">\</span>
     <div class="fnlist fn2 b" data-b="4">
       <code>run_extension.py</code><span>Pollination-opportunity and factorial runs on the unmodified engine</span>
       <code>pollinaria_model_v3_3_estcorr.py</code><span>Engine copy changing only the establishment draw (engine_diff.patch)</span>
+      <code>pollinaria_model_v3_4.py</code><span>Adds binomial seed fate, establishment correlation and donor dominance; replays v3.3.0 exactly by default</span>
       <code>derived_metrics.py</code><span><i class="m">π̄</i>, <i class="m">r̄</i>, <i class="m">N</i><sub>eH</sub> and contrasts between regimes</span>
     </div>
   </div>
@@ -816,7 +836,7 @@ python pollinaria_model_v3_3.py <span class="cn">\</span>
     </div>
     <div class="b" data-b="4">
       <p class="line">2026 runs: 35 cells, 3,500 populations</p>
-      <p class="gloss">Pollination opportunity (15 cells) and factorial (8 cells) used the unmodified engine with base seed 20261001. Establishment correlation (12 cells) used the engine copy with base seed 20261004; it reproduces archived replicates exactly when <i class="m">ρ</i> = 1. 100 replicates per cell.</p>
+      <p class="gloss">Pollination opportunity (15 cells) and factorial (8 cells) used the unmodified engine with base seed 20261001. Establishment correlation (12 cells) used the engine copy with base seed 20261004; it reproduces archived replicates exactly when <i class="m">ρ</i> = 1. 100 replicates per cell. Engine v3.4.0 then ran 136 seed-number cells and 40 donor-dominance cells (base seed 20261213).</p>
     </div>
   </div>
 </section>
@@ -826,15 +846,15 @@ python pollinaria_model_v3_3.py <span class="cn">\</span>
   <div>
     <ol class="preds">
       <li class="b" data-b="1"><b>Pollinator decline.</b> Pollinator decline or fragmentation that reduces fruit set should reduce effective size more strongly in hard-pollinium orchids than in species with mixed paternity, even when recruitment is maintained.</li>
-      <li class="b" data-b="2"><b>Deceptive versus rewarding.</b> Within clades and habitats, and after accounting for longevity, clonality and census structure, deceptive species with low fruit set should have lower effective size relative to census size than rewarding relatives with high fruit set.</li>
-      <li class="b" data-b="3"><b>Pleurothallids.</b> <i>Lepanthes</i> and <i>Dracula</i>, which combine pollinia transferred whole with near-universal self-incompatibility and very low fruit set, should have the deepest funnels. Demographic estimates of effective size in <i>Lepanthes</i> are already small (Tremblay and Ackerman 2001), and progeny arrays from pleurothallid capsules would test the prediction directly.</li>
+      <li class="b" data-b="2"><b>Deceptive versus rewarding.</b> Within clades and habitats, and after accounting for flower number, longevity, clonality and census structure, deceptive species with low fruit set should have lower effective size relative to census size than rewarding relatives with high fruit set.</li>
+      <li class="b" data-b="3"><b>Pleurothallids.</b> <i>Lepanthes</i> and <i>Dracula</i>, which combine pollinia transferred whole with near-universal self-incompatibility and very low fruit set, should have the deepest funnels. Ecological estimates of effective size in <i>Lepanthes</i> are usually below 40% of standing population size (Tremblay and Ackerman 2001), and progeny arrays from pleurothallid capsules would test the prediction directly.</li>
       <li class="b" data-b="4"><b>A direct test.</b> Genotyping natural recruitment cohorts around mapped mothers would show how often recruits are full siblings from one capsule, and so estimate sibship size, the parameter on which the funnel depends.</li>
     </ol>
   </div>
   <div class="eq">
     <p class="gloss b" data-b="5">These are tests of effective size, not of diversity in single populations. In the closed reference the expected difference in <i class="m">H</i> (0.019) was about half the standard deviation of <i class="m">H</i> among replicate populations (0.035–0.039), so the funnel is detected by estimating Nₑ or by comparing many populations, not by comparing <i class="m">H</i> between two sites.</p>
     <p class="gloss b" data-b="6">Because <i class="m">π̄</i> is equivalent to correlated paternity, the depth of the funnel can be measured directly from progeny arrays across pollen-unit types (Dorken and Perry 2017).</p>
-    <p class="gloss b" data-b="7">Seed number sets persistence, not the funnel. Under strict paternity (<i class="m">K</i> = 500, <i class="m">f</i> = 0.12, lower input), no population persisted at 250,000 seeds or fewer and all persisted at 500,000 or more, bracketing the replacement threshold <i class="m">φLfqSε</i> = 1 at <i class="m">S</i> ≈ 397,000. Above it, CV²ₘ and founder retention did not change with seed number (Figure S1). If pollination failure pushes recruitment below replacement, populations decline, and the constraint is demographic before it is genetic.</p>
+    <p class="gloss b" data-b="7">Among many-seeded fruits, seed number sets persistence and not the funnel. Under strict paternity (<i class="m">K</i> = 500, <i class="m">f</i> = 0.12, lower input), no population persisted at 250,000 seeds or fewer and all persisted at 500,000 or more, bracketing the replacement threshold <i class="m">φLfqSε</i> = 1 at <i class="m">S</i> ≈ 397,000. Above it, CV²ₘ and founder retention did not change with seed number (Figure S1). If pollination failure pushes recruitment below replacement, populations decline, and the constraint is demographic before it is genetic.</p>
   </div>
 </section>
 
@@ -843,7 +863,7 @@ python pollinaria_model_v3_3.py <span class="cn">\</span>
   <div>
     <div class="rule b" data-b="1" aria-hidden="true"></div>
     <p class="state b" data-b="1">Every sibling of a single-sire fruit shares one father, so the number of fruits that recruit a generation sets the scale of its effective paternal pool.</p>
-    <p class="lede b" data-b="2" style="max-width:42ch">Pollination opportunity controls, through sibship size, a genetic funnel whose depth is predicted by correlated paternity. The model does not estimate effective size in real orchid populations, and a link to orchid diversification through selection on pre-pollination placement is a hypothesis it does not test.</p>
+    <p class="lede b" data-b="2" style="max-width:42ch">Pollination opportunity sets sibship size, and sibship size and correlated paternity together predict the depth of the funnel. Where a fruit has one seed, there is no funnel. The model does not estimate effective size in real orchid populations, and a link to orchid diversification through selection on pre-pollination placement is a hypothesis it does not test.</p>
   </div>
   <div>
     <ul class="clean b" data-b="3">
@@ -1407,15 +1427,15 @@ H["s-div"]={render(k,instant){
 const RSET=[{c:"orchid",h:0,n:"Strict single paternity"},{c:"orchid",h:1,n:"Low sire"},{c:"sky",h:0,n:"Granular reference"},{c:"sky",h:1,n:"High mixing"}];
 const RES2=[
  {sym:"*A*_e,",desc:"effective sires per fruit, generations 1–50",lo:0,hi:7,ticks:[0,1,2,3,4,5,6,7],tf:0,v:["1","1.21","3.15","6.40"],ci:null,step:1},
- {sym:"CV^2_m,",desc:"male reproductive skew",lo:0,hi:6,ticks:[0,1,2,3,4,5,6],tf:0,v:["5.60","5.42","4.54","4.13"],ci:[[5.46,5.74],[5.30,5.56],[4.45,4.63],[4.04,4.22]],step:2},
- {sym:"*M*_e,",desc:"effective resident male contributors",lo:0,hi:100,ticks:[0,25,50,75,100],tf:0,v:["76.6","78.6","90.9","98.3"],ci:[[75.2,78.2],[77.0,80.0],[89.5,92.4],[96.7,100.0]],step:3},
- {sym:"*H*,",desc:"founder-allele gene diversity",note:"axis starts at 0.80",lo:0.80,hi:0.90,ticks:[0.80,0.82,0.84,0.86,0.88,0.90],tf:2,v:["0.856","0.862","0.875","0.881"],ci:[[0.847,0.863],[0.854,0.869],[0.868,0.881],[0.874,0.887]],step:4},
+ {sym:"CV^2_m,",desc:"male reproductive skew, generations 10–50",lo:0,hi:6,ticks:[0,1,2,3,4,5,6],tf:0,v:["5.66","5.45","4.49","4.11"],ci:[[5.64,5.69],[5.43,5.47],[4.47,4.51],[4.09,4.12]],step:2},
+ {sym:"*M*_e,",desc:"resident male contributors, generations 10–50",lo:0,hi:100,ticks:[0,25,50,75,100],tf:0,v:["75.8","78.3","91.9","98.7"],ci:[[75.6,76.1],[78.1,78.5],[91.6,92.2],[98.4,99.0]],step:3},
+ {sym:"*H*,",desc:"founder-allele diversity, generation 50",note:"axis starts at 0.80",lo:0.80,hi:0.90,ticks:[0.80,0.82,0.84,0.86,0.88,0.90],tf:2,v:["0.856","0.862","0.875","0.881"],ci:[[0.847,0.863],[0.854,0.869],[0.868,0.881],[0.874,0.887]],step:4},
  {sym:"*N*_{eH},",desc:"inbreeding effective size, generations 10–50",lo:0,hi:250,ticks:[0,50,100,150,200,250],tf:0,v:["160","162","187","198"],ci:[[148,171],[150,175],[174,202],[185,212]],step:5}];
 function regimeDot(p,x,y,r,R){const hollow=R.h;return el("circle",{cx:x,cy:y,r:hollow?r-1.2:r,class:hollow?`f-bg s-${R.c}`:`f-${R.c} s-bg`,"stroke-width":hollow?2.6:2.5},p);}
 H["s-res"]={render(k,instant){
   const s=$("#v-res");clear(s);
   let lx=0;RSET.forEach(R=>{regimeDot(s,lx+8,16,8,R);const t=tx(s,lx+22,22,R.n,{class:"t-text","font-size":16});lx+=R.n.length*8.1+48;});
-  tx(s,0,46,"Means of 100 populations at generation 50 unless stated; bars are 95% bootstrap intervals (Table S3).",{class:"t-muted","font-size":14.5});
+  tx(s,0,46,"Means of 100 populations; bars are 95% bootstrap intervals, some narrower than the points (Table S3).",{class:"t-muted","font-size":14.5});
   el("line",{x1:0,y1:60,x2:860,y2:60,class:"s-rule"},s);
   const AX0=282,AX1=848;
   RES2.forEach((R,i)=>{
@@ -1444,10 +1464,10 @@ H["s-res"]={render(k,instant){
   });
 }};
 
-/* decomposition: all-generation mean CV2m, Table 2 (simulated, and predicted (1 + 1/a)/phi + rbar*pibar) */
-const DEC=[{n:"Strict single paternity",pi:"1",sim:5.67,pred:5.72,pk:"1.91"},{n:"Low sire",pi:"0.887",sim:5.45,pred:5.50},
+/* decomposition: mean CV2m over generations 10-50, Table 3 (simulated, and predicted (1 + 1/a)/phi + rbar*pibar) */
+const DEC=[{n:"Strict single paternity",pi:"1",sim:5.66,pred:5.72,pk:"1.91"},{n:"Low sire",pi:"0.887",sim:5.45,pred:5.50},
  {n:"Granular reference",pi:"0.381",sim:4.49,pred:4.54,pk:"0.73"},{n:"High mixing",pi:"0.178",sim:4.11,pred:4.15},
- {n:"Milkweed comparison",pi:"1",sim:8.11,pred:8.18,pk:"4.37",milk:true}];
+ {n:"Milkweed comparison",pi:"1",sim:8.10,pred:8.18,pk:"4.37",milk:true}];
 const DACC=3.81;
 H["s-decomp"]={render(k,instant){
   const s=$("#v-decomp");clear(s);
@@ -1456,7 +1476,7 @@ H["s-decomp"]={render(k,instant){
   const frame=el("g",{},s);
   el("line",{x1:X0,y1:AY,x2:X1,y2:AY,class:"s-rule2","stroke-width":1.5},frame);
   for(let v=0;v<=9;v++){el("line",{x1:X(v),y1:AY,x2:X(v),y2:AY+5,class:"s-rule2"},frame);tx(frame,X(v),AY+24,String(v),{"text-anchor":"middle","font-size":14,class:"t-muted mt"});}
-  tx(frame,X1,AY+50,"all-generation mean CV^2_m, closed populations",{"text-anchor":"end","font-size":14.5,class:"t-muted"});
+  tx(frame,X1,AY+50,"mean CV^2_m over generations 10–50, closed populations",{"text-anchor":"end","font-size":14.5,class:"t-muted"});
   const lg=el("g",{},frame);
   el("rect",{x:0,y:8,width:16,height:16,rx:3,class:"f-tail",opacity:.8},lg);tx(lg,24,21,"donor access (1 + 1/*a*)/*φ*",{class:"t-text","font-size":15});
   el("rect",{x:260,y:8,width:16,height:16,rx:3,class:"f-orchid"},lg);tx(lg,284,21,"sibling packaging *r̄π̄*",{class:"t-text","font-size":15});
@@ -1485,10 +1505,10 @@ H["s-decomp"]={render(k,instant){
   });
 }};
 
-/* pollination opportunity: Table 3 */
-const T3={f:[0.5,0.25,0.1,0.05,0.025],rbar:["0.95","1.91","4.78","9.63","19.41"],Fe:[147.2,116.1,68.6,42.1,23.2],
- st:[87.5,74.8,53.7,35.5,21.1],ls:[91.3,78.2,56.2,37.9,23.0],gr:[96.5,91.8,77.6,61.0,42.0],
- meR:[[9.3,6.9,11.6],[18.5,16.3,20.7],[30.8,28.7,32.7],[41.8,39.6,44.0],[49.8,47.2,52.4]],
+/* pollination opportunity: Table 4 */
+const T3={f:[0.5,0.25,0.1,0.05,0.025],rbar:["0.95","1.91","4.78","9.63","19.41"],Fe:[148.4,115.8,69.9,42.0,23.5],
+ st:[88.1,75.6,53.1,35.5,21.3],ls:[89.8,78.2,56.3,38.3,23.4],gr:[97.9,91.7,76.8,60.6,42.4],
+ meR:[[10.0,9.7,10.3],[17.5,17.2,17.8],[30.8,30.5,31.2],[41.5,41.2,41.8],[49.7,49.3,50.1]],
  neR:[[9.4,1.2,17.2],[11.9,2.5,20.8],[11.9,-0.3,22.2],[20.8,7.4,31.6],[27.6,15.5,37.8]]};
 const PIBAR={st:1,ls:0.887,gr:0.381};
 const meAn=(f,pi)=>500/(1+(1+1/0.6)/0.7+pi/(0.7*6*f*0.5));
@@ -1497,7 +1517,7 @@ H["s-fruit"]={render(k,instant){
   const L0=Math.log10(0.019),L1=Math.log10(0.62),X=f=>96+(Math.log10(f)-L0)/(L1-L0)*744;
   const Y1=v=>292-v/160*240,Y2=v=>600-(v+5)/65*168,fr=i=>!instant&&k===i;
   const frame=el("g",{},s);
-  tx(frame,0,22,"Effective numbers of resident male contributors (and of mothers), generation 50",{class:"t-muted","font-size":15.5});
+  tx(frame,0,22,"Effective numbers of resident male contributors (and of mothers), generations 10–50",{class:"t-muted","font-size":15.5});
   [0,40,80,120,160].forEach(v=>{el("line",{x1:86,y1:Y1(v),x2:850,y2:Y1(v),class:v?"s-rule":"s-rule2","stroke-width":v?1:1.5},frame);tx(frame,76,Y1(v)+5,String(v),{"text-anchor":"end","font-size":13.5,class:"t-muted mt"});});
   T3.f.forEach((f,i)=>{el("line",{x1:X(f),y1:Y1(160),x2:X(f),y2:Y2(-5),class:"s-rule","stroke-dasharray":"2 4"},frame);
     tx(frame,X(f),316,String(f),{"text-anchor":"middle","font-size":15,class:"t-text mt"});tx(frame,X(f),336,T3.rbar[i],{"text-anchor":"middle","font-size":13.5,class:"t-muted mt"});});
@@ -1513,10 +1533,10 @@ H["s-fruit"]={render(k,instant){
     el("path",{d:curve(PIBAR.gr,0.025,0.5),class:"f-none s-sky","stroke-width":1.5,"stroke-dasharray":"5 4",opacity:.7},an);
     const gl=series(T3.ls,"s-orchid",null,true),gg=series(T3.gr,"s-sky"),gs=series(T3.st,"s-orchid");
     const lab=el("g",{},s);
-    tx(lab,X(0.025)-12,Y1(21.1)+5,"21.1",{"text-anchor":"end",class:"t-text mt","font-size":15});
-    tx(lab,X(0.025)-12,Y1(42.0)+5,"42.0",{"text-anchor":"end",class:"t-text mt","font-size":15});
-    tx(lab,X(0.5)+12,Y1(87.5)+9,"87.5",{class:"t-text mt","font-size":15});
-    tx(lab,X(0.5)+12,Y1(96.5)-2,"96.5",{class:"t-text mt","font-size":15});
+    tx(lab,X(0.025)-12,Y1(21.3)+5,"21.3",{"text-anchor":"end",class:"t-text mt","font-size":15});
+    tx(lab,X(0.025)-12,Y1(42.4)+5,"42.4",{"text-anchor":"end",class:"t-text mt","font-size":15});
+    tx(lab,X(0.5)+12,Y1(88.1)+9,"88.1",{class:"t-text mt","font-size":15});
+    tx(lab,X(0.5)+12,Y1(97.9)-2,"97.9",{class:"t-text mt","font-size":15});
     const lg=el("g",{},lab);let lx=220;
     [["Strict single paternity","orchid",0,""],["Low sire","orchid",1,""],["Granular reference","sky",0,""]].forEach(([n,c,h,da])=>{
       el("line",{x1:lx,y1:42,x2:lx+22,y2:42,class:"s-"+c,"stroke-width":2.5,"stroke-dasharray":da||"none"},lg);
@@ -1536,9 +1556,9 @@ H["s-fruit"]={render(k,instant){
       el("circle",{cx:x-8,cy:Y2(m),r:5.5,class:"f-orchid s-bg","stroke-width":2},g);
       el("line",{x1:x+8,y1:Y2(nl),x2:x+8,y2:Y2(nh),class:"s-orchid","stroke-width":2,"stroke-linecap":"round",opacity:.6},g);
       el("rect",{x:x+3.5,y:Y2(n)-4.5,width:9,height:9,class:"f-bg s-orchid","stroke-width":2},g);});
-    tx(g,X(0.025)-16,Y2(49.8)+5,"49.8",{"text-anchor":"end",class:"t-text mt","font-size":15});
+    tx(g,X(0.025)-16,Y2(49.7)+5,"49.7",{"text-anchor":"end",class:"t-text mt","font-size":15});
     tx(g,X(0.025)-16,Y2(27.6)+5,"27.6",{"text-anchor":"end",class:"t-muted mt","font-size":15});
-    tx(g,X(0.5)+18,Y2(9.3)-6,"9.3",{class:"t-text mt","font-size":15});
+    tx(g,X(0.5)+18,Y2(10)-8,"10.0",{class:"t-text mt","font-size":15});
     const k2=el("g",{},g);el("circle",{cx:560,cy:378,r:5,class:"f-orchid s-bg","stroke-width":2},k2);tx(k2,572,383,"*M*_e",{"font-size":14.5,class:"t-text"});
     el("rect",{x:628,y:373.5,width:9,height:9,class:"f-bg s-orchid","stroke-width":2},k2);tx(k2,645,383,"*N*_{eH}",{"font-size":14.5,class:"t-text"});
     if(fr(3))fadeIn(g,0,480);
@@ -1547,24 +1567,45 @@ H["s-fruit"]={render(k,instant){
     const g=el("g",{},s);let d="";T3.f.forEach((f,i)=>{d+=(i?"L":"M")+X(f).toFixed(1)+" "+Y1(T3.Fe[i]).toFixed(1);});
     el("path",{d,class:"f-none s-muted","stroke-width":2,"stroke-dasharray":"2 3"},g);
     T3.f.forEach((f,i)=>el("rect",{x:X(f)-4.5,y:Y1(T3.Fe[i])-4.5,width:9,height:9,class:"f-bg s-muted","stroke-width":2},g));
-    tx(g,X(0.5)+12,Y1(147.2)+5,"147.2",{class:"t-muted mt","font-size":15});
-    tx(g,X(0.25)-14,Y1(116.1)-16,"*F*_e, effective number of mothers",{"text-anchor":"end",class:"t-muted","font-size":14.5});
-    tx(g,X(0.025)+18,Y1(6),"fathers 21.1, mothers 23.2",{class:"t-text","font-size":14.5});
+    tx(g,X(0.5)+12,Y1(148.4)+5,"148.4",{class:"t-muted mt","font-size":15});
+    tx(g,X(0.25)-14,Y1(115.8)-16,"*F*_e, effective number of mothers",{"text-anchor":"end",class:"t-muted","font-size":14.5});
+    tx(g,X(0.025)+18,Y1(6),"fathers 21.3, mothers 23.5",{class:"t-text","font-size":14.5});
     if(fr(4))fadeIn(g,0,480);
   }
   if(k>=5){
     const g=el("g",{},s),x=X(0.25)+22;
-    [[76.6,"orchid"],[90.9,"sky"]].forEach(([v,c])=>el("path",{d:`M${x} ${Y1(v)-6}l6 6-6 6-6-6z`,class:`f-bg s-${c}`,"stroke-width":2},g));
+    [[75.8,"orchid"],[91.9,"sky"]].forEach(([v,c])=>el("path",{d:`M${x} ${Y1(v)-6}l6 6-6 6-6-6z`,class:`f-bg s-${c}`,"stroke-width":2},g));
     el("path",{d:`M${X(0.1)+40} ${Y1(16)-6}l6 6-6 6-6-6z`,class:"f-bg s-muted","stroke-width":2},g);
-    tx(g,X(0.1)+54,Y1(16)+5,"closed reference, Table 2: 76.6 and 90.9",{class:"t-muted","font-size":14});
+    tx(g,X(0.1)+54,Y1(16)+5,"closed reference, Table 3: 75.8 and 91.9",{class:"t-muted","font-size":14});
     if(fr(5))fadeIn(g,0,420);
   }
 }};
 
+/* seed-number spectrum: Table S5a (engine v3.4.0) */
+const S5A=[[0.105,0,100,9.606,5.973],[0.105,1,100,19.601,12.141],[0.105,0,1000,9.678,5.979],[0.105,1,1000,19.777,12.372],[0.105,0,100000,9.716,5.978],[0.105,1,100000,19.866,12.24],[0.105,0,1000000,9.691,5.999],[0.105,1,1000000,19.862,12.185],[1.05,0,16,0.894,0.559],[1.05,1,16,1.794,1.097],[1.05,0,100,0.943,0.591],[1.05,1,100,1.89,1.147],[1.05,0,1000,0.951,0.592],[1.05,1,1000,1.909,1.177],[1.05,0,100000,0.953,0.587],[1.05,1,100000,1.907,1.176],[1.05,0,1000000,0.952,0.605],[1.05,1,1000000,1.908,1.191],[10.5,0,1,0.0,0.01],[10.5,1,1,0.0,-0.012],[10.5,0,2,0.047,0.034],[10.5,1,2,0.095,0.056],[10.5,0,5,0.076,0.037],[10.5,1,5,0.152,0.08],[10.5,0,16,0.089,0.061],[10.5,1,16,0.178,0.112],[10.5,0,100,0.094,0.038],[10.5,1,100,0.188,0.116],[10.5,0,1000,0.096,0.066],[10.5,1,1000,0.19,0.118],[10.5,0,100000,0.096,0.057],[10.5,1,100000,0.19,0.13],[10.5,0,1000000,0.095,0.042],[10.5,1,1000000,0.19,0.11]];
+H["s-seed"]={render(k,instant){
+  const s=$("#v-seed");clear(s);if(k<1)return;
+  const fr=i=>!instant&&k===i,L=92,B=560,Rr=840,Tp=62,z=56;
+  const lx0=Math.log10(.035),lx1=Math.log10(27),ly0=Math.log10(.022),ly1=Math.log10(17);
+  const X=v=>v<=0?L+z/2:L+z+(Math.log10(v)-lx0)/(lx1-lx0)*(Rr-L-z),Y=v=>v<=.022?B-z/2:B-z-(Math.log10(v)-ly0)/(ly1-ly0)*(B-z-Tp);
+  const g=el("g",{},s);
+  tx(g,0,22,"Strict-minus-granular difference in mean CV^2_m, generations 10–50",{class:"t-muted","font-size":15.5});
+  [[0,"0"],[.1,"0.1"],[1,"1"],[10,"10"]].forEach(([v,l])=>{el("line",{x1:L,y1:Y(v),x2:Rr,y2:Y(v),class:"s-rule"},g);tx(g,L-12,Y(v)+5,l,{"text-anchor":"end","font-size":14,class:"t-muted mt"});el("line",{x1:X(v),y1:Tp,x2:X(v),y2:B,class:"s-rule","stroke-dasharray":"2 4"},g);tx(g,X(v),B+24,l,{"text-anchor":"middle","font-size":14,class:"t-text mt"});});
+  el("path",{d:`M${L} ${Tp}V${B}H${Rr}`,class:"f-none s-rule2","stroke-width":1.5},g);
+  tx(g,(L+Rr)/2,B+52,"co-recruitment index *κ*: fruit-mates of a retained recruit",{"text-anchor":"middle","font-size":15,class:"t-text"});
+  if(fr(1))fadeIn(g,0,420);
+  if(k>=2){const p=el("g",{},s);el("line",{x1:X(.045),y1:Y(.045*.619),x2:X(24),y2:Y(24*.619),class:"s-muted","stroke-width":1.5,"stroke-dasharray":"5 4"},p);
+    S5A.forEach(([f,r,S,ka,d])=>{if(S===1)return;const c=f<.5?"orchid":f<5?"tail":"sky";el("circle",{cx:X(ka),cy:Y(d),r:r?6.5:5.6,class:r?`f-${c} s-bg`:`f-bg s-${c}`,"stroke-width":r?2:2.4},p);});
+    [["0.105 fruits per adult","orchid"],["1.05","tail"],["10.5","sky"]].forEach(([n,c],i)=>{el("circle",{cx:176,cy:96+i*26,r:6.5,class:"f-"+c},p);tx(p,190,101+i*26,n,{class:"t-text","font-size":15});});
+    tx(p,176-7,96+3*26+6,"filled, shared fate; open, independent",{class:"t-muted","font-size":14.5});
+    tx(p,X(3.4),Y(3.4*.619)+34,"Δ*π̄* · *κ*",{class:"t-muted mt","font-size":16});if(fr(2))fadeIn(p,0,520);}
+  if(k>=3){const q=el("g",{},s);el("circle",{cx:X(0),cy:Y(0),r:8,class:"f-sky s-bg","stroke-width":2},q);el("circle",{cx:X(0),cy:Y(0),r:17,class:"f-none s-text","stroke-width":2},q);tx(q,X(0)+30,Y(0)+6,"one seed per fruit",{class:"t-text","font-size":17,"font-weight":600});if(fr(3))fadeIn(q,0,420);}
+}};
+
 /* establishment correlation: Table S4 */
 const TS4={rho:["0","0.25","0.5","1"],
- a:{me:[[9.0,6.7,11.4],[11.5,8.8,14.0],[14.5,12.4,16.6],[18.5,16.3,20.7]],ne:[[3.4,-6.6,12.5],[13.6,3.8,21.9],[9.5,-0.9,18.1],[11.9,2.5,20.8]]},
- b:{me:[[44.4,42.5,46.1],[44.5,42.2,46.5],[47.6,45.4,49.8],[49.8,47.2,52.4]],ne:[[25.5,13.8,36.4],[23.6,12.4,33.5],[22.3,8.7,33.0],[27.6,15.5,37.8]]}};
+ a:{me:[[10.1,9.7,10.4],[12.0,11.7,12.4],[14.1,13.8,14.5],[17.5,17.2,17.8]],ne:[[3.4,-6.6,12.5],[13.6,3.8,21.9],[9.5,-0.9,18.1],[11.9,2.5,20.8]]},
+ b:{me:[[41.3,40.9,41.6],[44.6,44.2,45.0],[46.9,46.5,47.2],[49.7,49.3,50.1]],ne:[[25.5,13.8,36.4],[23.6,12.4,33.5],[22.3,8.7,33.0],[27.6,15.5,37.8]]}};
 H["s-estc"]={render(k,instant){
   const s=$("#v-estc");clear(s);
   if(k<1)return;
@@ -1625,10 +1666,11 @@ const NOTES={
 "s-skew":"Male skew uses realised success: retained recruits per resident, counting everyone, including zeros. CV squared and the effective number of resident male contributors, Mₑ, describe the same distribution. One resident siring everything gives Mₑ of one; equal shares give four. Mₑ is the male component of drift, not the population effective size. Because success is counted after recruitment, skew also includes the filtering of whole sibships.",
 "s-decomp":"Why does paternity matter? Male skew splits into two terms. Donor access, 3.81, comes from flowering and uneven donor weights and is the same in every regime. Sibling packaging is the mean number of recruits per establishing fruit times paternal identity: 1.91 under strict paternity, 0.73 under granular pollen. The regimes differ only in this term, and the prediction matched the simulations within 1.1 percent. Flowering, flower number, fruit set and the gate act only through their product, which sets sibship size, so the paternity effect grows as fruit set falls.",
 "s-div":"Neutral diversity is the gene diversity of founder alleles at an artificial marker, starting at 0.999. Its decay gives a second measure of drift, the inbreeding effective size, approximately minus one over twice the slope of log H over generations ten to fifty. Founder retention counts which original identities still appear. Intervals throughout are 95 percent percentile bootstrap intervals over replicate populations.",
-"s-res":"The main result, with demography held constant. Strict paternity raises skew from 4.54 to 5.60 and lowers the effective number of resident male contributors from 90.9 to 76.6, a reduction of 15.7 percent. Diversity differs by about 0.02, which is 15.2 percent more homozygosity, and the inbreeding effective size falls from 187 to 160, a reduction that matches the one in Mₑ. The four regimes line up in order of paternal identity.",
-"s-fruit":"Now vary fruit set while potential recruitment stays constant. With fewer fruits, each establishing fruit sends more siblings into the next generation, from about one to nineteen. Mₑ falls in every regime, but most under single paternity: from 87.5 to 21.1, against 96.5 to 42.0 under granular pollen. The reduction rises from 9.3 to 49.8 percent, as the decomposition predicts. At the lowest fruit set the effective number of fathers under strict paternity converges on the effective number of mothers. Strictly, what sets the funnel is sibship size; fruit set is the route that matters most in orchids.",
-"s-estc":"The gate assumes that all seeds of a capsule share one fate. Here it is replaced by a beta-distributed multiplier whose correlation, rho, runs from zero, independent seeds, to one, the gate. At fruit set 0.25 the Mₑ reduction falls from 18.5 to 9.0 percent without the gate, and the drift reductions are no longer distinguishable from zero. At fruit set 0.025 the funnel persists at every level of correlation. Across all these cells, the paternity effect follows effective sibship size almost exactly.",
-"s-bound":"Open settings. Strict paternity lowered Mₑ in all eight, by 15.5 to 27.1 percent. The factorial separates two things. Even donor weights drive the largest reductions, because they shrink donor access and leave packaging a larger share of skew. External input compresses the diversity difference as H approaches its ceiling, although homozygosity stays higher under single paternity; in the model the outside source is effectively unlimited. Only the small, lower-input case has intervals for the diversity difference that include zero.",
+"s-res":"The main result, with demography held constant. Strict paternity raises skew from 4.49 to 5.66 and lowers the effective number of resident male contributors from 91.9 to 75.8, a reduction of 17.5 percent. Diversity differs by about 0.02, which is 15.2 percent more homozygosity, and the inbreeding effective size falls from 187 to 160 in this set of runs. Pooled over six sets the loss is about 10 percent, so drift responds less than male contribution. The four regimes line up in order of paternal identity.",
+"s-fruit":"Now vary fruit set while potential recruitment stays constant. With fewer fruits, each establishing fruit sends more siblings into the next generation, from about one to nineteen. Mₑ falls in every regime, but most under single paternity: from 88.1 to 21.3, against 97.9 to 42.4 under granular pollen. The reduction rises from 10.0 to 49.7 percent, as the decomposition predicts. At the lowest fruit set the effective number of fathers under strict paternity converges on the effective number of mothers. Strictly, what sets the funnel is sibship size; fruit set is the route that matters most in orchids.",
+"s-estc":"The gate assumes that all seeds of a capsule share one fate. Here it is replaced by a beta-distributed multiplier whose correlation, rho, runs from zero, independent seeds, to one, the gate. At fruit set 0.25 the Mₑ reduction falls from 17.5 to 10.1 percent without the gate, and the drift reductions are no longer distinguishable from zero. At fruit set 0.025 the funnel persists at every level of correlation. Across all these cells, the paternity effect follows effective sibship size almost exactly.",
+"s-seed":"What if a fruit has only one seed? It then has one father by necessity, but it cannot send two siblings into the next generation. Kappa counts the fruit-mates of a recruit. Across seed numbers from one to a million and three levels of fruiting, the effect of single paternity on male skew follows kappa times the difference in paternal identity. With one seed kappa is zero, and strict and granular paternity do not differ. Fathers can still be concentrated among fruits, when one donor sires most of a mother’s fruits.",
+"s-bound":"Open settings. Strict paternity lowered Mₑ in all eight, by 17.4 to 27.3 percent. The factorial separates two things. Even donor weights drive the largest reductions, because they shrink donor access and leave packaging a larger share of skew. External input compresses the diversity difference as H approaches its ceiling, although homozygosity stays higher under single paternity; in the model the outside source is effectively unlimited. Only the small, lower-input case has intervals for the diversity difference that include zero.",
 "s-impl":"Everything is reproducible from the released engine and parameter file. Seeds are deterministic by scenario and replicate, so preserve ordering. The 2026 runs use the unmodified engine, except the establishment-correlation set, which uses a copy that changes only the establishment draw.",
 "s-pred":"The model makes testable predictions. Pollinator decline should reduce effective size most in hard-pollinium orchids; deceptive species with low fruit set should have lower effective size relative to census size than rewarding ones; and pleurothallids should have the deepest funnels. Sibship size itself can be measured directly, by genotyping recruits around mapped mothers. These are tests of effective size, not of diversity at two sites: the expected difference in H is about half its spread among replicate populations. Correlated paternity from progeny arrays measures the depth of the funnel directly.",
 "s-scope":"So the claim is conditional. Every sibling of a single-sire fruit shares one father, so the number of fruits that recruit sets the scale of the effective paternal pool. Pollination opportunity controls the funnel through sibship size. The model covers outcrossing and one recruitment episode with shared establishment; it does not estimate effective size in real orchids, and the link to orchid diversification is a hypothesis it leaves untested."};
