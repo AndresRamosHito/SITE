@@ -1,0 +1,15 @@
+/* Genetic funnel plate and its companion chart */
+.funnel-plate{background:#1C0619!important;border:0!important;box-shadow:0 0 0 6px #fff,0 0 0 7.5px #9A7420,0 24px 44px -26px rgba(28,6,25,.6)}
+.funnel-plate svg [data-f]{cursor:pointer}
+.gf-set{display:grid;grid-template-columns:auto repeat(5,1fr);gap:6px;align-items:center;padding:4px 26px 0}
+.gf-set span{font:600 16px/1.2 Assistant,"Segoe UI",sans-serif;color:#F6E9D2;padding-right:8px}
+.gf-set button{appearance:none;min-height:44px;padding:8px 2px;border:1px solid #E2B54A;border-radius:999px;background:transparent;color:#fff;font:700 16px/1 Assistant,"Segoe UI",sans-serif}
+.gf-set button:hover{background:#3D1638}.gf-set button[aria-pressed=true]{background:#E2B54A;border-color:#E2B54A;color:#1C0619}
+.gf-set button:focus-visible{outline:3px solid #FF5FAE;outline-offset:3px}
+.funnel-plate #gf-read{margin:0;padding:18px 28px 0;color:#F6E9D2;font:400 17px/1.5 Assistant,"Segoe UI",sans-serif;min-height:5.6em}
+#gf-read b{font:700 20px/1 Cambria,Georgia,serif;color:#fff}
+.funnel-plate figcaption{padding:10px 28px 24px!important;text-align:left!important;letter-spacing:0!important;color:#D9C8D6!important;font:400 14.5px/1.5 Assistant,"Segoe UI",sans-serif!important}
+#reduction{color:#B8005F!important}.berry-dot{background:#B8005F!important}.teal-dot{background:#2148B0!important}.share-math strong b{color:#B8005F!important}
+.chart-legend{font-size:15px!important}.chart-panel .chart-footnote{font:400 14.5px/1.5 Assistant,"Segoe UI",sans-serif!important}
+@media(max-width:520px){.gf-set{grid-template-columns:repeat(5,1fr);padding-inline:16px}.gf-set span{grid-column:1/-1}.funnel-plate #gf-read{padding-inline:18px}.funnel-plate figcaption{padding-inline:18px!important}}
+.gf-words text{font-family:Cambria,Georgia,"Times New Roman",serif!important}
