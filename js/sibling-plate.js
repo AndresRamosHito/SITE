@@ -74,4 +74,6 @@ box.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!
 slider.addEventListener('input',function(){st.s=+slider.value;draw()});
 if(window.ResizeObserver){var lw=0;new ResizeObserver(function(){if(ch.clientWidth!==lw){lw=ch.clientWidth;chart()}}).observe(ch)}
 draw();
+/* a direct link to a section lands before fonts and figures settle: aim again once they have */
+if(location.hash.length>1)addEventListener('load',function(){var y=scrollY;setTimeout(function(){var t=document.getElementById(location.hash.slice(1));if(t&&Math.abs(scrollY-y)<5)t.scrollIntoView({behavior:'instant'})},350)});
 })();
