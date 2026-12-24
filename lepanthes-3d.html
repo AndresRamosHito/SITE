@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Cómo se reconstruye en tres dimensiones una flor de Lepanthes de pocos milímetros a partir de tres fotografías apiladas: cámaras, contornos, órganos, papilas, color y control de calidad. Modelo v13.">
+<link rel="alternate" hreflang="es" href="https://www.orchidarc.org/lepanthes-3d"><link rel="alternate" hreflang="en" href="https://www.orchidarc.org/lepanthes-3d-en">
+<link rel="canonical" href="https://www.orchidarc.org/lepanthes-3d">
+<meta property="og:title" content="Lepanthes en 3D · Método de reconstrucción">
+<meta property="og:description" content="Una flor de pocos milímetros reconstruida órgano por órgano a partir de tres fotografías apiladas.">
+<meta property="og:image" content="https://www.orchidarc.org/images/lepanthes-3d/poster-v13.jpg">
+<meta property="og:type" content="article">
+<title>Lepanthes en 3D · Método de reconstrucción · Orchidarc</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F6F1E7;--ink:#2A0E27;--forest:#1C0619;--moss:#5B4A58;--ochre:#B8005F;--gold:#9A7420;--rule:rgba(42,14,39,.18);--ocre:#8A5A00}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 Assistant,"Segoe UI","Helvetica Neue",sans-serif}
+a{color:inherit}.wrap{max-width:1220px;margin:auto;padding:0 32px}
+.ticker{background:#E4007C;color:#fff;overflow:hidden}.ticker div{display:flex;gap:48px;white-space:nowrap;padding:8px 0;font:700 .68rem Assistant,"Segoe UI",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.nav{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.96);border-bottom:1px solid rgba(42,14,39,.1);backdrop-filter:blur(10px)}.nav-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand img{width:40px;height:40px;object-fit:contain;border-radius:50%}.brand-title{display:block;font:700 1.35rem/1 Cambria,Georgia,"Times New Roman",serif}.brand-sub{display:block;margin-top:3px;font:700 .62rem Assistant,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.58}.links{display:flex;gap:22px;flex-wrap:wrap;font:700 .72rem Assistant,sans-serif;letter-spacing:.1em;text-transform:uppercase}.links a{text-decoration:none}.links .active{color:var(--ochre);border-bottom:1px solid var(--ochre)}
+.draft{margin:28px auto 0;max-width:1156px;border:1px solid var(--gold);background:#fff;padding:12px 18px;font:600 .9rem/1.45 Assistant,sans-serif;color:var(--moss)}.draft b{color:var(--ochre);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;margin-right:8px}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;padding:64px 32px 40px;position:relative}
+.hero .gilt{position:absolute;inset:24px 16px 8px;border:2px solid var(--gold);pointer-events:none}.hero .gilt::after{content:"";position:absolute;inset:6px;border:1px solid var(--gold)}
+.hero>div,.hero>figure{position:relative;z-index:1;padding:24px}
+.eyebrow{display:block;color:var(--ochre);font:700 .72rem Assistant,sans-serif;letter-spacing:.18em;text-transform:uppercase;margin:0 0 14px}
+.hero h1{margin:0;color:var(--forest);font:700 clamp(2.4rem,5vw,4.4rem)/1 Cambria,Georgia,"Times New Roman",serif;letter-spacing:-.01em}.hero h1 em{color:var(--ochre)}
+.lede{max-width:640px;margin:22px 0 0;color:rgba(42,14,39,.8);font:italic 1.25rem/1.45 Georgia,Cambria,serif}.byline{margin-top:20px;color:rgba(42,14,39,.6);font:700 .78rem Assistant,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.hero figure{margin:0}.mount{background:#fff;border:1px solid var(--gold);padding:12px}.mount img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}.hero figcaption{margin-top:10px;font:italic .95rem Georgia,serif;color:var(--moss)}
+.layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;padding-top:24px;padding-bottom:96px}
+.toc{position:sticky;top:100px;align-self:start;font:600 .9rem/1.35 Assistant,sans-serif}.toc h2{font:700 .72rem Assistant,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--ochre);margin:0 0 12px}.toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--gold)}.toc li a{display:block;padding:6px 0 6px 14px;text-decoration:none;color:var(--moss)}.toc li a:hover{color:var(--ochre)}.toc li span{display:inline-block;min-width:28px;font:italic 700 .9rem Georgia,serif;color:var(--ochre)}
+.article{max-width:860px}
+.article h2{margin:64px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--gold);color:var(--forest);font:700 clamp(1.9rem,3.4vw,2.8rem)/1.05 Cambria,Georgia,serif;scroll-margin-top:96px}
+.article .eyebrow{margin-top:72px;margin-bottom:-48px}.article>h2:first-child{margin-top:0}
+.article h3{margin:36px 0 10px;color:var(--forest);font:700 1.35rem/1.2 Cambria,Georgia,serif}
+.article p{overflow-wrap:anywhere;margin:0 0 14px;color:rgba(42,14,39,.85)}.article i{font-family:Georgia,serif}
+.pending,.article .pending{color:var(--ocre);font-style:italic}.article p.eyebrow{color:var(--ochre)}.lede i{font-style:normal}
+.caption{font-size:.95rem;margin-top:22px!important}
+.tbl{overflow-x:auto;margin:10px 0 22px;background:#fff;border:1px solid var(--gold)}
+table{border-collapse:collapse;width:100%;font-size:.92rem;line-height:1.45}th{background:#ECE3D2;text-align:left;padding:9px 11px;border-bottom:1px solid var(--gold);font-weight:700;vertical-align:bottom}td{padding:9px 11px;border-top:1px solid #E5DAC4;vertical-align:top}tr.alt td{background:#FAF6EE}td+td,th+th{border-left:1px solid #EDE3CF}
+aside.box{margin:28px 0;background:#fff;border-radius:18px;border-top:6px solid #E8D3AE;padding:20px 24px;box-shadow:0 1px 0 rgba(42,14,39,.06)}aside.box .eyebrow{margin:0 0 8px!important}aside.box p{font-size:.98rem}
+aside.rule{margin:24px 0;border:1px solid var(--gold);border-left:4px solid var(--ochre);background:#fff;padding:18px 22px}aside.rule p{font:700 1.2rem/1.35 Cambria,Georgia,serif;color:var(--forest)}aside.rule .eyebrow{margin:0 0 6px!important;font:700 .72rem Assistant,sans-serif}
+.star{display:flex;align-items:center;gap:14px;margin:48px 0;color:var(--gold)}.star::before,.star::after{content:"";flex:1;border-top:1px solid var(--gold)}
+.footer{background:var(--forest);color:var(--paper);padding:56px 0 28px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}.footer h2{margin:0 0 12px;color:#FF5FAE;font:700 2.4rem/1 Cambria,Georgia,serif}.footer h3{margin:0 0 14px;color:#FF5FAE;font:700 .72rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase}.footer p,.footer li{color:rgba(246,241,231,.72)}.footer ul{list-style:none;margin:0;padding:0}.footer li{margin-bottom:9px}.copy{margin-top:42px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);color:rgba(246,241,231,.45);font:700 .68rem Assistant,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+@media(max-width:980px){.layout{grid-template-columns:minmax(0,1fr);gap:24px}.toc{position:static}.hero{grid-template-columns:1fr}.hero figure{max-width:420px}}
+@media(max-width:820px){.nav-inner{align-items:flex-start;flex-direction:column;padding:16px 0}.wrap,.hero{padding-left:20px;padding-right:20px}.footer-grid{grid-template-columns:1fr}.draft{margin-left:20px;margin-right:20px}}
+/* ---- dynamic components ---- */
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;pointer-events:none}.progress span{display:block;height:100%;width:0;background:#E4007C}
+.toc li a.on{color:var(--ochre);font-weight:700;border-left:2px solid var(--ochre);margin-left:-1px}
+.flow{list-style:none;margin:18px 0 8px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;counter-reset:f}
+.flow li{position:relative}.flow li+li::before{content:"";position:absolute;left:-10px;top:34px;width:10px;border-top:1px solid var(--gold)}
+.flow a{display:flex;flex-direction:column;gap:6px;height:100%;padding:14px 14px 16px;background:#fff;border:1px solid var(--gold);border-top:5px solid #E8D3AE;border-radius:14px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.flow a:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(42,14,39,.08)}
+.flow__n{font:italic 700 1.6rem/1 Georgia,serif;color:var(--ochre)}.flow__t{font:700 .98rem/1.25 Cambria,Georgia,serif;color:var(--forest)}.flow__w{margin-top:auto;font:700 .66rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--moss)}
+.plates.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.plate{margin:22px 0}.plate__mount{display:block;width:100%;padding:14px;background:#fff;border:1px solid var(--gold);cursor:zoom-in;position:relative}
+.plate__mount::before,.plate__mount::after{content:"";position:absolute;width:16px;height:16px;border:2px solid var(--gold)}
+.plate__mount::before{top:5px;left:5px;border-right:0;border-bottom:0}.plate__mount::after{bottom:5px;right:5px;border-left:0;border-top:0}
+.plate img{display:block;width:100%;height:auto}.plate figcaption{margin-top:8px;font:italic .92rem/1.4 Georgia,serif;color:var(--moss)}.plate .pl{font-style:normal;font-weight:700;color:var(--ochre);margin-right:4px}
+.tabs{margin:26px 0;background:#fff;border:1px solid var(--gold);border-radius:18px;padding:18px 20px 6px}
+.tabs__label{font:700 .72rem Assistant,sans-serif!important;letter-spacing:.18em;text-transform:uppercase;color:var(--ochre)!important;margin:0 0 10px!important}
+.tabs__list{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tabs__list button,.chips button{font:700 .82rem Assistant,sans-serif;padding:7px 14px;border-radius:999px;border:1px solid var(--gold);background:var(--paper);color:var(--ink);cursor:pointer}
+.tabs__list button[aria-selected=true],.chips button[aria-pressed=true]{background:#E4007C;border-color:#E4007C;color:#fff}
+.tabs__panel .plate{margin:8px 0 14px}.tabs__panel .plate__mount{border-color:#E8D3AE}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+tr[data-g].dim td{opacity:.28}tr[data-g].hit td{background:#FCEFF6}
+.wizard{margin:18px 0 6px;background:#fff;border:1px solid var(--gold);border-radius:18px;border-top:6px solid #E8D3AE;padding:20px 24px 24px}
+.wizard__head{display:flex;justify-content:space-between;align-items:center;gap:12px}.wizard__head .eyebrow{margin:0!important}
+.wizard__reset{font:700 .78rem Assistant,sans-serif;background:none;border:0;color:var(--moss);text-decoration:underline;cursor:pointer}
+.wizard__path{list-style:none;margin:12px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.wizard__path li{font:600 .78rem/1.3 Assistant,sans-serif;color:var(--moss);background:var(--paper);border:1px solid #E5DAC4;border-radius:999px;padding:4px 10px}
+.wizard__path li b{color:var(--ochre)}
+.wizard__q{font:700 1.45rem/1.25 Cambria,Georgia,serif;color:var(--forest);margin:0 0 6px}.wizard__h{color:var(--moss);font-size:.95rem;margin:0 0 16px}
+.wizard__opts{display:flex;flex-wrap:wrap;gap:10px}
+.wizard__opts button{font:700 .95rem Assistant,sans-serif;padding:10px 22px;border-radius:999px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;transition:background .15s}
+.wizard__opts button:hover{background:var(--paper)}.wizard__opts button.go{background:#E4007C;border-color:#E4007C;color:#fff}
+.wizard__res{border-left:4px solid #0B7A70;background:#F1F8F6;padding:14px 18px;border-radius:0 12px 12px 0;margin-bottom:14px}
+.wizard__res strong{display:block;font:700 1.25rem/1.25 Cambria,Georgia,serif;color:var(--forest);margin-bottom:4px}.wizard__res span{color:var(--moss);font-size:.95rem}
+.wizard__res a{color:#006B62;font-weight:700}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.wizard__card>*{animation:rise .25s ease}
+.pipe{margin:14px 0 8px;background:#fff;border:1px solid var(--gold);border-radius:18px;padding:18px 20px}
+.pipe__stages{display:flex;gap:8px;margin-bottom:10px}.pipe__stages span{border-bottom:2px solid var(--gold);padding-bottom:4px;font:700 .68rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pipe__grid{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
+.pipe__step{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:74px;padding:9px 10px;border-radius:12px;border:1px solid;background:#fff;font:600 .78rem/1.2 Assistant,sans-serif;color:var(--ink);text-align:left;cursor:pointer;transition:transform .15s}
+.pipe__step span{font:italic 700 1.1rem/1 Georgia,serif}.pipe__step:hover,.pipe__step.on{transform:translateY(-2px)}
+.pipe__step.ok{border-color:#0B7A70;background:#F1F8F6}.pipe__step.ok span{color:#006B62}
+.pipe__step.prov{border-color:#C99A2E;background:#FFF7E0}.pipe__step.prov span{color:#8A5A00}
+.pipe__step.plan{border-style:dashed;border-color:#B9AFA0;background:#fff}.pipe__step.plan span{color:var(--moss)}
+.pipe__step.on{box-shadow:0 0 0 2px #E4007C}
+.pipe__detail{margin-top:14px;min-height:64px;padding:12px 16px;background:var(--paper);border-radius:12px}.pipe__detail b{font:700 1.05rem Cambria,Georgia,serif;color:var(--forest)}.pipe__detail em{font-style:normal;font:700 .7rem Assistant,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--ochre);margin-left:8px}.pipe__detail p{margin:4px 0 0!important;font-size:.95rem}
+.pipe__legend{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 0!important;font:600 .78rem Assistant,sans-serif}.pipe__legend span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1px solid}
+.pipe__legend .ok::before{background:#F1F8F6;border-color:#0B7A70}.pipe__legend .prov::before{background:#FFF7E0;border-color:#C99A2E}.pipe__legend .plan::before{border-style:dashed;border-color:#B9AFA0}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
+.tile{background:#fff;border:1px solid var(--gold);border-top:5px solid #E8D3AE;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.tile__v{font:700 2rem/1.05 Cambria,Georgia,serif;color:var(--forest)}.tile__v small{font-size:.95rem;margin-left:4px;color:var(--ochre)}
+.tile__k{font:700 .72rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);margin-top:6px}.tile__d{font-size:.85rem;color:var(--moss)}
+details.more{margin:6px 0 22px}details.more summary{cursor:pointer;font:700 .82rem Assistant,sans-serif;color:var(--ochre);letter-spacing:.04em}details.more .tbl{margin-top:10px}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(28,6,25,.86);display:flex;align-items:center;justify-content:center;padding:4vh 4vw}
+.lightbox[hidden]{display:none}.lightbox img{max-width:100%;max-height:90vh;background:#fff;padding:16px;border:1px solid var(--gold)}
+.lightbox__close{position:absolute;top:18px;right:22px;font:700 .8rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:none;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:7px 14px;cursor:pointer}
+@media(max-width:980px){.flow{grid-template-columns:1fr 1fr}.flow li+li::before{display:none}.pipe__grid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:620px){.plates.two,.tiles{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.pipe__grid{grid-template-columns:repeat(2,1fr)}.pipe__stages{display:none}.tile__v{font-size:1.7rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .8rem/1.6 Assistant,sans-serif;color:var(--moss)}p.pipe__stages b{font:700 .68rem Assistant,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ochre);margin:0 6px 0 14px}p.pipe__stages b:first-child{margin-left:0}
+.mount img{aspect-ratio:auto!important;object-fit:contain!important;background:#000}
+.hero .mount{display:block;width:100%;cursor:zoom-in}
+.cases{padding:18px 20px 20px}.cases .tabs__list button i{font-family:Georgia,serif}
+.case{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:start}
+.case__plate{margin:0}.case__plate img{background:#000}
+.case__eyebrow{font:700 .7rem Assistant,sans-serif!important;letter-spacing:.16em;text-transform:uppercase;color:var(--ochre)!important;margin:4px 0 2px!important}
+.case h3{margin:0 0 12px!important;font-size:1.7rem!important}
+.case__lvl{display:flex;align-items:center;gap:10px;margin-bottom:14px}.case__lvl b{font:700 .85rem Assistant,sans-serif;color:var(--forest)}
+.case__k{font:700 .68rem Assistant,sans-serif!important;letter-spacing:.14em;text-transform:uppercase;color:var(--moss)!important;margin:0!important}
+.meter{display:inline-flex;gap:4px}.meter span{width:22px;height:8px;border-radius:4px;background:#EDE3CF}.meter span.on{background:#E4007C}
+.case dl{margin:0 0 14px;display:grid;grid-template-columns:1fr;gap:2px}.case dt{font:700 .68rem Assistant,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--moss);margin-top:8px}.case dd{margin:0;font-size:.95rem;color:rgba(42,14,39,.86)}
+.route{list-style:none;margin:6px 0 10px;padding:0;display:flex;flex-direction:column;gap:6px}
+.route li{position:relative;padding:7px 12px 7px 30px;background:var(--paper);border:1px solid #E5DAC4;border-radius:999px;font:600 .85rem/1.3 Assistant,sans-serif}
+.route li::before{content:"";position:absolute;left:12px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--gold)}
+.route li:last-child{background:#FCEFF6;border-color:#E4007C}.route li:last-child::before{background:#E4007C}
+.case__note{font:italic .95rem/1.45 Georgia,serif!important;color:var(--moss)!important}
+.case__obs{margin:10px 0 0;display:flex;gap:10px;align-items:flex-end}.case__obs img{width:120px;height:120px;object-fit:cover;border:1px solid var(--gold);padding:4px;background:#fff}.case__obs figcaption{font:italic .82rem Georgia,serif;color:var(--moss)}
+@media(max-width:820px){.case{grid-template-columns:1fr}}
+.tabs__panel[hidden]{display:none!important}
+
+/* readability layer, Nov 2026 */
+.brand-sub{font-size:11px!important;white-space:nowrap}
+.links a{font-size:14px!important}
+.ticker span{font-size:12.5px!important}
+.draft,.draft b{font-size:14px!important}
+.eyebrow,.toc h2,.tabs__label,.tile__k,.case__k,.case__eyebrow,.pipe__stages b,.article dt,.footer h3{font-size:12.5px!important}
+.byline{font-size:14px!important}
+.flow__w{font-size:13px!important}
+.copy{font-size:13px!important}
+.wizard__reset,.pipe__step,.tabs__list button,.chips button,details.more>summary{font-size:14.5px!important}
+.pipe__legend span,.pipe__detail em{font-size:14px!important}
+.pipe__stages{font-size:14.5px!important}
+.plate figcaption,.case__obs figcaption,.caption,figure figcaption{font-size:14.5px!important;line-height:1.5}
+.tile__d,.route li,.case__lvl b,.toc a{font-size:15px!important}
+.article td,.article th{font-size:15px}
+/* ---- 3D model viewer (Fig. 6.6) ---- */
+.m3d{position:relative;margin:26px 0 0;aspect-ratio:16/10;background:#1C0619 url(/images/lepanthes-3d/poster-v13.jpg) center/cover no-repeat;border:1px solid var(--gold);box-shadow:0 0 0 4px #fff,0 0 0 5px var(--gold)}
+.m3d model-viewer{display:block;width:100%;height:100%;background:transparent;--poster-color:transparent}
+.m3d__load{white-space:nowrap;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border:0;border-radius:999px;background:#E4007C;color:#fff;font:700 15px/1 Assistant,"Segoe UI",sans-serif;letter-spacing:.06em;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.m3d__load span{font-weight:400;opacity:.85;font-size:13px}.m3d__load:hover,.m3d__load:focus-visible{background:#B8005F;outline:2px solid #fff;outline-offset:2px}
+.m3d.is-loading .m3d__load{pointer-events:none;opacity:.7}.m3d.is-loading .m3d__load::after{content:"…"}
+.m3d__bar{position:absolute;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px;opacity:0;pointer-events:none;transition:opacity .3s}
+.m3d.is-on .m3d__bar{opacity:1;pointer-events:auto}
+.m3d__bar button{padding:7px 13px;border:1px solid rgba(226,181,74,.7);border-radius:999px;background:rgba(28,6,25,.75);color:#F6F1E7;font:700 12.5px/1 Assistant,"Segoe UI",sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.m3d__bar button:hover,.m3d__bar button:focus-visible,.m3d__bar button[aria-pressed=true]{background:#E2B54A;color:#1C0619;outline:none}
+.m3d__key{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;margin:14px 0 0!important;padding:0!important}
+.m3d__key li{display:flex;align-items:center;gap:7px;font-size:14px;margin:0!important}.m3d__key i{width:13px;height:13px;border-radius:50%;border:1px solid rgba(0,0,0,.18);display:inline-block}
+@media(max-width:640px){.m3d{aspect-ratio:4/5}.m3d__bar{left:8px;right:8px;bottom:8px}.m3d__bar button{padding:6px 10px;font-size:11.5px}}
+.m3d.is-on{background-image:none}
+.soon{font-style:italic;color:#5B4A58;margin:0 0 18px}.lang{display:flex;flex:0 0 auto;margin-left:18px;border:1px solid #D8CBB0;border-radius:999px;overflow:hidden;background:#fff}.lang a{padding:7px 13px;font:700 13px/1 Assistant,"Segoe UI",sans-serif;letter-spacing:.1em;color:#2A0E27;text-decoration:none}.lang a:hover{color:#B8005F}.lang a[aria-current]{background:#1C0619;color:#fff}.gloss{margin:0;display:grid;grid-template-columns:minmax(160px,240px) 1fr;gap:10px 22px}.gloss dt{font-weight:700;color:var(--forest)}.gloss dd{margin:0}@media(max-width:640px){.gloss{grid-template-columns:1fr;gap:2px}.gloss dd{margin-bottom:10px}}.article code{font-size:.9em;background:#fff;padding:1px 5px;border-radius:4px;word-break:break-all}.article h2 .n{color:var(--ochre);font-style:italic;margin-right:.45em}.article p.ref{padding-left:1.6em;text-indent:-1.6em;font-size:.95rem}</style>
+</head>
+<body>
+<div class="ticker"><div><span>Métodos · Lepanthes en 3D</span><span>Modelo v13 · Diciembre de 2026</span><span>Tres vistas apiladas</span><span>Proyecto Rufford «El Oro del Cofre»</span></div></div>
+<nav class="nav"><div class="wrap nav-inner"><a class="brand" href="/"><img src="/images/logo-mark.png" alt="Orchidarc"><span><span class="brand-title">Orchidarc</span><span class="brand-sub">UK charity · registered 2024</span></span></a><div class="links"><a href="/films.html">Films</a><a href="/herbarium.html">Species</a><a href="/gallery.html">Gallery</a><a class="active" href="/research.html">Research</a><a href="/about.html">About</a><a href="/stories.html">Stories</a></div><div class="lang" role="group" aria-label="Idioma / Language"><a href="/lepanthes-3d.html" lang="es" hreflang="es" aria-current="page">ES</a><a href="/lepanthes-3d-en.html" lang="en" hreflang="en">EN</a></div></div></nav>
+
+<header class="hero wrap"><div class="gilt" aria-hidden="true"></div>
+<div><span class="eyebrow">Métodos · Diciembre de 2026</span>
+<h1>Una flor de <em>Lepanthes</em> en tres dimensiones</h1>
+<p class="lede">Método para reconstruir, órgano por órgano, una flor de pocos milímetros a partir de tres fotografías apiladas, con su color, sus papilas y una medida de cuánto se ajusta a las fotos.</p>
+<div class="byline">Andrés Ramos Roldán · Orchidarc · Proyecto Rufford «El Oro del Cofre»</div></div>
+<figure><button class="mount plate__mount" data-lightbox="/images/lepanthes-3d/poster-v13.jpg" aria-label="Ampliar la imagen"><img src="/images/lepanthes-3d/poster-v13.jpg" alt="Modelo 3D de Lepanthes sp. nov. en color, en vista oblicua sobre fondo oscuro"></button><figcaption><i>Lepanthes</i> sp. nov., modelo v13, en vista oblicua.</figcaption></figure>
+</header>
+<div class="wrap layout">
+<nav class="toc" aria-label="Contenido"><h2>Contenido</h2><ol><li><a href="#resumen">Resumen</a></li><li><a href="#metodo"><span>1</span>El método en diez pasos</a></li><li><a href="#material"><span>2</span>Material y fotografía</a></li><li><a href="#camaras"><span>3</span>Cámaras y escala</a></li><li><a href="#morfologia"><span>4</span>Reglas morfológicas</a></li><li><a href="#geometria"><span>5</span>Geometría por órganos</a></li><li><a href="#superficie"><span>6</span>Detalle de superficie</a></li><li><a href="#color"><span>7</span>Color</a></li><li><a href="#control"><span>8</span>Control de calidad</a></li><li><a href="#descartado"><span>9</span>Lo que no funcionó</a></li><li><a href="#limitaciones"><span>10</span>Limitaciones</a></li><li><a href="#archivos"><span>11</span>Versiones y archivos</a></li><li><a href="#referencias">Referencias</a></li></ol></nav>
+<main class="article">
+<h2 id="resumen">Resumen</h2>
+<p>Las flores de <i>Lepanthes</i> miden pocos milímetros, tienen pétalos bilobados y un labelo de dos láminas que abraza la columna. Ninguna fotografía aislada muestra cómo encajan esas piezas en el espacio. Esta página describe cómo se construye un modelo tridimensional de una flor de <i>Lepanthes</i> sp. nov., una especie aún no descrita del proyecto Rufford «El Oro del Cofre», a partir de tres pilas de enfoque tomadas desde tres ángulos. El método forma parte de la Parte VI del <a href="/lcdp.html#documentacion-tridimensional">manual LCDP</a>.</p>
+<p>Cada órgano es un sólido propio. Su forma sale de los contornos de ese órgano en las tres fotografías, vistos a través de cámaras calibradas; la profundidad de enfoque solo da el punto de partida. Las papilas son geometría real, colocadas donde aparecen en las fotos, y el color se proyecta desde las mismas imágenes. El modelo se acepta solo después de renderizarlo desde las tres cámaras y compararlo con las fotografías.</p>
+<div class="m3d" data-m3d><model-viewer src="/models/lepanthes-sp-nov-v13.glb" camera-controls touch-action="pan-y" interaction-prompt="none" exposure="1" shadow-intensity="0" tone-mapping="aces" camera-target="0m 0m 0m" camera-orbit="-30deg 40deg 110%" alt="Modelo tridimensional de Lepanthes sp. nov., versión v13, con color"><button type="button" class="m3d__load">Ver el modelo 3D <span>3,5 MB</span></button></model-viewer><div class="m3d__bar" role="group" aria-label="Vistas del modelo"><button type="button" data-orbit="90deg 90deg auto">Lateral</button><button type="button" data-orbit="0deg 0deg auto">Frontal</button><button type="button" data-orbit="0deg 90deg auto">Ventral</button><button type="button" data-orbit="-30deg 40deg 110%">Oblicua</button></div></div>
+<p class="caption"><b>Figura 1.</b> Modelo v13 de <i>Lepanthes</i> sp. nov. (versión ligera, 605 162 triángulos), con el color de las fotografías. Arrastra para girarlo y usa la rueda o dos dedos para acercarte. Los botones colocan la cámara en las tres vistas fotografiadas. La escala es provisional (sección 10).</p>
+<div class="tiles"><div class="tile"><span class="tile__v">15 µm</span><span class="tile__k">Distancia mediana</span><span class="tile__d">del contorno fotografiado a la silueta del modelo (40 µm en v12d)</span></div><div class="tile"><span class="tile__v">82 %</span><span class="tile__k">Solape medio</span><span class="tile__d">entre órgano modelado y contorno, en doce comparaciones (72 % en v12d)</span></div><div class="tile"><span class="tile__v">2–41 µm</span><span class="tile__k">Triangulación</span><span class="tile__d">residuo de los puntos homólogos entre las vistas frontal y lateral</span></div></div>
+<h2 id="metodo"><span class="n">1</span>El método en diez pasos</h2>
+<ol><li>Tomar tres fotografías apiladas limpias, más o menos en ángulo recto, y dibujar un contorno corregido por órgano y por foto (SVG, Inkscape).</li><li>Resolver las tres poses de cámara con puntos anatómicos visibles en al menos dos fotos.</li><li>Comprobar cada pose por triangulación antes de usarla. Un buen par de fotos coincide en unos 20 a 40 µm.</li><li>Decidir qué órganos existen a partir de la morfología, no de la malla.</li><li>Construir cada órgano a partir de sus <b>contornos</b> en las tres fotos. La profundidad de enfoque es solo un valor inicial.</li><li>Usar la simetría como dato adicional: el contorno de un órgano lejano es otra vista del cercano.</li><li>Unir los órganos con transiciones suaves de campo de distancias, solo donde la planta los une.</li><li>Añadir papilas, pelos y células como geometría real, en las posiciones detectadas en las fotos.</li><li>Quitar los destellos del flash y proyectar el color con una prueba de visibilidad por texel.</li><li>Renderizar desde las tres cámaras, poner cada render junto a su foto, anotar lo que falla y volver al paso que lo causó.</li></ol>
+<aside class="box"><b>El cambio decisivo de la versión v13.</b> Los contornos vistos desde cámaras calibradas sustituyeron a la profundidad de enfoque como fuente de la forma. La profundidad de enfoque había dejado el ápice del sépalo dorsal 0,27 mm demasiado bajo; la triangulación de los puntos homólogos coincide entre vistas con 2 a 41 µm de residuo.</aside>
+<h2 id="material"><span class="n">2</span>Material y fotografía</h2>
+<p>Una flor fresca de <i>Lepanthes</i> sp. nov., con pedicelo, ovario, bráctea y un botón vecino en el encuadre. La localidad no se publica.</p>
+<div class="tbl"><table>
+<tr><th>Elemento</th><th>Caso de estudio</th></tr>
+<tr><td>Cámara y óptica</td><td>OM System OM-1 Mark II; Laowa 60 mm 2x macro con adaptador Canon–OM (algo más de 2x)</td></tr>
+<tr class="alt"><td>Enfoque</td><td>Carril de enfoque de construcción propia</td></tr>
+<tr><td>Iluminación</td><td>Dos flashes Godox MF12 con difusores</td></tr>
+<tr class="alt"><td>Pilas</td><td>Lateral, 33 fotogramas; ventral, 61; frontal, 23</td></tr>
+<tr><td>Apilado</td><td>Helicon Focus 8.3.11, método C: imagen fusionada y capas alineadas (PNG RGBA, unos 5066 × 3840 px)</td></tr>
+<tr class="alt"><td>Contornos</td><td>Un SVG corregido a mano por foto para el centro de la flor y otro para sépalos y tallos (Inkscape)</td></tr>
+<tr><td>Máscaras</td><td>Un pelo suelto cruza los pétalos: no es flor y se enmascara en todas las fotos</td></tr>
+</table></div>
+<p>Las capas alineadas de Helicon guardan en el canal alfa la región que el programa consideró enfocada. Se exportan sin la última capa, que lleva la marca de agua, y se comprueba el sentido de la pila: en este caso las capas iban de lejos a cerca. La flor se volvió a montar entre vistas, así que cada vista tiene una pose propia (sección 3).</p>
+<h2 id="camaras"><span class="n">3</span>Cámaras y escala</h2>
+<p><b>Marco de la flor.</b> x va de izquierda a derecha, y hacia el sépalo dorsal y z hacia arriba, con el origen en la base de la columna. Los archivos exportados usan este marco; en Blender, el teclado numérico 1 da la vista ventral, el 7 la frontal y el 3 el lado cercano.</p>
+<p><b>Cada pose se comprueba por triangulación:</b> se marca el mismo punto en dos fotos, se resuelve su posición 3D y se lee el residuo.</p>
+<div class="tbl"><table>
+<tr><th>Punto homólogo</th><th>Fotos</th><th>Residuo máximo</th></tr>
+<tr><td>Viscidio</td><td>frontal + lateral</td><td>5 µm (8 µm del plano de simetría)</td></tr>
+<tr class="alt"><td>Ápices de los sépalos laterales</td><td>frontal + lateral</td><td>8 y 18 µm</td></tr>
+<tr><td>Ápice del sépalo dorsal</td><td>frontal + lateral</td><td>21 µm</td></tr>
+<tr class="alt"><td>Ápices de los pétalos</td><td>frontal + lateral</td><td>2 a 41 µm</td></tr>
+</table></div>
+<p><b>Pose ventral.</b> La pose anterior fallaba hasta 670 µm en los puntos homólogos, por lo que la foto ventral solo servía para el color. Ajustar rotación, desplazamiento y escala a seis puntos triangulados giró la cámara 5,7° y dejó un error cuadrático medio de 39 µm. Un punto (el lóbulo superior del pétalo lejano) se descartó como atípico, a 290 µm: lo marcado en la foto ventral no era el ápice del lóbulo. La foto ventral resolvió además una duda de la versión anterior: el suelo elevado de los sépalos, que en v12d era una inferencia, se ve en ella como una cúpula de tejido que sube hasta el anillo magenta.</p>
+<p><b>Escala.</b> Se fija por convención: 10 mm entre el ápice del sépalo dorsal y el punto medio de los ápices de los sépalos laterales. La óptica a 2x apunta a unos 7,6 mm, así que la escala real sigue abierta (sección 10).</p>
+<h2 id="morfologia"><span class="n">4</span>Reglas morfológicas</h2>
+<p>Qué órganos existen y cómo se unen se decide con la morfología del género, no a partir de la malla. Fuentes: Salazar y Soto Arenas (1996), Blanco y Barboza (2005) y Rykaczewski et al. (2025).</p>
+<ul><li><b>Sépalos.</b> El dorsal se une a los laterales solo en la base; los laterales se unen entre sí en parte de su longitud. No hay hendidura entre dorsal y laterales en el centro, y la separación entre los dos laterales es aguda.</li><li><b>Flor y tallo.</b> El ovario es ínfero, se ensancha hacia arriba, es casi cuadrado en sección cerca del ápice y pasa a la base de los sépalos sin hueco. Debajo, un escalón visible marca la articulación con el pedicelo.</li><li><b>Bráctea.</b> En embudo, con la boca oblicua y una lámina pequeña y aguda. De ella salen el pedicelo y el tallo del botón.</li><li><b>Pétalos.</b> Libres, más anchos que largos, bilobados y papilosos.</li><li><b>Labelo.</b> El cuerpo está fusionado a la base ventral de la columna. Dos conectivos pasan a ambos lados de la columna y llevan las láminas; el apéndice está donde se juntan.</li><li><b>Columna.</b> Sin pie, arqueada y más ancha en el ápice. En esta flor el ápice tiene una capucha crema, dos lóbulos rosados, polinios y viscidio anaranjados.</li><li><b>Papilas.</b> Unicelulares, de cónicas a lageniformes con el ápice redondeado, en labelo y pétalos.</li></ul>
+<div class="tbl"><table>
+<tr><th>Tema</th><th>Decisión</th></tr>
+<tr><td>Órganos</td><td>Sépalo dorsal, dos sépalos laterales, dos pétalos, labelo (dos láminas, dos almohadillas pilosas y apéndice), columna con capucha, polinios y viscidio, ovario con pedicelo, bráctea con pedúnculo y un botón</td></tr>
+<tr class="alt"><td>Láminas</td><td>Sólidos en forma de barra, no láminas enrolladas; un labelo continuo, separado de la columna salvo en la base (confirmado por la foto ventral)</td></tr>
+<tr><td>Pétalos</td><td>Sin uña: base ancha sobre el centro elevado, limbo que sube hacia fuera, 50 µm de grosor</td></tr>
+<tr class="alt"><td>Simetría</td><td>Las alturas de las partes ocultas salen del reflejo; cada pétalo usa su propio contorno frontal</td></tr>
+<tr><td>Sin reflejar</td><td>Botón, ovario y bráctea</td></tr>
+<tr class="alt"><td>Orden de trabajo</td><td>Geometría, después detalle de superficie y por último color</td></tr>
+</table></div>
+<h2 id="geometria"><span class="n">5</span>Geometría por órganos</h2>
+<h3>5.1 Sépalos</h3><p>Se unen los tres contornos frontales y la escotadura entre dorsal y laterales se cierra con un redondeo de 0,16 mm, solo cerca del centro. Las alturas de partida se corrigen con una función suave (spline de placa delgada, nodos cada 0,55 mm) que obliga a los contornos superior e inferior a coincidir con los contornos lateral y ventral, y a los tres ápices a caer en sus puntos triangulados. La cara superior lleva la cúpula central (0,085 mm bajo la base de la columna, meseta de 0,24 mm de radio, caída de 0,66 mm) y la inferior no, de modo que el centro es tejido macizo de unos 0,4 mm sobre el ovario. Grosor del limbo: 50 µm en el margen y 80 µm dentro.</p>
+<h3>5.2 Ovario, pedicelo, bráctea y botón</h3><p>El centro y la semianchura se leen a 9–17 alturas en las vistas ventral y lateral, y se construyen tubos elípticos. La articulación es un escalón en el radio, no un anillo. La profundidad del cuerpo del botón es una inferencia: queda oculto tras los sépalos en la foto lateral.</p>
+<h3>5.3 Láminas del labelo</h3><p>Cada contorno se convierte en un campo de distancias y se extiende a lo largo del eje de su cámara. La intersección redondeada de los tres campos (fusión de 0,15 mm) da directamente la sección en barra. Los contornos de la lámina lejana se añaden a través del reflejo, con 30 µm de holgura, lo que elimina el hombro demasiado lleno que dejan tres vistas. El contorno ventral no se aplica al tallo de la lámina, oculto tras las almohadillas, y el reflejo se hace respecto al plano propio del centro de la flor, girado unos 4° respecto al de los sépalos.</p>
+<h3>5.4 Almohadillas, apéndice, columna y capucha</h3><p>Primitivas colocadas sobre las vistas y fundidas entre sí. La capucha se inclina 36°, baja por delante y alta por detrás: una capucha vertical encajaba en la foto ventral pero quedaba demasiado alta en la lateral.</p>
+<h3>5.5 Pétalos</h3><p>Cada pétalo usa su propio contorno frontal, con alturas iniciales de v12d y la misma corrección que los sépalos. Cada ápice de lóbulo necesita un punto homólogo: sin él, el lóbulo inferior oculto del pétalo lejano subió 0,5 mm mientras todos los contornos seguían encajando.</p>
+<h3>5.6 Uniones</h3><p>El órgano que nace del otro es dueño de la transición. Penetra 25–30 µm en el vecino y su borde se hunde 10 µm bajo la superficie, para que no se vea escalón. Anchos de fusión: ovario 0,22 mm, columna 0,18 mm, pétalos 0,12 mm y labelo 0,05 mm.</p>
+<h2 id="superficie"><span class="n">6</span>Detalle de superficie</h2>
+<p><b>Tamaño de las papilas, medido.</b> En 94 papilas recortadas contra el fondo negro, la anchura a media altura tiene una mediana de 32 µm (rango intercuartílico 27–40) y la altura una mediana de 11 µm (percentil 90: 23 µm). La densidad de puntos brillantes en las caras de pétalos y láminas equivale a un espaciado hexagonal de 41–46 µm.</p>
+<p><b>Cómo encaja con una esfera de 25 µm.</b> Una esfera de 25 µm de radio que sobresale 12,5 µm mide 33 µm de ancho a media altura, y dos vecinas a 42–43 µm apenas se tocan. El radio es correcto, pero la esfera debe ir <b>hundida</b> en el limbo; apoyada en la superficie parece una cuenta.</p>
+<div class="tbl"><table>
+<tr><th>Parámetro</th><th>Valor</th><th>Origen</th></tr>
+<tr><td>Radio de la papila</td><td>25 µm, 7 % de variación</td><td>Decidido</td></tr>
+<tr class="alt"><td>Profundidad del centro</td><td>12,5 µm bajo la superficie; 3 µm en los márgenes de los pétalos</td><td>Ajustado a la anchura y altura medidas</td></tr>
+<tr><td>Espaciado</td><td>Mínimo 34 µm, igualado por repulsión de corto alcance; vecino mediano a 42 µm</td><td>Ajustado a la densidad medida</td></tr>
+<tr class="alt"><td>Pelos de las almohadillas</td><td>50–85 µm de largo, 4 µm de radio</td><td>Inferido de la foto ventral</td></tr>
+<tr><td>Células de los sépalos</td><td>Espaciado mínimo 34 µm; altura 4,5 µm</td><td>Espaciado medido; altura inferida</td></tr>
+</table></div>
+<p><b>Colocación.</b> Se detecta un punto brillante por papila o célula, se proyecta sobre el modelo y se acepta si no hay otro punto aceptado más cerca que el espaciado mínimo; las caras no vistas se rellenan al azar con el mismo espaciado. Alrededor del 40 % de las 6755 papilas y el 38 % de las 20 888 células de los sépalos están en una posición detectada. Las almohadillas llevan 891 pelos.</p>
+<h2 id="color"><span class="n">7</span>Color</h2>
+<ol><li><b>Quitar destellos.</b> Los puntos brillantes y desaturados respecto a la mediana local se sustituyen por píxeles cercanos sin destello; si no, el flash queda impreso en el tejido.</li><li><b>Visibilidad.</b> Un texel toma color de una foto solo si un rayo llega a la cámara, el píxel está fuera del contorno de cualquier otro órgano y no es fondo ni pelo.</li><li><b>Gana la mejor vista.</b> Peso igual al coseno a la quinta potencia, por una preferencia por órgano, rebajado donde el brillo cubre la mayor parte del tejido.</li><li><b>Filtros de color</b> para las piezas pequeñas del centro (capucha, columna, polinios), porque errores de 20–60 µm mezclarían una con otra.</li><li><b>Sépalos.</b> El mismo tejido se ve verde de frente y dorado de lado. La foto lateral se iguala a la frontal donde se solapan y la corrección se desvanece con la distancia, para que no quede borde.</li><li><b>Caras no vistas.</b> Primero la imagen reflejada y después el tejido más cercano.</li></ol>
+<p><b>Cuánto se observa.</b> Fracción de cada superficie que muestra al menos una foto:</p>
+<div class="tbl"><table>
+<tr><th>Superficie</th><th>Observada</th></tr>
+<tr><td>Cara superior de los sépalos</td><td>92 %</td></tr>
+<tr class="alt"><td>Cara inferior de los sépalos</td><td>18 %</td></tr>
+<tr><td>Pétalo cercano</td><td>61 %</td></tr>
+<tr class="alt"><td>Pétalo lejano</td><td>50 %</td></tr>
+<tr><td>Labelo</td><td>46 % (+17 % por reflejo)</td></tr>
+<tr class="alt"><td>Capucha de la antera</td><td>48 %</td></tr>
+<tr><td>Viscidio</td><td>46 %</td></tr>
+<tr class="alt"><td>Botón</td><td>46 %</td></tr>
+<tr><td>Bráctea</td><td>42 %</td></tr>
+<tr class="alt"><td>Ovario y pedicelo</td><td>33 %</td></tr>
+<tr><td>Columna</td><td>30 %</td></tr>
+<tr class="alt"><td>Polinios</td><td>21 %</td></tr>
+</table></div>
+<p>El color de las caras no observadas es inferido.</p>
+<h2 id="control"><span class="n">8</span>Control de calidad</h2>
+<p>Antes de aceptar una versión: (1) render desde las tres cámaras junto a las fotos, más una vista oblicua y otra desde abajo; (2) ajuste de cada órgano a su contorno corregido, junto a la versión anterior; (3) todos los órganos cerrados y todas las uniones en contacto (en v13 los 11 sólidos son estancos y las uniones penetran 25 µm o más); (4) buscar lo que los números no ven: pliegues, crestas, papilas como cuentas o manchas de color. La vista desde abajo es obligatoria: en v13 mostró una cara inferior negra de los sépalos que ninguna foto revelaba.</p>
+<figure class="plate"><button class="plate__mount" data-lightbox="/images/lepanthes-3d/v13-comparison.jpg" aria-label="Ampliar la figura 2"><img src="/images/lepanthes-3d/v13-comparison.jpg" alt="Fotografías lateral, ventral y frontal de la flor junto a los modelos v12d y v13 vistos desde las mismas cámaras" loading="lazy"></button><figcaption><span class="pl">Fig. 2</span> Las mismas tres cámaras en cada fila: fotografía, modelo v12d (noviembre) y modelo v13 (diciembre), con la misma luz.</figcaption></figure>
+<p><b>v12d frente a v13</b>, vistos a través de las mismas cámaras. El solape es la intersección sobre la unión con el contorno corregido; la distancia va del contorno a la silueta del modelo.</p>
+<div class="tbl"><table>
+<tr><th>Órgano</th><th>Foto</th><th>Solape v12d</th><th>Solape v13</th><th>Mediana v12d</th><th>Mediana v13</th><th>P90 v12d</th><th>P90 v13</th></tr>
+<tr><td>Sépalos</td><td>frontal</td><td>99 %</td><td><b>99 %</b></td><td>4 µm</td><td><b>0 µm</b></td><td>10 µm</td><td><b>61 µm</b></td></tr>
+<tr class="alt"><td>Sépalos</td><td>lateral</td><td>76 %</td><td><b>92 %</b></td><td>56 µm</td><td><b>9 µm</b></td><td>190 µm</td><td><b>115 µm</b></td></tr>
+<tr><td>Pétalo cercano</td><td>frontal</td><td>97 %</td><td><b>96 %</b></td><td>0 µm</td><td><b>0 µm</b></td><td>4 µm</td><td><b>22 µm</b></td></tr>
+<tr class="alt"><td>Pétalo cercano</td><td>lateral</td><td>60 %</td><td><b>75 %</b></td><td>44 µm</td><td><b>26 µm</b></td><td>115 µm</td><td><b>72 µm</b></td></tr>
+<tr><td>Pétalo cercano</td><td>ventral</td><td>74 %</td><td><b>83 %</b></td><td>27 µm</td><td><b>15 µm</b></td><td>121 µm</td><td><b>56 µm</b></td></tr>
+<tr class="alt"><td>Pétalo lejano</td><td>frontal</td><td>74 %</td><td><b>96 %</b></td><td>71 µm</td><td><b>0 µm</b></td><td>147 µm</td><td><b>48 µm</b></td></tr>
+<tr><td>Pétalo lejano</td><td>ventral</td><td>58 %</td><td><b>68 %</b></td><td>34 µm</td><td><b>15 µm</b></td><td>102 µm</td><td><b>59 µm</b></td></tr>
+<tr class="alt"><td>Lámina cercana</td><td>frontal</td><td>77 %</td><td><b>82 %</b></td><td>37 µm</td><td><b>22 µm</b></td><td>52 µm</td><td><b>76 µm</b></td></tr>
+<tr><td>Lámina cercana</td><td>lateral</td><td>84 %</td><td><b>86 %</b></td><td>29 µm</td><td><b>22 µm</b></td><td>80 µm</td><td><b>116 µm</b></td></tr>
+<tr class="alt"><td>Lámina cercana</td><td>ventral</td><td>55 %</td><td><b>76 %</b></td><td>72 µm</td><td><b>6 µm</b></td><td>115 µm</td><td><b>114 µm</b></td></tr>
+<tr><td>Lámina lejana</td><td>frontal</td><td>63 %</td><td><b>76 %</b></td><td>52 µm</td><td><b>25 µm</b></td><td>117 µm</td><td><b>83 µm</b></td></tr>
+<tr class="alt"><td>Lámina lejana</td><td>ventral</td><td>44 %</td><td><b>60 %</b></td><td>77 µm</td><td><b>52 µm</b></td><td>140 µm</td><td><b>85 µm</b></td></tr>
+</table></div>
+<p>La mediana de las doce distancias medianas baja de 40 µm en v12d a 15 µm en v13, y el solape medio sube del 72 % al 82 %. La distancia mediana mejora en 11 de las 12 comparaciones y es igual en una. El percentil 90 sube en cuatro casos; la mayoría de esos puntos están donde v13 une órganos a propósito y los contornos separados no (la costura cerrada entre sépalo dorsal y laterales, la base de los pétalos y el tallo de la lámina que entra en las almohadillas). El resto son ápices romos: los tres de los sépalos, el inferior del pétalo cercano y el extremo de la lámina cercana se quedan cortos.</p>
+<h2 id="descartado"><span class="n">9</span>Lo que no funcionó</h2>
+<div class="tbl"><table>
+<tr><th>Se probó</th><th>Resultado</th><th>En su lugar</th></tr>
+<tr><td>Profundidad de enfoque como fuente de la forma</td><td>Ápices desviados 0,2–0,3 mm</td><td>Contornos y triangulación</td></tr>
+<tr class="alt"><td>Profundidad más fina en pétalos y labelo</td><td>Ruido de papilas, superficies rotas</td><td>Papilas como geometría</td></tr>
+<tr><td>Reparar la malla de profundidad (v1 a v10)</td><td>El centro sigue roto</td><td>Un modelo por órgano</td></tr>
+<tr class="alt"><td>Elevar el suelo doblando una lámina fina (v12d)</td><td>Hueco tras la flor, hendidura abierta</td><td>Base maciza sobre el ovario</td></tr>
+<tr><td>Cuello de pétalo de 160 µm (v12b a v12d)</td><td>Parece una uña</td><td>Base ancha con transición</td></tr>
+<tr class="alt"><td>Sólido de vóxeles sí/no (v12)</td><td>Superficie picada</td><td>Campos de distancias</td></tr>
+<tr><td>Láminas como concha enrollada (v11)</td><td>No es la planta</td><td>Barras</td></tr>
+<tr class="alt"><td>Dos contornos por lámina</td><td>Forma de caja</td><td>Tres, más los reflejados</td></tr>
+<tr><td>Esferas apoyadas en la superficie</td><td>Cuentas</td><td>Hundirlas 12,5 µm</td></tr>
+<tr class="alt"><td>Promediar las fotos con sus destellos</td><td>Moteado blanco</td><td>Quitar antes los destellos</td></tr>
+<tr><td>ICP robusto tras los puntos homólogos</td><td>Peor, 79–140 µm</td><td>Mantener la solución de los puntos</td></tr>
+</table></div>
+<h2 id="limitaciones"><span class="n">10</span>Limitaciones y preguntas abiertas</h2>
+<ol><li><b>Escala real.</b> Una foto de un micrómetro con el mismo aumento decide entre 10 y 7,6 mm. El tamaño de las papilas escala con ella: 32 µm serían 24 µm.</li><li><b>Cara inferior de los sépalos y lado lejano del tallo.</b> Una pila más desde abajo sustituiría la mayor parte del color inferido.</li><li><b>Columna entre las láminas y parte trasera de la capucha:</b> inferidas. Una flor con una lámina retirada las mostraría.</li><li><b>Altura de las células de los sépalos.</b> Necesita MEB o una foto de canto nítida.</li><li><b>Lámina lejana y ápices.</b> La lámina lejana es todavía el peor ajuste en la vista ventral (52 µm), y los ápices de sépalos y láminas son más romos que en la foto.</li><li><b>Variación entre flores.</b> El modelo es una sola flor, desmontada y vuelta a montar entre fotos.</li></ol>
+<aside class="box"><b>Para el próximo ejemplar.</b> Mantener la flor en un solo soporte y girar el soporte, incluir una barra de escala, añadir una cuarta vista desde abajo y anotar el paso del carril.</aside>
+<h2 id="archivos"><span class="n">11</span>Versiones, archivos y reproducibilidad</h2>
+<div class="tbl"><table>
+<tr><th>Versión</th><th>Cambio principal</th></tr>
+<tr><td>v1 a v10</td><td>Una malla desde la profundidad de enfoque, reflejada y reparada</td></tr>
+<tr class="alt"><td>v11</td><td>Primeros modelos por órgano</td></tr>
+<tr><td>v12 a v12d</td><td>Láminas en barra, sépalos desde contornos, color, suelo elevado</td></tr>
+<tr class="alt"><td><b>v13</b></td><td>Cámara ventral resuelta; forma desde los contornos en tres fotos; base maciza, ovario, articulación, bráctea y botón; centro reconstruido; papilas, pelos y células; textura sin destellos</td></tr>
+</table></div>
+<p><b>Salidas.</b> Modelo ligero (605 162 triángulos, células de los sépalos como mapa de normales) y modelo completo (2 136 778 triángulos, células como geometría) en glTF 2.0, en milímetros y con un objeto por órgano. En Blender se abren con Archivo › Importar › glTF 2.0 y se ven en vista de material. La Figura 1 es una copia del modelo ligero comprimida para la web (3,5 MB, texturas a 2048 px).</p>
+<p><b>Reproducir.</b> Todo el proceso se ejecuta con un solo programa a partir de las tres fotos, los seis contornos SVG y las poses de cámara; tarda unos 16 minutos en dos núcleos y se ha probado desde una carpeta vacía. Una reconstrucción no es idéntica hasta el último triángulo, porque el muestreo y la simplificación varían. Dependencias: numpy, scipy, OpenCV, scikit-image, shapely, trimesh, Open3D, pymeshlab, xatlas, numba y Blender (bpy). Para solicitar los modelos completos o el código, escribe a <a href="mailto:andresr@orchidarc.org">andresr@orchidarc.org</a>.</p>
+<h2 id="referencias">Referencias</h2>
+<p class="ref">Blanco, M. A., y Barboza, G. (2005). Pseudocopulatory pollination in <i>Lepanthes</i> (Orchidaceae: Pleurothallidinae) by fungus gnats. <i>Annals of Botany</i>, 95(5), 763–772. https://doi.org/10.1093/aob/mci090</p>
+<p class="ref">Rykaczewski, M., Kapusta, M., Narajczyk, M., Łuszczek, D., Brzezicka, E., y Szlachetko, D. L. (2025). Floral anatomy and ultrastructure of <i>Lepanthes calodictyon</i>, <i>L. saltatrix</i> and <i>L. tentaculata</i> (Orchidaceae). <i>BMC Plant Biology</i>, 25, 1252. https://doi.org/10.1186/s12870-025-07141-1</p>
+<p class="ref">Salazar, G. A., y Soto Arenas, M. A. (1996). El género <i>Lepanthes</i> Sw. en México. <i>Orquídea (Méx.)</i>, n.s. 14, 1–231.</p>
+<p class="ref">Suncion, K., y Ramos Roldán, A. (2026). Documentación digital de Orchidaceae mediante LCDP. Orchidarc. <a href="/lcdp.html">orchidarc.org/lcdp</a></p>
+</main>
+</div>
+<footer class="footer"><div class="wrap"><div class="footer-grid"><div><h2>Orchidarc.</h2><p>UK-registered conservation NGO working to protect the wild orchids of Mexico through research, action and cinema.</p></div><div><h3>Research</h3><ul><li><a href="/research.html">Research overview</a></li><li><a href="/lepanthes.html">Lepanthes</a></li><li><a href="/herbarium.html">Herbarium</a></li></ul></div><div><h3>Contact</h3><ul><li><a href="mailto:andresr@orchidarc.org">andresr@orchidarc.org</a></li><li>Mexico · UK · Japan</li><li>Charity no. 1208062</li></ul></div></div><div class="copy">© Orchidarc 2024–2026 · Texto y modelo: A. Ramos Roldán</div></div></footer>
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="lightbox" hidden><button class="lightbox__close" aria-label="Cerrar">Cerrar</button><img alt=""></div>
+<script>(function(){
+// progress + scrollspy
+var bar=document.querySelector('.progress span');var links=[].slice.call(document.querySelectorAll('.toc a'));
+var heads=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
+function onScroll(){var h=document.documentElement;var p=h.scrollTop/(h.scrollHeight-h.clientHeight);bar.style.width=(p*100)+'%';
+ var cur=0;heads.forEach(function(el,i){if(el&&el.getBoundingClientRect().top<140)cur=i});links.forEach(function(a,i){a.classList.toggle('on',i===cur)})}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+// tabs
+document.querySelectorAll('[data-tabs]').forEach(function(t){var bs=t.querySelectorAll('[role=tab]');bs.forEach(function(b){b.addEventListener('click',function(){
+ bs.forEach(function(x){x.setAttribute('aria-selected',x===b);document.getElementById(x.getAttribute('aria-controls')).hidden=(x!==b)})})})});
+// matrix filter
+document.querySelectorAll('[data-filter]').forEach(function(c){var tb=document.getElementById(c.dataset.filter);var bs=c.querySelectorAll('button');
+ bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});var g=b.dataset.g;
+ tb.querySelectorAll('tr[data-g]').forEach(function(r){var m=g==='all'||r.dataset.g===g||r.dataset.g==='*';r.classList.toggle('dim',!m);r.classList.toggle('hit',m&&g!=='all')})})})});
+// lightbox
+var lb=document.querySelector('.lightbox'),lbi=lb.querySelector('img');
+document.querySelectorAll('[data-lightbox]').forEach(function(b){b.addEventListener('click',function(){lbi.src=b.dataset.lightbox;lbi.alt=b.querySelector('img').alt;lb.hidden=false;lb.querySelector('button').focus()})});
+function close(){lb.hidden=true;lbi.src=''}lb.addEventListener('click',function(e){if(e.target!==lbi)close()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)close()});
+// pipeline
+var pipe=document.getElementById('pipe');if(pipe){var det=pipe.querySelector('.pipe__detail');var steps=pipe.querySelectorAll('.pipe__step');
+ function show(b){steps.forEach(function(x){x.classList.toggle('on',x===b)});det.innerHTML='<b>'+b.dataset.n+'. '+b.dataset.name+'</b><em>'+b.dataset.st+'</em><p>'+b.dataset.desc+'</p>'}
+ steps.forEach(function(b){b.addEventListener('click',function(){show(b)})});show(steps[0])}
+// decision tree
+var T={
+ q0:{q:'¿El espécimen es apto?',h:'Antesis completa, piezas íntegras, polinario presente y orientación natural (3.1).',o:[['Sí','q1'],['No','r0']]},
+ r0:{r:'Elige otra flor o espera',d:'Si hay botones próximos a abrir, espera. Si no hay otra flor, documenta y registra las limitaciones en el pie de lámina.',s:'diagnostico-y-arbol-de-decisiones',sl:'3.1'},
+ q1:{q:'¿El carácter tiene valor diagnóstico?',h:'Sirve para distinguir o caracterizar el taxón dentro de su grupo.',o:[['Sí','q2'],['No','r1']]},
+ r1:{r:'No se añade panel',d:'Un carácter sin valor diagnóstico no justifica un panel aunque sea difícil de ver.'},
+ q2:{q:'¿Se aprecia con claridad en la representación base?',h:'Flor frontal y lateral, perianto, labelo, columna y polinario (2.1).',o:[['Sí','r2'],['No','q3']]},
+ r2:{r:'La representación base basta',d:'Cada panel responde a una necesidad que la representación existente no cubre. Aquí no la hay.'},
+ q3:{q:'¿Es visible desde fuera?',h:'¿O queda en una cavidad, bajo otra pieza o en el interior?',o:[['Sí','q4'],['No','q3b']]},
+ q3b:{q:'¿Lo revela otra orientación?',h:'Antes de intervenir el espécimen se prueba siempre otra vista.',o:[['Sí','r3a'],['No','r3b']]},
+ r3a:{r:'Vista complementaria',d:'Lateral, posterior o tres cuartos, según el carácter.',s:'anatomia-de-una-lcdp',sl:'2.1',n:'q4'},
+ r3b:{r:'Disección, sección o corte',d:'Fotografía antes de cada corte y conserva el contexto de la pieza en la flor.',s:'equipo-y-montaje',sl:'4.6',n:'q4'},
+ q4:{q:'¿Se ve, pero sin definición suficiente?',h:'El carácter existe en la imagen, pero no se lee bien.',o:[['Sí','q4b'],['No','q5']]},
+ q4b:{q:'¿Qué falta?',h:'Elige la causa principal.',o:[['Escala','r4a'],['Profundidad de campo','r4b'],['Luz, brillo o color','r4c']]},
+ r4a:{r:'Detalle a mayor aumento',d:'Estereomicroscopio o, si supera el rango macro, fotomicrografía.',s:'captura-y-procesamiento',sl:'4.1 · 5.3',n:'q5'},
+ r4b:{r:'Apilado de enfoque',d:'Registra el paso real del carril y comprueba la dirección de la pila.',s:'captura-y-procesamiento',sl:'5.2',n:'q5'},
+ r4c:{r:'Mejora del registro',d:'Luz rasante o dirigida, polarización cruzada contra brillos, exposición controlada y carta de color.',s:'equipo-y-montaje',sl:'4.3 · 4.4',n:'q5'},
+ q5:{q:'¿Se entiende su forma y su relación con otras piezas?',h:'Profundidad, curvatura, orientación respecto a la columna o al labelo.',o:[['Sí','q6'],['No','q5b']]},
+ q5b:{q:'¿Bastan una o dos vistas complementarias?',h:'Si harían falta muchas, la lámina se vuelve ilegible.',o:[['Sí','r5a'],['No','r5b']]},
+ r5a:{r:'Vista complementaria',d:'Incluye la vista que muestra la relación espacial que falta.',s:'anatomia-de-una-lcdp',sl:'2.1',n:'q6'},
+ r5b:{r:'Modelo tridimensional',d:'Se justifica por la información que añade, no por la técnica.',s:'documentacion-tridimensional',sl:'Parte VI',n:'q6'},
+ q6:{q:'¿La estructura cambia durante la preparación o la toma?',h:'Se deshidrata, se deforma, es translúcida o muy frágil.',o:[['Sí','r6a'],['No','r6b']]},
+ r6a:{r:'Captura temprana y control de humedad',d:'Fotografía primero lo más frágil, usa cámara húmeda y luz transmitida si es translúcida.',s:'equipo-y-montaje',sl:'4.5 · 4.6',end:1},
+ r6b:{r:'Listo',d:'Si en el recorrido se activó más de una respuesta, combina las estrategias comprobando que cada panel aporta algo nuevo.',end:1}};
+var W=document.getElementById('wizard');if(!W)return;var card=W.querySelector('.wizard__card'),path=W.querySelector('.wizard__path');var hist=[];
+function esc(s){return s}
+function render(id){var n=T[id];card.innerHTML='';
+ path.innerHTML=hist.map(function(x){return '<li>'+x[0]+' <b>'+x[1]+'</b></li>'}).join('');
+ if(n.q){card.innerHTML='<p class="wizard__q">'+n.q+'</p><p class="wizard__h">'+n.h+'</p><div class="wizard__opts">'+n.o.map(function(o,i){return '<button type="button" data-i="'+i+'">'+o[0]+'</button>'}).join('')+'</div>';
+  card.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){var o=n.o[+b.dataset.i];hist.push([n.q.replace(/^¿|\?$/g,''),o[0]]);render(o[1])})})}
+ else{var h='<div class="wizard__res"><strong>'+n.r+'</strong><span>'+n.d+(n.s?' Ver <a href="#'+n.s+'">'+n.sl+'</a>.':'')+'</span></div><div class="wizard__opts">';
+  if(n.n)h+='<button type="button" class="go" data-next>Seguir comprobando el carácter</button>';
+  h+='<button type="button" data-reset>Otro carácter</button></div>';card.innerHTML=h;
+  var nx=card.querySelector('[data-next]');if(nx)nx.addEventListener('click',function(){hist.push(['Resultado',n.r]);render(n.n)});
+  card.querySelector('[data-reset]').addEventListener('click',function(){hist=[['El espécimen es apto','Sí']];render('q1')})}}
+W.querySelector('.wizard__reset').addEventListener('click',function(){hist=[];render('q0')});render('q0');
+})();
+// 3D model viewer: loads model-viewer and the model only on request
+document.querySelectorAll('[data-m3d]').forEach(function(box){var mv=box.querySelector('model-viewer'),go=box.querySelector('.m3d__load'),bs=box.querySelectorAll('[data-orbit]');
+ function start(){if(box.classList.contains('is-loading')||box.classList.contains('is-on'))return;self.ModelViewerElement=self.ModelViewerElement||{};self.ModelViewerElement.dracoDecoderLocation='/js/draco/';box.classList.add('is-loading');
+  mv.addEventListener('load',function(){box.classList.remove('is-loading');box.classList.add('is-on');if(go)go.remove();bs[bs.length-1]&&bs[bs.length-1].setAttribute('aria-pressed','true');mv.focus&&mv.focus()},{once:true});
+  import('/js/model-viewer.min.js').catch(function(){box.classList.remove('is-loading')})}
+ if(go)go.addEventListener('click',start);
+ bs.forEach(function(b){b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){mv.cameraOrbit=b.dataset.orbit;bs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')})})})});
+</script>
+</body>
+</html>
