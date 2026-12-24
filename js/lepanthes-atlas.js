@@ -93,6 +93,7 @@ window.LepAtlas=function(el,o){
 
   /* ---- the raised relief ---- */
   function Relief(){
+    var probe=document.createElement('canvas');if(!(probe.getContext('webgl2')||probe.getContext('webgl')))return Promise.reject(new Error('no WebGL'));
     self.ModelViewerElement=self.ModelViewerElement||{};self.ModelViewerElement.dracoDecoderLocation='/js/draco/';
     var big=new Image(),mv,cv=document.createElement('canvas'),g=cv.getContext('2d'),tex=null,N=Math.min(window.innerWidth<900?1600:2600,3000);cv.width=N;cv.height=Math.round(N*.74);
     var paths={};keys.forEach(function(k){paths[k]=new Path2D(M.regions[k].d)});var borders=new Path2D(M.states);
