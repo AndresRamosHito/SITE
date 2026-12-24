@@ -3,103 +3,137 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lepanthes salvaterrae: Species Profile | Orchidarc</title>
-<meta name="description" content="Lepanthes salvaterrae, a recently described micro-endemic orchid from the cloud forests of central Veracruz, with macro photographs and new field records.">
-<link rel="canonical" href="https://www.orchidarc.org/lepanthes-salvaterrae">
-<meta property="og:site_name" content="Orchidarc">
-<meta property="og:type" content="article">
-<meta property="og:title" content="Lepanthes salvaterrae: Species Profile | Orchidarc">
-<meta property="og:description" content="Lepanthes salvaterrae, a recently described micro-endemic orchid from the cloud forests of central Veracruz, with macro photographs and new field records.">
-<meta property="og:url" content="https://www.orchidarc.org/lepanthes-salvaterrae">
-<meta property="og:image" content="https://www.orchidarc.org/images/lepanthes-key/salvaterrae-front-v5.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0B2C52">
-<link rel="icon" type="image/png" href="/images/favicon.png">
-<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-<link rel="preload" href="/fonts/besley-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/libre-franklin-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/orchidarc.css?v=20261224">
+<title>Lepanthes salvaterrae &mdash; Orchidarc</title>
+<meta name="description" content="Species profile: Lepanthes salvaterrae, a recently described micro-endemic cloud-forest orchid from central Veracruz.">
+<meta property="og:title" content="Lepanthes salvaterrae &mdash; Orchidarc">
+<meta property="og:description" content="Species profile: Lepanthes salvaterrae, a recently described micro-endemic cloud-forest orchid from central Veracruz.">
+<meta property="og:image" content="https://www.orchidarc.org/images/lepantes-sp-e.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
+:root{--paper:#F6F1E7;--ink:#2A0E27;--forest:#1C0619;--moss:#5B4A58;--ochre:#B8005F;--rule:rgba(42,14,39,.18);--soft:rgba(42,14,39,.1)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.58 Assistant,"Segoe UI","Helvetica Neue",sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1220px;margin:auto;padding:0 32px}
+.ticker{background:var(--forest);color:var(--paper);overflow:hidden}
+.ticker div{display:flex;gap:48px;white-space:nowrap;padding:8px 0;font:700 .68rem Assistant,"Segoe UI","Helvetica Neue",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.nav{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.96);border-bottom:1px solid var(--soft);backdrop-filter:blur(10px)}
+.nav-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:40px;height:40px;object-fit:contain;border-radius:50%}
+.brand-title{display:block;font:1.35rem/1 Cambria,Georgia,"Times New Roman",serif;font-weight:700}
+.brand-sub{display:block;margin-top:3px;font:700 .62rem Assistant,"Segoe UI","Helvetica Neue",sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.58}
+.links{display:flex;gap:22px;flex-wrap:wrap;font:700 .72rem Assistant,"Segoe UI","Helvetica Neue",sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.links .active{color:var(--ochre);border-bottom:1px solid var(--ochre)}
+.hero{padding:92px 32px 44px}
+.eyebrow{display:block;color:var(--moss);font:700 .72rem Assistant,"Segoe UI","Helvetica Neue",sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:22px}
+h1{max-width:15ch;margin:0;color:var(--forest);font:700 clamp(3.2rem,7.5vw,6.8rem)/.92 Cambria,Georgia,"Times New Roman",serif;letter-spacing:-.01em;font-weight:700}
+.lede{max-width:820px;margin:28px 0 0;color:rgba(42,14,39,.78);font-size:1.34rem;line-height:1.45}
 .cover{max-width:1220px;margin:0 auto 64px;padding:0 32px}
-.cover img{display:block;width:100%;height:auto;border:1px solid var(--rule);background:#000000}
+.cover img{display:block;width:100%;height:auto;border:1px solid var(--rule);background:#050505}
+figcaption{padding-top:12px;color:rgba(42,14,39,.62);font:700 .68rem/1.45 Assistant,"Segoe UI","Helvetica Neue",sans-serif;letter-spacing:.04em;text-transform:uppercase}
 .profile{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:start;margin-bottom:68px}
-.profile img{width:100%;height:auto;border:1px solid var(--rule);background:#000000}
-.datasheet{margin:0;border:1px solid var(--rule);padding:22px}
-.datasheet dt{color:var(--moss);font:500 .95rem var(--body);margin-top:16px}
+.profile img{width:100%;height:auto;border:1px solid var(--rule);background:#050505}
+.datasheet{margin:0;background:rgba(255,255,255,.28);border:1px solid var(--rule);padding:22px}
+.datasheet dt{color:var(--moss);font:700 .68rem Assistant,"Segoe UI","Helvetica Neue",sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-top:16px}
 .datasheet dt:first-child{margin-top:0}
 .datasheet dd{margin:5px 0 0;color:var(--forest);font-size:1.12rem}
 .prose{max-width:900px;margin:auto;padding-bottom:88px}
-.prose h2{margin:64px 0 18px;color:var(--forest);font:500 clamp(2.1rem,4vw,3.4rem)/1 var(--display);font-weight:500}
-.prose p{color:var(--ink);font-size:1.16rem;line-height:1.68}
+.prose h2{margin:64px 0 18px;color:var(--forest);font:700 clamp(2.1rem,4vw,3.4rem)/1 Cambria,Georgia,"Times New Roman",serif;letter-spacing:-.025em;font-weight:700}
+.prose p{color:rgba(42,14,39,.82);font-size:1.16rem;line-height:1.68}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:44px 0 70px}
-.gallery figure{margin:0;border:1px solid var(--rule);overflow:hidden}
-.gallery img{display:block;width:100%;height:auto;background:#000000}
+.gallery figure{margin:0;background:rgba(255,255,255,.22);border:1px solid var(--rule);overflow:hidden}
+.gallery img{display:block;width:100%;height:auto;background:#050505}
 .gallery figcaption{padding:12px 14px}
-.note{margin:36px 0;padding:22px;border-top:3px solid var(--ink);background:var(--glaze)}
-@media(max-width:820px){.profile,.gallery{grid-template-columns:1fr}
-.cover{padding-left:20px;padding-right:20px}
-}
+.note{margin:36px 0;padding:22px;border-left:4px solid var(--ochre);background:rgba(184,119,59,.1)}
+.footer{background:var(--forest);color:var(--paper);padding:56px 0 28px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}
+.footer h2{margin:0 0 12px;color:#FF5FAE;font:700 2.8rem/1 Cambria,Georgia,"Times New Roman",serif;font-weight:700}
+.footer h3{margin:0 0 14px;color:#FF5FAE;font:700 .72rem Assistant,"Segoe UI","Helvetica Neue",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.footer p,.footer li{color:rgba(246,241,231,.72)}
+.footer ul{list-style:none;margin:0;padding:0}
+.footer li{margin-bottom:9px}
+.copy{margin-top:42px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);color:rgba(246,241,231,.45);font:700 .68rem Assistant,"Segoe UI","Helvetica Neue",sans-serif;letter-spacing:.06em;text-transform:uppercase}
+@media(max-width:820px){.nav-inner{align-items:flex-start;flex-direction:column;padding:16px 0}.profile,.gallery,.footer-grid{grid-template-columns:1fr}.hero,.wrap,.cover{padding-left:20px;padding-right:20px}}
 </style>
-<link rel="stylesheet" href="/orchidarc-pages.css?v=20261224">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Orchidarc", "item": "https://www.orchidarc.org/"}, {"@type": "ListItem", "position": 2, "name": "Species", "item": "https://www.orchidarc.org/herbarium"}, {"@type": "ListItem", "position": 3, "name": "Lepanthes salvaterrae", "item": "https://www.orchidarc.org/lepanthes-salvaterrae"}]}, {"@type": "Article", "headline": "Lepanthes salvaterrae: Species Profile", "description": "Lepanthes salvaterrae, a recently described micro-endemic orchid from the cloud forests of central Veracruz, with macro photographs and new field records.", "image": "https://www.orchidarc.org/images/lepanthes-key/salvaterrae-front-v5.jpg", "url": "https://www.orchidarc.org/lepanthes-salvaterrae", "inLanguage": "en", "author": {"@type": "Organization", "name": "Orchidarc", "@id": "https://www.orchidarc.org/#org"}, "publisher": {"@id": "https://www.orchidarc.org/#org"}, "dateModified": "2026-12-24", "about": {"@type": "Taxon", "name": "Lepanthes salvaterrae", "taxonRank": "species", "parentTaxon": {"@type": "Taxon", "name": "Orchidaceae", "taxonRank": "family"}}}, {"@type": "NGO", "@id": "https://www.orchidarc.org/#org", "name": "Orchidarc", "url": "https://www.orchidarc.org/", "logo": "https://www.orchidarc.org/images/logo-mark.png"}]}</script>
+<link rel="stylesheet" href="/orchidarc-ds.css?v=20261103">
+<link rel="canonical" href="https://www.orchidarc.org/lepanthes-salvaterrae">
+<meta property="og:url" content="https://www.orchidarc.org/lepanthes-salvaterrae">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-<a class="skip" href="#content">Skip to content</a>
-<div class="ticker"><a href="/expeditions"><b>April 2027 orchid expedition, Veracruz and Oaxaca.</b> <span>Two groups of four</span></a></div>
-<header class="nav"><div class="wrap nav__inner"><a class="brand" href="/"><img class="brand__mark" src="/images/logo-mark.png" width="88" height="88" alt=""><span class="brand__text">Orchidarc</span></a><button class="nav__toggle" id="navtoggle" type="button" aria-controls="navlinks" aria-expanded="false">Menu</button><nav class="nav__links" id="navlinks" aria-label="Main"><a href="/herbarium" aria-current="true">Species</a><a href="/research">Research</a><a href="/reserve">Reserve</a><a href="/films">Films</a><a href="/expeditions">Expeditions</a><a href="/stories">Stories</a><a href="/about">About</a><a class="nav__cta" href="/take-action">Donate</a></nav></div></header>
-<main id="content">
-<section class="ph f-black on-dark"><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Orchidarc</a></li><li><a href="/herbarium">Species</a></li><li aria-current="page"><i class="latin">Lepanthes salvaterrae</i></li></ol></nav>
-<h1 class="ph__title"><em class="latin">Lepanthes salvaterrae</em></h1>
-<p class="ph__lede"><em>Lepanthes salvaterrae</em> is a recently described Mexican micro-endemic from the cloud forests of central Veracruz. Orchidarc documented additional populations during AOS-supported field expeditions in Summer 2025.</p>
-</div></section>
+<div class="ticker"><div><span>UK Charity no. 1208062</span><span>Field Season 2026 &mdash; Veracruz x Oaxaca</span><span>IUCN SSC Orchid Specialist Group</span><span>Reserve: 14 ha cloud forest</span></div></div>
+<nav class="nav"><div class="wrap nav-inner"><a class="brand" href="/"><img src="/images/logo-mark.png" alt="Orchidarc"><span><span class="brand-title">Orchidarc</span><span class="brand-sub">UK charity · registered 2024</span></span></a><div class="links"><a href="/films.html">Films</a><a class="active" href="/herbarium.html">Species</a><a href="/gallery.html">Gallery</a><a href="/research.html">Research</a><a href="/about.html">About</a><a href="/stories.html">Stories</a><a href="/store.html">Store</a></div></div></nav>
+
+<header class="hero wrap">
+<span class="eyebrow">Species profile · Pleurothallidinae</span>
+<h1><em>Lepanthes salvaterrae</em></h1>
+<p class="lede"><em>Lepanthes salvaterrae</em> is a recently described Mexican micro-endemic from the cloud forests of central Veracruz. Orchidarc documented additional populations during AOS-supported field expeditions in Summer 2025.</p>
+</header>
+
 <section class="cover">
 <figure>
-<img alt="Lepanthes salvaterrae cover image" fetchpriority="high" height="2200" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lepantes-sp-e-860.webp" srcset="/images/w/lepantes-sp-e-480.webp 480w, /images/w/lepantes-sp-e-860.webp 860w, /images/w/lepantes-sp-e-1400.webp 1400w" width="1597"/>
+<img src="/images/lepantes-sp-e.jpg" alt="Lepanthes salvaterrae cover image">
 <figcaption>Cover image: macro record of <em>Lepanthes salvaterrae</em>.</figcaption>
 </figure>
 </section>
-<div class="wrap">
+
+<main class="wrap">
 <section class="profile">
 <figure>
-<img alt="Lepanthes salvaterrae in situ" decoding="async" height="2200" loading="lazy" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lepanthes-salvaterrae-insitu-b-860.webp" srcset="/images/w/lepanthes-salvaterrae-insitu-b-480.webp 480w, /images/w/lepanthes-salvaterrae-insitu-b-860.webp 860w, /images/w/lepanthes-salvaterrae-insitu-b-1400.webp 1400w" width="1650"/>
+<img src="/images/lepanthes-salvaterrae-insitu-b.jpg" alt="Lepanthes salvaterrae in situ">
 <figcaption>In situ flowering plant, showing the scale and habitat context of the species.</figcaption>
 </figure>
 <dl class="datasheet">
 <dt>Binomial</dt><dd><em>Lepanthes salvaterrae</em></dd>
 <dt>Author</dt><dd>Solano, J.R.Carral &amp; Téllez</dd>
-<dt>Publication</dt><dd>Phytotaxa 687(1): 21–64, 2025</dd>
+<dt>Publication</dt><dd>Phytotaxa 687(1): 21&ndash;64, 2025</dd>
 <dt>Family</dt><dd>Orchidaceae</dd>
 <dt>Subtribe</dt><dd>Pleurothallidinae</dd>
 <dt>Habit</dt><dd>Caespitose miniature epiphyte</dd>
 <dt>Habitat</dt><dd>Cloud forest</dd>
 <dt>Distribution</dt><dd>Micro-endemic to central Veracruz, Mexico</dd>
-<dt>Flowering</dt><dd>August–November</dd>
+<dt>Flowering</dt><dd>August&ndash;November</dd>
 <dt>Orchidarc field update</dt><dd>Two additional populations documented during Summer 2025 AOS-supported expeditions</dd>
 <dt>Conservation status</dt><dd>Not evaluated by IUCN or SEMARNAT</dd>
 </dl>
 </section>
+
 <section class="prose">
 <p><em>Lepanthes salvaterrae</em> is a miniature epiphyte from the cloud forests of central Veracruz. It was formally described in 2025 by Solano, J.R.Carral and Téllez, and is one of the newest additions to the known orchid flora of Mexico.</p>
+
 <h2>Diagnosis</h2>
 <p>The species is most similar to <em>Lepanthes gabriellae</em>, but differs by a combination of vegetative and floral characters: the peduncle is shorter than the leaf, the leaves are orbicular to orbicular-elliptic rather than narrowly elliptic, the sepals are marginally glabrous, and the upper and lower lobes of the petals differ in shape and size.</p>
+
 <h2>Field recognition</h2>
 <p>In the field, <em>Lepanthes salvaterrae</em> is recognizable by its small size, rounded leaves, and red-purple and yellow flowers. Like many members of the genus, it can be easily overlooked unless the bark surface is examined closely.</p>
+
 <div class="note"><p><strong>Orchidarc field update.</strong> During Summer 2025 expeditions supported by the American Orchid Society, Orchidarc documented two additional populations of <em>Lepanthes salvaterrae</em> in central Veracruz. These records suggest that the species remains highly localized, but may be more widely distributed within suitable cloud-forest fragments than originally known.</p></div>
+
 <h2>Habitat and ecology</h2>
 <p>The species grows as an epiphyte in humid cloud forest. Its persistence likely depends on stable canopy cover, high humidity, host-tree continuity, and the moss-rich bark microhabitats that support many miniature Pleurothallidinae.</p>
+
 <div class="gallery">
-<figure><img alt="Lepanthes salvaterrae in situ" decoding="async" height="2200" loading="lazy" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lepanthes-salvaterrae-insitu-b-860.webp" srcset="/images/w/lepanthes-salvaterrae-insitu-b-480.webp 480w, /images/w/lepanthes-salvaterrae-insitu-b-860.webp 860w, /images/w/lepanthes-salvaterrae-insitu-b-1400.webp 1400w" width="1650"/><figcaption>In situ flowering plant in cloud-forest habitat.</figcaption></figure>
-<figure><img alt="Lepanthes salvaterrae macro record" decoding="async" height="1600" loading="lazy" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lepanthes-b-860.webp" srcset="/images/w/lepanthes-b-480.webp 480w, /images/w/lepanthes-b-860.webp 860w, /images/w/lepanthes-b-1067.webp 1067w" width="1067"/><figcaption>Macro record showing flower and leaf morphology.</figcaption></figure>
-<figure><img alt="Lepanthes salvaterrae macro record" decoding="async" height="1600" loading="lazy" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lepanthes-1-860.webp" srcset="/images/w/lepanthes-1-480.webp 480w, /images/w/lepanthes-1-860.webp 860w, /images/w/lepanthes-1-1067.webp 1067w" width="1067"/><figcaption>Additional macro record documented by Orchidarc.</figcaption></figure>
+<figure><img src="/images/lepanthes-salvaterrae-insitu-b.jpg" alt="Lepanthes salvaterrae in situ"><figcaption>In situ flowering plant in cloud-forest habitat.</figcaption></figure>
+<figure><img src="/images/lepanthes-b.jpg" alt="Lepanthes salvaterrae macro record"><figcaption>Macro record showing flower and leaf morphology.</figcaption></figure>
+<figure><img src="/images/Lepanthes-1.jpg" alt="Lepanthes salvaterrae macro record"><figcaption>Additional macro record documented by Orchidarc.</figcaption></figure>
 </div>
+
 <h2>Conservation</h2>
 <p><em>Lepanthes salvaterrae</em> has not yet been evaluated by the IUCN Red List or by the Mexican extinction-risk method used under SEMARNAT. Its known distribution remains narrow and tied to cloud-forest habitat, a vegetation type under pressure from land-use change, fragmentation, and local development.</p>
+
 <p>The discovery of additional populations by Orchidarc in 2025 strengthens the case for continued field surveys. For miniature orchids like <em>Lepanthes</em>, conservation cannot rely only on known localities; it also requires protecting the humid forest structure that makes these microhabitats possible.</p>
+
 <h2>Reference</h2>
-<p>Solano, R., Licona, E., Carral, R. &amp; Téllez-Baños, B. 2025. Two new species, nomenclatural notes and an updated checklist in <em>Lepanthes</em> (Orchidaceae, Pleurothallidinae) from Mexico. <em>Phytotaxa</em> 687(1): 21–64.</p>
-<p style="margin-top:32px"><a href="/herbarium" neue",sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none"="" segoe="" style="display:inline-block;background:var(--forest);color:var(--paper);padding:12px 18px;border-radius:999px;font:700 .75rem Assistant," ui","helvetica="">Back to Herbarium</a></p>
+<p>Solano, R., Licona, E., Carral, R. &amp; Téllez-Baños, B. 2025. Two new species, nomenclatural notes and an updated checklist in <em>Lepanthes</em> (Orchidaceae, Pleurothallidinae) from Mexico. <em>Phytotaxa</em> 687(1): 21&ndash;64.</p>
+
+<p style="margin-top:32px"><a href="/herbarium.html" style="display:inline-block;background:var(--forest);color:var(--paper);padding:12px 18px;border-radius:999px;font:700 .75rem Assistant,"Segoe UI","Helvetica Neue",sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none">Back to Herbarium</a></p>
 </section>
-</div></main>
-<footer class="foot on-dark"><div class="wrap"><div class="foot__top"><div class="foot__brand"><p class="foot__name">Orchidarc</p><p>Wild orchids of Mexico through research, conservation action and film. UK registered charity 1208062.</p><p><a class="textlink" href="mailto:andresr@orchidarc.org">andresr@orchidarc.org</a></p></div><nav aria-label="Orchids"><h2>Orchids</h2><ul><li><a href="/herbarium">Species herbarium</a></li><li><a href="/mexican-orchids-at-risk">Orchids at risk</a></li><li><a href="/disappeared-orchids-mexico">Orchids lost from Mexico</a></li><li><a href="/lepanthes">Lepanthes of Mexico</a></li><li><a href="/cypripedium">Golden slippers of Veracruz</a></li><li><a href="/orquidea/">OrquIDea app</a></li></ul></nav><nav aria-label="Work"><h2>Work</h2><ul><li><a href="/research">Research</a></li><li><a href="/reserve">Reserve</a></li><li><a href="/films">Films</a></li><li><a href="/orchids-of-mexico">Orchids of Mexico, the feature</a></li><li><a href="/lcdp-en">Digital plate manual</a></li><li><a href="/gallery">Photo gallery</a></li></ul></nav><nav aria-label="Take part"><h2>Take part</h2><ul><li><a href="/take-action">Donate</a></li><li><a href="/expeditions">April 2027 expedition</a></li><li><a href="/expediciones">Expedición en español</a></li><li><a href="/store">Store</a></li><li><a href="/stories">Stories</a></li></ul></nav><nav aria-label="Orchidarc"><h2>Orchidarc</h2><ul><li><a href="/about">About</a></li><li><a href="/socials">Follow us</a></li><li><a href="/support/">Support</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></nav></div><div class="foot__bottom"><span>© 2024 to 2026 Orchidarc</span><span>Registered in England and Wales, charity no. 1208062</span></div></div></footer>
-<script src="/site.js?v=20261224" defer></script>
-</body></html>
+</main>
+
+<footer class="footer"><div class="wrap"><div class="footer-grid"><div><h2>Orchidarc.</h2><p>UK-registered conservation NGO working to protect the wild orchids of Mexico through research, action and cinema.</p></div><div><h3>Work</h3><ul><li><a href="/films.html">Films</a></li><li><a href="/herbarium.html">Herbarium</a></li><li><a href="/gallery.html">Gallery</a></li><li><a href="/research.html">Research</a></li></ul></div><div><h3>Get involved</h3><ul><li><a href="/take-action.html">Donate</a></li><li><a href="/mexico-tours.html">Mexico tours</a></li><li><a href="/store.html">Store</a></li></ul></div><div><h3>Contact</h3><ul><li><a href="mailto:andresr@orchidarc.org">andresr@orchidarc.org</a></li><li>Mexico · UK · Brasil</li><li>Charity no. 1208062</li></ul></div></div><div class="copy">© Orchidarc 2024–2026 — All rights reserved</div></div></footer>
+</body>
+</html>

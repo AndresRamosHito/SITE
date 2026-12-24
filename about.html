@@ -3,120 +3,223 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>About Orchidarc | Orchid Conservation Charity for Mexico</title>
-<meta name="description" content="How Orchidarc works in Mexico: recording wild orchids where they grow, monitoring forest habitat, developing propagation and sharing fieldwork through film.">
+<title>About Orchidarc | Orchid Conservation in Mexico</title>
+<meta name="description" content="How Orchidarc works in Mexico: documenting wild orchids, monitoring forest habitats, developing propagation methods and sharing the fieldwork through film.">
+<meta property="og:title" content="About Orchidarc | Fieldwork in Mexico">
+<meta property="og:description" content="Field notes, species research, forest conservation and documentary work from Orchidarc’s projects in Mexico.">
+<meta property="og:image" content="https://www.orchidarc.org/images/hero-cloud-forest.jpg">
+<meta name="theme-color" content="#F6F1E7">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261103">
 <link rel="canonical" href="https://www.orchidarc.org/about">
-<meta property="og:site_name" content="Orchidarc">
-<meta property="og:type" content="website">
-<meta property="og:title" content="About Orchidarc | Orchid Conservation Charity for Mexico">
-<meta property="og:description" content="How Orchidarc works in Mexico: recording wild orchids where they grow, monitoring forest habitat, developing propagation and sharing fieldwork through film.">
 <meta property="og:url" content="https://www.orchidarc.org/about">
-<meta property="og:image" content="https://www.orchidarc.org/images/andres-with-halbingeriana.jpg">
+<meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0B2C52">
-<link rel="icon" type="image/png" href="/images/favicon.png">
-<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-<link rel="preload" href="/fonts/besley-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/libre-franklin-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/orchidarc.css?v=20261224">
+
 <style>
+/* About page: restrained field-journal layout. The portrait keeps its original proportions. */
 .about-page-hero{padding-bottom:24px}
 .about-page-hero .ph__title{max-width:18ch}
 .about-page-hero .ph__lede{max-width:75ch}
 .about-opening{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,350px);gap:clamp(28px,6vw,104px);align-items:start;padding-top:30px;padding-bottom:80px;border-bottom:1px solid var(--rule)}
 .about-opening__text p{font-size:clamp(1.06rem,1.4vw,1.22rem);line-height:1.72;margin:0 0 1.2em;max-width:64ch}
-.about-opening__text p:first-child{font-family:var(--display);font-size:clamp(1.4rem,2vw,1.85rem);line-height:1.38;color:var(--ink)}
-.about-opening__registry{font:500 .95rem/1.7 var(--body)!important;color:var(--moss);border-top:1px solid var(--rule);padding-top:17px;margin-top:22px!important}
+.about-opening__text p:first-child{font-family:Cambria,Georgia,serif;font-size:clamp(1.4rem,2vw,1.85rem);line-height:1.38;color:var(--ink)}
+.about-opening__registry{font:700 .75rem/1.7 Assistant,"Segoe UI",sans-serif!important;text-transform:uppercase;letter-spacing:.06em;color:var(--moss);border-top:1px solid var(--rule);padding-top:17px;margin-top:22px!important}
 .about-portrait{width:100%;max-width:350px;margin:0;justify-self:end;align-self:start}
-.about-portrait img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;object-position:center;filter:none}
-.about-portrait figcaption{font:600 .95rem/1.55 var(--body);color:var(--moss);padding-top:12px}
+.about-portrait img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;object-position:center;mix-blend-mode:normal;filter:none}
+.about-portrait figcaption{font:600 .78rem/1.55 Assistant,"Segoe UI",sans-serif;color:var(--moss);padding-top:12px}
 .about-methods{max-width:1100px}
 .about-methods__intro{font-size:1.1rem;line-height:1.6;max-width:66ch;margin-top:18px;color:var(--moss)}
 .about-methods__list{margin-top:40px;border-top:1px solid var(--rule)}
 .about-method{display:grid;grid-template-columns:minmax(135px,180px) minmax(0,1fr);gap:clamp(18px,4vw,64px);padding:30px 0;border-bottom:1px solid var(--rule)}
-.about-method__label{font:500 .95rem/1.6 var(--body);color:var(--moss)}
-.about-method h3{font:500 clamp(1.45rem,2vw,1.8rem)/1.2 var(--display);margin:0 0 12px}
+.about-method__label{font:700 .72rem/1.6 Assistant,"Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:.07em;color:var(--moss)}
+.about-method h3{font:700 clamp(1.45rem,2vw,1.8rem)/1.2 Cambria,Georgia,serif;margin:0 0 12px}
 .about-method p{font-size:1.03rem;line-height:1.7;max-width:76ch;margin:0}
 .about-method a,.about-project a,.about-people a{color:var(--ochre);text-decoration:underline;text-underline-offset:3px}
 .about-projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px;margin-top:30px}
 .about-project{border-top:1px solid var(--rule);padding:25px 0 32px}
 .about-project .mono{color:var(--moss);display:block;margin-bottom:10px}
-.about-project h3{font:500 1.55rem/1.23 var(--display);margin:0 0 12px}
+.about-project h3{font:700 1.55rem/1.23 Cambria,Georgia,serif;margin:0 0 12px}
 .about-project p{line-height:1.65;font-size:1.03rem;margin-bottom:14px;max-width:58ch}
 .about-people{max-width:1080px;padding-bottom:90px}
 .about-people p{font-size:1.08rem;line-height:1.7;max-width:78ch;margin:18px 0}
-@media(max-width:900px){.about-opening{grid-template-columns:minmax(0,1fr) minmax(220px,290px);gap:32px}
-.about-portrait{max-width:290px}
+@media(max-width:900px){
+ .about-opening{grid-template-columns:minmax(0,1fr) minmax(220px,290px);gap:32px}
+ .about-portrait{max-width:290px}
 }
-@media(max-width:720px){.about-opening{grid-template-columns:1fr;padding-top:14px;padding-bottom:52px}
-.about-portrait{width:min(100%,320px);max-width:320px;justify-self:start}
-.about-method{grid-template-columns:1fr;gap:6px;padding:24px 0}
-.about-projects{grid-template-columns:1fr}
-.about-page-hero .ph__title{max-width:none}
+@media(max-width:720px){
+ .about-opening{grid-template-columns:1fr;padding-top:14px;padding-bottom:52px}
+ .about-portrait{width:min(100%,320px);max-width:320px;justify-self:start}
+ .about-method{grid-template-columns:1fr;gap:6px;padding:24px 0}
+ .about-projects{grid-template-columns:1fr}
+ .about-page-hero .ph__title{max-width:none}
 }
 </style>
-<link rel="stylesheet" href="/orchidarc-pages.css?v=20261224">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Orchidarc", "item": "https://www.orchidarc.org/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://www.orchidarc.org/about"}]}, {"@type": "NGO", "@id": "https://www.orchidarc.org/#org", "name": "Orchidarc", "url": "https://www.orchidarc.org/", "logo": "https://www.orchidarc.org/images/logo-mark.png"}]}</script>
 </head>
 <body>
-<a class="skip" href="#content">Skip to content</a>
-<div class="ticker"><a href="/expeditions"><b>April 2027 orchid expedition, Veracruz and Oaxaca.</b> <span>Two groups of four</span></a></div>
-<header class="nav"><div class="wrap nav__inner"><a class="brand" href="/"><img class="brand__mark" src="/images/logo-mark.png" width="88" height="88" alt=""><span class="brand__text">Orchidarc</span></a><button class="nav__toggle" id="navtoggle" type="button" aria-controls="navlinks" aria-expanded="false">Menu</button><nav class="nav__links" id="navlinks" aria-label="Main"><a href="/herbarium">Species</a><a href="/research">Research</a><a href="/reserve">Reserve</a><a href="/films">Films</a><a href="/expeditions">Expeditions</a><a href="/stories">Stories</a><a href="/about" aria-current="page">About</a><a class="nav__cta" href="/take-action">Donate</a></nav></div></header>
-<main id="content">
-<section class="ph about-page-hero"><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Orchidarc</a></li><li aria-current="page">About</li></ol></nav>
-<h1 class="ph__title">We study Mexico's orchids where they grow</h1>
-<p class="ph__lede">Orchidarc is a UK-registered charity working mainly in Veracruz, Mexico. We document wild orchid populations, study their biology, and develop conservation work around the plants and places we know.</p>
-</div></section>
-<section aria-label="Our approach" class="wrap about-opening">
-<div class="about-opening__text">
-<p>Orchids are peculiar. Their study is vast and complex, and much like in many other sciences, we often find ourselves asking more questions than we originally planned.</p>
-<p>I believe orchids are unique in their ability to evoke strong emotions in those who grow, study and protect them. Such emotion can lead to irrational behaviour and is, I believe, the reason many collectors, explorers and hunters have destroyed their habitats and populations, in the past and present.</p>
-<p>We thus have the responsibility and the privilege to preserve and study orchids through our own passions, which may not always be in the correct place. But it is something we now do for them, not for us.</p>
-<p class="about-opening__registry">Orchidarc's work predates its registration as an England and Wales charity on 30 April 2024 · Charity no. 1208062</p>
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>UK Charity no. 1208062</span>
+    <span>April 2027 orchid expedition — Veracruz × Oaxaca</span>
+    <span>IUCN SSC Orchid Specialist Group</span>
+    <span>Reserve: 14 ha cloud forest, Ixhuacán de los Reyes</span>
+    <span>Now in development — Orchids of Mexico (feature documentary)</span>
+    <span>UK Charity no. 1208062</span>
+    <span>April 2027 orchid expedition — Veracruz × Oaxaca</span>
+    <span>IUCN SSC Orchid Specialist Group</span>
+    <span>Reserve: 14 ha cloud forest, Ixhuacán de los Reyes</span>
+    <span>Now in development — Orchids of Mexico (feature documentary)</span>
+  </div>
 </div>
-<figure class="about-portrait">
-<img alt="Orchidarc director Andrés Ramos documenting Laelia halbingeriana in the field" fetchpriority="high" height="1600" sizes="(max-width:900px) 94vw, 660px" src="/images/w/andres-with-halbingeriana-860.webp" srcset="/images/w/andres-with-halbingeriana-480.webp 480w, /images/w/andres-with-halbingeriana-860.webp 860w, /images/w/andres-with-halbingeriana-1200.webp 1200w" width="1200"/>
-<figcaption>Andrés Ramos documenting <i>Laelia halbingeriana</i>. Field photography and species records remain central to Orchidarc's work.</figcaption>
-</figure>
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a href="index.html" class="brand">
+      <img class="brand__mark" src="images/logo-mark.png" alt="Orchidarc">
+      <span>
+        <span class="brand__text">Orchidarc</span>
+        <span class="brand__sub">UK charity · registered 2024</span>
+      </span>
+    </a>
+    <nav class="nav__links" id="navlinks">
+      <a href="films.html" class="">Films</a>
+      <a href="herbarium.html" class="">Species</a>
+      <a href="gallery.html" class="">Gallery</a>
+      <a href="research.html" class="">Research</a>
+      <a href="about.html" class="is-active">About</a>
+      <a href="stories.html" class="">Stories</a>
+      <a href="store.html" class="">Store</a>
+    </nav>
+    <button class="nav__toggle" id="navtoggle" aria-label="Menu">Menu</button>
+    <a href="take-action.html" class="nav__cta">Take Action</a>
+  </div>
+</header>
+
+<main id="main-content">
+<section class="ph wrap about-page-hero">
+  <span class="ph__eyebrow">About Orchidarc · Mexico</span>
+  <h1 class="ph__title">We study Mexico's orchids <em>where they grow.</em></h1>
+  <p class="ph__lede">Orchidarc is a UK-registered charity working mainly in Veracruz, Mexico. We document wild orchid populations, study their biology, and develop conservation work around the plants and places we know.</p>
 </section>
-<section aria-labelledby="methods-title" class="section wrap about-methods">
-<h2 class="section__title" id="methods-title">How we work</h2>
-<p class="about-methods__intro">There is no single technique that conserves an orchid. Our projects combine field observation, follow-up visits, careful cultivation, and research with the people who know the sites.</p>
-<div class="about-methods__list">
-<article class="about-method">
-<span class="about-method__label">Field records</span>
-<div><h3>Find, document and return</h3><p>We photograph plants in their habitats, record flowering and ecological context, compare identifications, and revisit populations where possible. Our <a href="/herbarium">digital herbarium</a> makes selected records available without turning sensitive locations into a collecting guide.</p></div>
-</article>
-<article class="about-method">
-<span class="about-method__label">Habitat and cultivation</span>
-<div><h3>Work on the conditions the orchids need</h3><p>At the <a href="/reserve">Veracruz reserve</a>, our priorities include monitoring forest conditions, restoring suitable host-tree habitat, and rebuilding cultivation infrastructure. Symbiotic propagation and acclimatisation work, including work on <i>Acineta barkeri</i>, is being developed; proposed facilities and reintroductions are not presented as completed projects.</p></div>
-</article>
-<article class="about-method">
-<span class="about-method__label">Research and assessment</span>
-<div><h3>Put observations to the test</h3><p>Species documentation feeds taxonomic work and the evidence needed for conservation assessments, including IUCN Red List work. Our <a href="/research">research</a> also investigates how orchid pollinia attach, how stigmatic matrices behave, and how reproduction shapes the next generation. These projects involve scientific collaborators and are reported with their limitations.</p></div>
-</article>
-<article class="about-method">
-<span class="about-method__label">Records and films</span>
-<div><h3>Make the work visible without exposing the plants</h3><p>Our <a href="/films">documentaries</a> follow orchids, their habitats and the people connected to them. <i>Lily of Allsaints</i> and <i>Oaks and Legacies</i> are available to watch; <a href="/orchids-of-mexico"><i>Orchids of Mexico</i></a> is in development. We are also developing <a href="/orquidea/">OrquIDea</a> to support responsible orchid observations and protect sensitive locality information.</p></div>
-</article>
-</div>
+
+<section class="wrap about-opening reveal" aria-label="Our approach">
+  <div class="about-opening__text">
+    <p>Orchids are peculiar. Their study is vast and complex, and much like in many other sciences, we often find ourselves asking more questions than we originally planned.</p>
+    <p>I believe orchids are unique in their ability to evoke strong emotions in those who grow, study and protect them. Such emotion can lead to irrational behaviour and is, I believe, the reason many collectors, explorers and hunters have destroyed their habitats and populations, in the past and present.</p>
+    <p>We thus have the responsibility and the privilege to preserve and study orchids through our own passions, which may not always be in the correct place. But it is something we now do for them, not for us.</p>
+    <p class="about-opening__registry">Orchidarc's work predates its registration as an England and Wales charity on 30 April 2024 · Charity no. 1208062</p>
+  </div>
+  <figure class="about-portrait">
+    <img src="images/andres-with-halbingeriana.jpg" alt="Orchidarc director Andrés Ramos documenting Laelia halbingeriana in the field" loading="lazy" decoding="async">
+    <figcaption>Andrés Ramos documenting <i>Laelia halbingeriana</i>. Field photography and species records remain central to Orchidarc's work.</figcaption>
+  </figure>
 </section>
-<section aria-labelledby="projects-title" class="section wrap">
-<h2 class="section__title" id="projects-title">What we are working on now</h2>
-<div class="about-projects">
-<article class="about-project"><span class="mono">Veracruz · Habitat</span><h3>The Orchidarc Reserve</h3><p>Monitoring a 14-hectare cloud-forest site near Ixhuacán de los Reyes, with host-tree recovery and shadehouse rehabilitation among the priorities still being developed.</p><a href="/reserve">Reserve and conservation work</a></article>
-<article class="about-project"><span class="mono">Veracruz · Species documentation</span><h3><i>Lepanthes</i> in the cloud forest</h3><p>Repeated field surveys, focus-stacked photographs and taxonomic work on orchids whose flowers may be only a few millimetres across. Sampling and later analysis depend on the appropriate permissions.</p><a href="/lepanthes">See the <i>Lepanthes</i> research</a></article>
-<article class="about-project"><span class="mono">Veracruz · Population research</span><h3>The golden <i>Cypripedium</i></h3><p>Documenting plant variation across neighbouring habitats and the pressures on an unusually large population of Mexican lady's slipper orchids.</p><a href="/cypripedium">Follow the <i>Cypripedium</i> work</a></article>
-<article class="about-project"><span class="mono">Field and laboratory · Reproduction</span><h3>What makes orchid reproduction work?</h3><p>Experimental studies of pollinarium mechanics, stigmatic materials and detached cells, alongside modelling of pollen transfer and paternity. The research connects field biology with materials science.</p><a href="/research">Explore the research</a></article>
-</div>
+
+<section class="section wrap reveal about-methods" aria-labelledby="methods-title">
+  <span class="ph__eyebrow">Field practice</span>
+  <h2 id="methods-title" class="section__title">How we <em>work</em>.</h2>
+  <p class="about-methods__intro">There is no single technique that conserves an orchid. Our projects combine field observation, follow-up visits, careful cultivation, and research with the people who know the sites.</p>
+  <div class="about-methods__list">
+    <article class="about-method">
+      <span class="about-method__label">01 · Field records</span>
+      <div><h3>Find, document and return.</h3><p>We photograph plants in their habitats, record flowering and ecological context, compare identifications, and revisit populations where possible. Our <a href="herbarium.html">digital herbarium</a> makes selected records available without turning sensitive locations into a collecting guide.</p></div>
+    </article>
+    <article class="about-method">
+      <span class="about-method__label">02 · Habitat and cultivation</span>
+      <div><h3>Work on the conditions the orchids need.</h3><p>At the <a href="reserve.html">Veracruz reserve</a>, our priorities include monitoring forest conditions, restoring suitable host-tree habitat, and rebuilding cultivation infrastructure. Symbiotic propagation and acclimatisation work, including work on <i>Acineta barkeri</i>, is being developed; proposed facilities and reintroductions are not presented as completed projects.</p></div>
+    </article>
+    <article class="about-method">
+      <span class="about-method__label">03 · Research and assessment</span>
+      <div><h3>Put observations to the test.</h3><p>Species documentation feeds taxonomic work and the evidence needed for conservation assessments, including IUCN Red List work. Our <a href="research.html">research</a> also investigates how orchid pollinia attach, how stigmatic matrices behave, and how reproduction shapes the next generation. These projects involve scientific collaborators and are reported with their limitations.</p></div>
+    </article>
+    <article class="about-method">
+      <span class="about-method__label">04 · Records and films</span>
+      <div><h3>Make the work visible without exposing the plants.</h3><p>Our <a href="films.html">documentaries</a> follow orchids, their habitats and the people connected to them. <i>Lily of Allsaints</i> and <i>Oaks and Legacies</i> are available to watch; <a href="orchids-of-mexico.html"><i>Orchids of Mexico</i></a> is in development. We are also developing <a href="orquidea/">OrquIDea</a> to support responsible orchid observations and protect sensitive locality information.</p></div>
+    </article>
+  </div>
 </section>
-<section aria-labelledby="people-title" class="section wrap about-people">
-<h2 class="section__title" id="people-title">A small team, several disciplines</h2>
-<p>Orchidarc is coordinated by its founder and director, Andrés Ramos, with members and field collaborators in Mexico. Local field support, site management, plant documentation, and scientific work are organised around individual projects rather than a large permanent staff.</p>
-<p>Andrés is a member of the IUCN SSC Orchid Specialist Group and undertakes doctoral research at the University of Tokyo. Project-specific scientific work also involves colleagues at Universidad Veracruzana, Jardín Botánico Lankester at the University of Costa Rica, and other botanical and research institutions. Individual affiliations should not be confused with institutional endorsement of every Orchidarc activity.</p>
-<p>For field collaboration, research records, or documentary screenings, write to <a href="mailto:andresr@orchidarc.org">andresr@orchidarc.org</a>.</p>
+
+<section class="section wrap reveal" aria-labelledby="projects-title">
+  <span class="ph__eyebrow">Current programmes</span>
+  <h2 id="projects-title" class="section__title">What we are working on <em>now</em>.</h2>
+  <div class="about-projects">
+    <article class="about-project"><span class="mono">Veracruz · Habitat</span><h3>The Orchidarc Reserve</h3><p>Monitoring a 14-hectare cloud-forest site near Ixhuacán de los Reyes, with host-tree recovery and shadehouse rehabilitation among the priorities still being developed.</p><a href="reserve.html">Reserve and conservation work →</a></article>
+    <article class="about-project"><span class="mono">Veracruz · Species documentation</span><h3><i>Lepanthes</i> in the cloud forest</h3><p>Repeated field surveys, focus-stacked photographs and taxonomic work on orchids whose flowers may be only a few millimetres across. Sampling and later analysis depend on the appropriate permissions.</p><a href="lepanthes.html">See the <i>Lepanthes</i> research →</a></article>
+    <article class="about-project"><span class="mono">Veracruz · Population research</span><h3>The golden <i>Cypripedium</i></h3><p>Documenting plant variation across neighbouring habitats and the pressures on an unusually large population of Mexican lady's slipper orchids.</p><a href="cypripedium.html">Follow the <i>Cypripedium</i> work →</a></article>
+    <article class="about-project"><span class="mono">Field and laboratory · Reproduction</span><h3>What makes orchid reproduction work?</h3><p>Experimental studies of pollinarium mechanics, stigmatic materials and detached cells, alongside modelling of pollen transfer and paternity. The research connects field biology with materials science.</p><a href="research.html">Explore the research →</a></article>
+  </div>
+</section>
+
+<section class="section wrap reveal about-people" aria-labelledby="people-title">
+  <span class="ph__eyebrow">People and collaboration</span>
+  <h2 id="people-title" class="section__title">A small team, <em>several disciplines</em>.</h2>
+  <p>Orchidarc is coordinated by its founder and director, Andrés Ramos, with members and field collaborators in Mexico. Local field support, site management, plant documentation, and scientific work are organised around individual projects rather than a large permanent staff.</p>
+  <p>Andrés is a member of the IUCN SSC Orchid Specialist Group and undertakes doctoral research at the University of Tokyo. Project-specific scientific work also involves colleagues at Universidad Veracruzana, Jardín Botánico Lankester at the University of Costa Rica, and other botanical and research institutions. Individual affiliations should not be confused with institutional endorsement of every Orchidarc activity.</p>
+  <p>For field collaboration, research records, or documentary screenings, write to <a href="mailto:andresr@orchidarc.org">andresr@orchidarc.org</a>.</p>
 </section>
 </main>
-<footer class="foot on-dark"><div class="wrap"><div class="foot__top"><div class="foot__brand"><p class="foot__name">Orchidarc</p><p>Wild orchids of Mexico through research, conservation action and film. UK registered charity 1208062.</p><p><a class="textlink" href="mailto:andresr@orchidarc.org">andresr@orchidarc.org</a></p></div><nav aria-label="Orchids"><h2>Orchids</h2><ul><li><a href="/herbarium">Species herbarium</a></li><li><a href="/mexican-orchids-at-risk">Orchids at risk</a></li><li><a href="/disappeared-orchids-mexico">Orchids lost from Mexico</a></li><li><a href="/lepanthes">Lepanthes of Mexico</a></li><li><a href="/cypripedium">Golden slippers of Veracruz</a></li><li><a href="/orquidea/">OrquIDea app</a></li></ul></nav><nav aria-label="Work"><h2>Work</h2><ul><li><a href="/research">Research</a></li><li><a href="/reserve">Reserve</a></li><li><a href="/films">Films</a></li><li><a href="/orchids-of-mexico">Orchids of Mexico, the feature</a></li><li><a href="/lcdp-en">Digital plate manual</a></li><li><a href="/gallery">Photo gallery</a></li></ul></nav><nav aria-label="Take part"><h2>Take part</h2><ul><li><a href="/take-action">Donate</a></li><li><a href="/expeditions">April 2027 expedition</a></li><li><a href="/expediciones">Expedición en español</a></li><li><a href="/store">Store</a></li><li><a href="/stories">Stories</a></li></ul></nav><nav aria-label="Orchidarc"><h2>Orchidarc</h2><ul><li><a href="/about">About</a></li><li><a href="/socials">Follow us</a></li><li><a href="/support/">Support</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></nav></div><div class="foot__bottom"><span>© 2024 to 2026 Orchidarc</span><span>Registered in England and Wales, charity no. 1208062</span></div></div></footer>
-<script src="/site.js?v=20261224" defer></script>
-</body></html>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <div class="foot__brand">
+        <h2>Orchidarc.</h2>
+        <p>Field research, orchid conservation and documentary work in Mexico. UK charity 1208062.</p>
+        <div class="foot__social">
+          <a href="https://www.instagram.com/orchidarcngo/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.youtube.com/channel/UCTxs17CLsXiwm5GgsLcLMYQ" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.84.43A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.84-.43a2.5 2.5 0 0 0 1.76-1.77A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg>
+          </a>
+          <a href="https://www.researchgate.net/profile/Andres-Ramos-Orchidarc" target="_blank" rel="noopener" aria-label="ResearchGate">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><text x="12" y="15.5" text-anchor="middle" font-family="Georgia,serif" font-size="9" font-weight="700" fill="currentColor" stroke="none">RG</text></svg>
+          </a>
+          <a href="mailto:andresr@orchidarc.org" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="foot__col">
+        <h3>Work</h3>
+        <ul>
+          <li><a href="films.html">Films</a></li>
+          <li><a href="herbarium.html">Herbarium</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="cypripedium.html">Cypripedium</a></li>
+          <li><a href="stories.html">Stories</a></li>
+        </ul>
+      </div>
+      <div class="foot__col">
+        <h3>Get involved</h3>
+        <ul>
+          <li><a href="take-action.html">Donate</a></li>
+          <li><a href="expeditions.html">April 2027 expedition</a></li>
+          <li><a href="store.html">Store</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="socials.html">Socials</a></li>
+        </ul>
+      </div>
+      <div class="foot__col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:andresr@orchidarc.org">andresr@orchidarc.org</a></li>
+          <li><a href="tel:+447771483822">+44 (0)7771 483822</a></li>
+          <li>Mexico · UK · Japan</li>
+          <li>Charity no. 1208062</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__bottom">
+      <span>© Orchidarc 2024–2026 — All rights reserved</span>
+      <span>Designed in the cloud forest · Built with care</span>
+    </div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -3,133 +3,128 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Láminas Digitales de Orquídeas: Manual LCDP | Orchidarc</title>
-<meta name="description" content="Manual gratuito para documentar orquídeas con Lankester Composite Digital Plates: decisión, montaje, captura, ensamblaje y un caso de estudio en Lepanthes.">
+<meta name="description" content="Manual metodológico para documentar orquídeas mediante Lankester Composite Digital Plates (LCDP): decisión, montaje, captura, ensamblaje y un caso de estudio en Lepanthes con reconstrucción 3D.">
+<link rel="alternate" hreflang="es" href="https://www.orchidarc.org/lcdp"><link rel="alternate" hreflang="en" href="https://www.orchidarc.org/lcdp-en">
 <link rel="canonical" href="https://www.orchidarc.org/lcdp">
-<link rel="alternate" hreflang="es" href="https://www.orchidarc.org/lcdp">
-<link rel="alternate" hreflang="en" href="https://www.orchidarc.org/lcdp-en">
-<link rel="alternate" hreflang="x-default" href="https://www.orchidarc.org/lcdp-en">
-<meta property="og:site_name" content="Orchidarc">
-<meta property="og:type" content="article">
-<meta property="og:title" content="Láminas Digitales de Orquídeas: Manual LCDP | Orchidarc">
-<meta property="og:description" content="Manual gratuito para documentar orquídeas con Lankester Composite Digital Plates: decisión, montaje, captura, ensamblaje y un caso de estudio en Lepanthes.">
-<meta property="og:url" content="https://www.orchidarc.org/lcdp">
+<meta property="og:title" content="Manual LCDP · Documentación digital de orquídeas">
+<meta property="og:description" content="Cómo decidir, montar, capturar y ensamblar una Lankester Composite Digital Plate, con un caso de estudio en Lepanthes.">
 <meta property="og:image" content="https://www.orchidarc.org/images/lcdp/lcdp-ornithocephalus-1600.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0B2C52">
-<link rel="icon" type="image/png" href="/images/favicon.png">
-<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-<link rel="preload" href="/fonts/besley-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/libre-franklin-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/orchidarc.css?v=20261224">
+<meta property="og:type" content="article">
+<title>Manual LCDP · Documentación digital de orquídeas · Orchidarc</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#FFFFFF;--ink:#0A2240;--forest:#0B2C52;--moss:#46566C;--ochre:#CC0066;--gold:#A9BFD8;--rule:var(--line);--ocre:#46566C}
-*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 var(--body)}
+:root{--paper:#F6F1E7;--ink:#2A0E27;--forest:#1C0619;--moss:#5B4A58;--ochre:#B8005F;--gold:#9A7420;--rule:rgba(42,14,39,.18);--ocre:#8A5A00}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 Assistant,"Segoe UI","Helvetica Neue",sans-serif}
 a{color:inherit}.wrap{max-width:1220px;margin:auto;padding:0 32px}
-.ticker{background:#CC0066;color:#fff;overflow:hidden}.ticker div{display:flex;gap:48px;white-space:nowrap;padding:8px 0;font:500 .95rem var(--body);}
-.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);}.nav-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand img{width:40px;height:40px;object-fit:contain;border-radius:50%}.brand-title{display:block;font:500 1.35rem/1 var(--display)}.brand-sub{display:block;margin-top:3px;font:500 .95rem var(--body);opacity:.58}.links{display:flex;gap:22px;flex-wrap:wrap;font:500 .95rem var(--body);}.links a{text-decoration:none}.links .active{color:var(--ochre);border-bottom:1px solid var(--ochre)}
-.draft{margin:28px auto 0;max-width:1156px;border:1px solid var(--gold);background:#fff;padding:12px 18px;font:600 .95rem/1.45 var(--body);color:var(--moss)}.draft b{color:var(--ochre);font-size:.95rem;margin-right:8px}
+.ticker{background:#E4007C;color:#fff;overflow:hidden}.ticker div{display:flex;gap:48px;white-space:nowrap;padding:8px 0;font:700 .68rem Assistant,"Segoe UI",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.nav{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.96);border-bottom:1px solid rgba(42,14,39,.1);backdrop-filter:blur(10px)}.nav-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand img{width:40px;height:40px;object-fit:contain;border-radius:50%}.brand-title{display:block;font:700 1.35rem/1 Cambria,Georgia,"Times New Roman",serif}.brand-sub{display:block;margin-top:3px;font:700 .62rem Assistant,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.58}.links{display:flex;gap:22px;flex-wrap:wrap;font:700 .72rem Assistant,sans-serif;letter-spacing:.1em;text-transform:uppercase}.links a{text-decoration:none}.links .active{color:var(--ochre);border-bottom:1px solid var(--ochre)}
+.draft{margin:28px auto 0;max-width:1156px;border:1px solid var(--gold);background:#fff;padding:12px 18px;font:600 .9rem/1.45 Assistant,sans-serif;color:var(--moss)}.draft b{color:var(--ochre);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;margin-right:8px}
 .hero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;padding:64px 32px 40px;position:relative}
 .hero .gilt{position:absolute;inset:24px 16px 8px;border:2px solid var(--gold);pointer-events:none}.hero .gilt::after{content:"";position:absolute;inset:6px;border:1px solid var(--gold)}
 .hero>div,.hero>figure{position:relative;z-index:1;padding:24px}
-.eyebrow{display:block;color:var(--ochre);font:500 .95rem var(--body);margin:0 0 14px}
-.hero h1{margin:0;color:var(--forest);font:500 clamp(2.4rem,5vw,4.4rem)/1 var(--display);}.hero h1 em{color:var(--ochre)}
-.lede{max-width:640px;margin:22px 0 0;color:var(--ink);font:italic 400 1.25rem/1.45 var(--display)}.byline{margin-top:20px;color:var(--ink-muted);font:500 .95rem var(--body);}
-.hero figure{margin:0}.mount{background:#fff;border:1px solid var(--gold);padding:12px}.mount img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}.hero figcaption{margin-top:10px;font:italic 400 .95rem var(--display);color:var(--moss)}
+.eyebrow{display:block;color:var(--ochre);font:700 .72rem Assistant,sans-serif;letter-spacing:.18em;text-transform:uppercase;margin:0 0 14px}
+.hero h1{margin:0;color:var(--forest);font:700 clamp(2.4rem,5vw,4.4rem)/1 Cambria,Georgia,"Times New Roman",serif;letter-spacing:-.01em}.hero h1 em{color:var(--ochre)}
+.lede{max-width:640px;margin:22px 0 0;color:rgba(42,14,39,.8);font:italic 1.25rem/1.45 Georgia,Cambria,serif}.byline{margin-top:20px;color:rgba(42,14,39,.6);font:700 .78rem Assistant,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.hero figure{margin:0}.mount{background:#fff;border:1px solid var(--gold);padding:12px}.mount img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}.hero figcaption{margin-top:10px;font:italic .95rem Georgia,serif;color:var(--moss)}
 .layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;padding-top:24px;padding-bottom:96px}
-.toc{position:sticky;top:100px;align-self:start;font:600 .95rem/1.35 var(--body)}.toc h2{font:500 .95rem var(--body);color:var(--ochre);margin:0 0 12px}.toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--gold)}.toc li a{display:block;padding:6px 0 6px 14px;text-decoration:none;color:var(--moss)}.toc li a:hover{color:var(--ochre)}.toc li span{display:inline-block;min-width:28px;font:italic 400 .95rem var(--display);color:var(--ochre)}
+.toc{position:sticky;top:100px;align-self:start;font:600 .9rem/1.35 Assistant,sans-serif}.toc h2{font:700 .72rem Assistant,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--ochre);margin:0 0 12px}.toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--gold)}.toc li a{display:block;padding:6px 0 6px 14px;text-decoration:none;color:var(--moss)}.toc li a:hover{color:var(--ochre)}.toc li span{display:inline-block;min-width:28px;font:italic 700 .9rem Georgia,serif;color:var(--ochre)}
 .article{max-width:860px}
-.article h2{margin:64px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--gold);color:var(--forest);font:500 clamp(1.9rem,3.4vw,2.8rem)/1.05 var(--display);scroll-margin-top:96px}
+.article h2{margin:64px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--gold);color:var(--forest);font:700 clamp(1.9rem,3.4vw,2.8rem)/1.05 Cambria,Georgia,serif;scroll-margin-top:96px}
 .article .eyebrow{margin-top:72px;margin-bottom:-48px}.article>h2:first-child{margin-top:0}
-.article h3{margin:36px 0 10px;color:var(--forest);font:500 1.35rem/1.2 var(--display)}
-.article p{overflow-wrap:anywhere;margin:0 0 14px;color:var(--ink)}.article i{font-family:var(--display)}
+.article h3{margin:36px 0 10px;color:var(--forest);font:700 1.35rem/1.2 Cambria,Georgia,serif}
+.article p{overflow-wrap:anywhere;margin:0 0 14px;color:rgba(42,14,39,.85)}.article i{font-family:Georgia,serif}
 .pending,.article .pending{color:var(--ocre);font-style:italic}.article p.eyebrow{color:var(--ochre)}.lede i{font-style:normal}
 .caption{font-size:.95rem;margin-top:22px!important}
 .tbl{overflow-x:auto;margin:10px 0 22px;background:#fff;border:1px solid var(--gold)}
-table{border-collapse:collapse;width:100%;font-size:.95rem;line-height:1.45}th{background:#E6EDF5;text-align:left;padding:9px 11px;border-bottom:1px solid var(--gold);font-weight:700;vertical-align:bottom}td{padding:9px 11px;border-top:1px solid #E6EDF5;vertical-align:top}tr.alt td{background:#FFFFFF}td+td,th+th{border-left:1px solid #E6EDF5}
-aside.box{margin:28px 0;background:#fff;border-top:6px solid #A9BFD8;padding:20px 24px;}aside.box .eyebrow{margin:0 0 8px!important}aside.box p{font-size:.98rem}
-aside.rule{margin:24px 0;border:1px solid var(--gold);border-top:3px solid var(--ink);background:#fff;padding:18px 22px}aside.rule p{font:500 1.2rem/1.35 var(--display);color:var(--forest)}aside.rule .eyebrow{margin:0 0 6px!important;font:500 .95rem var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.92rem;line-height:1.45}th{background:#ECE3D2;text-align:left;padding:9px 11px;border-bottom:1px solid var(--gold);font-weight:700;vertical-align:bottom}td{padding:9px 11px;border-top:1px solid #E5DAC4;vertical-align:top}tr.alt td{background:#FAF6EE}td+td,th+th{border-left:1px solid #EDE3CF}
+aside.box{margin:28px 0;background:#fff;border-radius:18px;border-top:6px solid #E8D3AE;padding:20px 24px;box-shadow:0 1px 0 rgba(42,14,39,.06)}aside.box .eyebrow{margin:0 0 8px!important}aside.box p{font-size:.98rem}
+aside.rule{margin:24px 0;border:1px solid var(--gold);border-left:4px solid var(--ochre);background:#fff;padding:18px 22px}aside.rule p{font:700 1.2rem/1.35 Cambria,Georgia,serif;color:var(--forest)}aside.rule .eyebrow{margin:0 0 6px!important;font:700 .72rem Assistant,sans-serif}
 .star{display:flex;align-items:center;gap:14px;margin:48px 0;color:var(--gold)}.star::before,.star::after{content:"";flex:1;border-top:1px solid var(--gold)}
-.footer{background:var(--forest);color:var(--paper);padding:56px 0 28px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}.footer h2{margin:0 0 12px;color:#F2B705;font:500 2.4rem/1 var(--display)}.footer h3{margin:0 0 14px;color:#F2B705;font:500 .95rem var(--body);}.footer p,.footer li{color:rgba(255,255,255,0.86)}.footer ul{list-style:none;margin:0;padding:0}.footer li{margin-bottom:9px}.copy{margin-top:42px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.45);font:500 .95rem var(--body);}
+.footer{background:var(--forest);color:var(--paper);padding:56px 0 28px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}.footer h2{margin:0 0 12px;color:#FF5FAE;font:700 2.4rem/1 Cambria,Georgia,serif}.footer h3{margin:0 0 14px;color:#FF5FAE;font:700 .72rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase}.footer p,.footer li{color:rgba(246,241,231,.72)}.footer ul{list-style:none;margin:0;padding:0}.footer li{margin-bottom:9px}.copy{margin-top:42px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);color:rgba(246,241,231,.45);font:700 .68rem Assistant,sans-serif;letter-spacing:.06em;text-transform:uppercase}
 @media(max-width:980px){.layout{grid-template-columns:minmax(0,1fr);gap:24px}.toc{position:static}.hero{grid-template-columns:1fr}.hero figure{max-width:420px}}
 @media(max-width:820px){.nav-inner{align-items:flex-start;flex-direction:column;padding:16px 0}.wrap,.hero{padding-left:20px;padding-right:20px}.footer-grid{grid-template-columns:1fr}.draft{margin-left:20px;margin-right:20px}}
-.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;pointer-events:none}.progress span{display:block;height:100%;width:0;background:#CC0066}
-.toc li a.on{color:var(--ochre);font-weight:700;border-top:3px solid var(--ink);margin-left:-1px}
+/* ---- dynamic components ---- */
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;pointer-events:none}.progress span{display:block;height:100%;width:0;background:#E4007C}
+.toc li a.on{color:var(--ochre);font-weight:700;border-left:2px solid var(--ochre);margin-left:-1px}
 .flow{list-style:none;margin:18px 0 8px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;counter-reset:f}
 .flow li{position:relative}.flow li+li::before{content:"";position:absolute;left:-10px;top:34px;width:10px;border-top:1px solid var(--gold)}
-.flow a{display:flex;flex-direction:column;gap:6px;height:100%;padding:14px 14px 16px;background:#fff;border:1px solid var(--gold);border-top:5px solid #A9BFD8;text-decoration:none;transition:transform .15s,box-shadow .15s}
-.flow a:hover{transform:translateY(-2px);}
-.flow__n{font:italic 400 1.6rem/1 var(--display);color:var(--ochre)}.flow__t{font:500 .98rem/1.25 var(--display);color:var(--forest)}.flow__w{margin-top:auto;font:500 .95rem var(--body);color:var(--moss)}
+.flow a{display:flex;flex-direction:column;gap:6px;height:100%;padding:14px 14px 16px;background:#fff;border:1px solid var(--gold);border-top:5px solid #E8D3AE;border-radius:14px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.flow a:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(42,14,39,.08)}
+.flow__n{font:italic 700 1.6rem/1 Georgia,serif;color:var(--ochre)}.flow__t{font:700 .98rem/1.25 Cambria,Georgia,serif;color:var(--forest)}.flow__w{margin-top:auto;font:700 .66rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--moss)}
 .plates.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
 .plate{margin:22px 0}.plate__mount{display:block;width:100%;padding:14px;background:#fff;border:1px solid var(--gold);cursor:zoom-in;position:relative}
 .plate__mount::before,.plate__mount::after{content:"";position:absolute;width:16px;height:16px;border:2px solid var(--gold)}
 .plate__mount::before{top:5px;left:5px;border-right:0;border-bottom:0}.plate__mount::after{bottom:5px;right:5px;border-left:0;border-top:0}
-.plate img{display:block;width:100%;height:auto}.plate figcaption{margin-top:8px;font:italic 400 .95rem/1.4 var(--display);color:var(--moss)}.plate .pl{font-style:normal;font-weight:700;color:var(--ochre);margin-right:4px}
-.tabs{margin:26px 0;background:#fff;border:1px solid var(--gold);padding:18px 20px 6px}
-.tabs__label{font:500 .95rem var(--body)!important;color:var(--ochre)!important;margin:0 0 10px!important}
+.plate img{display:block;width:100%;height:auto}.plate figcaption{margin-top:8px;font:italic .92rem/1.4 Georgia,serif;color:var(--moss)}.plate .pl{font-style:normal;font-weight:700;color:var(--ochre);margin-right:4px}
+.tabs{margin:26px 0;background:#fff;border:1px solid var(--gold);border-radius:18px;padding:18px 20px 6px}
+.tabs__label{font:700 .72rem Assistant,sans-serif!important;letter-spacing:.18em;text-transform:uppercase;color:var(--ochre)!important;margin:0 0 10px!important}
 .tabs__list{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
-.tabs__list button,.chips button{font:500 .95rem var(--body);padding:7px 14px;border:1px solid var(--gold);background:var(--paper);color:var(--ink);cursor:pointer}
-.tabs__list button[aria-selected=true],.chips button[aria-pressed=true]{background:#CC0066;border-color:#CC0066;color:#fff}
-.tabs__panel .plate{margin:8px 0 14px}.tabs__panel .plate__mount{border-color:#A9BFD8}
+.tabs__list button,.chips button{font:700 .82rem Assistant,sans-serif;padding:7px 14px;border-radius:999px;border:1px solid var(--gold);background:var(--paper);color:var(--ink);cursor:pointer}
+.tabs__list button[aria-selected=true],.chips button[aria-pressed=true]{background:#E4007C;border-color:#E4007C;color:#fff}
+.tabs__panel .plate{margin:8px 0 14px}.tabs__panel .plate__mount{border-color:#E8D3AE}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
-tr[data-g].dim td{opacity:.28}tr[data-g].hit td{background:#E6EDF5}
-.wizard{margin:18px 0 6px;background:#fff;border:1px solid var(--gold);border-top:6px solid #A9BFD8;padding:20px 24px 24px}
+tr[data-g].dim td{opacity:.28}tr[data-g].hit td{background:#FCEFF6}
+.wizard{margin:18px 0 6px;background:#fff;border:1px solid var(--gold);border-radius:18px;border-top:6px solid #E8D3AE;padding:20px 24px 24px}
 .wizard__head{display:flex;justify-content:space-between;align-items:center;gap:12px}.wizard__head .eyebrow{margin:0!important}
-.wizard__reset{font:500 .95rem var(--body);background:none;border:0;color:var(--moss);text-decoration:underline;cursor:pointer}
+.wizard__reset{font:700 .78rem Assistant,sans-serif;background:none;border:0;color:var(--moss);text-decoration:underline;cursor:pointer}
 .wizard__path{list-style:none;margin:12px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.wizard__path li{font:600 .95rem/1.3 var(--body);color:var(--moss);background:var(--paper);border:1px solid #E6EDF5;padding:4px 10px}
+.wizard__path li{font:600 .78rem/1.3 Assistant,sans-serif;color:var(--moss);background:var(--paper);border:1px solid #E5DAC4;border-radius:999px;padding:4px 10px}
 .wizard__path li b{color:var(--ochre)}
-.wizard__q{font:500 1.45rem/1.25 var(--display);color:var(--forest);margin:0 0 6px}.wizard__h{color:var(--moss);font-size:.95rem;margin:0 0 16px}
+.wizard__q{font:700 1.45rem/1.25 Cambria,Georgia,serif;color:var(--forest);margin:0 0 6px}.wizard__h{color:var(--moss);font-size:.95rem;margin:0 0 16px}
 .wizard__opts{display:flex;flex-wrap:wrap;gap:10px}
-.wizard__opts button{font:500 .95rem var(--body);padding:10px 22px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;transition:background .15s}
-.wizard__opts button:hover{background:var(--paper)}.wizard__opts button.go{background:#CC0066;border-color:#CC0066;color:#fff}
-.wizard__res{border-top:3px solid var(--ink);background:#E6EDF5;padding:14px 18px;margin-bottom:14px}
-.wizard__res strong{display:block;font:500 1.25rem/1.25 var(--display);color:var(--forest);margin-bottom:4px}.wizard__res span{color:var(--moss);font-size:.95rem}
-.wizard__res a{color:#1C5A3B;font-weight:700}
+.wizard__opts button{font:700 .95rem Assistant,sans-serif;padding:10px 22px;border-radius:999px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;transition:background .15s}
+.wizard__opts button:hover{background:var(--paper)}.wizard__opts button.go{background:#E4007C;border-color:#E4007C;color:#fff}
+.wizard__res{border-left:4px solid #0B7A70;background:#F1F8F6;padding:14px 18px;border-radius:0 12px 12px 0;margin-bottom:14px}
+.wizard__res strong{display:block;font:700 1.25rem/1.25 Cambria,Georgia,serif;color:var(--forest);margin-bottom:4px}.wizard__res span{color:var(--moss);font-size:.95rem}
+.wizard__res a{color:#006B62;font-weight:700}
 @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.wizard__card>*{animation:rise .25s ease}
-.pipe{margin:14px 0 8px;background:#fff;border:1px solid var(--gold);padding:18px 20px}
-.pipe__stages{display:flex;gap:8px;margin-bottom:10px}.pipe__stages span{border-bottom:2px solid var(--gold);padding-bottom:4px;font:500 .95rem var(--body);color:var(--moss);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pipe{margin:14px 0 8px;background:#fff;border:1px solid var(--gold);border-radius:18px;padding:18px 20px}
+.pipe__stages{display:flex;gap:8px;margin-bottom:10px}.pipe__stages span{border-bottom:2px solid var(--gold);padding-bottom:4px;font:700 .68rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pipe__grid{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
-.pipe__step{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:74px;padding:9px 10px;border:1px solid;background:#fff;font:600 .95rem/1.2 var(--body);color:var(--ink);text-align:left;cursor:pointer;transition:transform .15s}
-.pipe__step span{font:italic 400 1.1rem/1 var(--display)}.pipe__step:hover,.pipe__step.on{transform:translateY(-2px)}
-.pipe__step.ok{border-color:#1C5A3B;background:#E6EDF5}.pipe__step.ok span{color:#1C5A3B}
-.pipe__step.prov{border-color:#F2B705;background:#FFF6D6}.pipe__step.prov span{color:#46566C}
-.pipe__step.plan{border-style:dashed;border-color:#A9BFD8;background:#fff}.pipe__step.plan span{color:var(--moss)}
-.pipe__step.on{}
-.pipe__detail{margin-top:14px;min-height:64px;padding:12px 16px;background:var(--paper);}.pipe__detail b{font:500 1.05rem var(--display);color:var(--forest)}.pipe__detail em{font-style:normal;font:500 .95rem var(--body);color:var(--ochre);margin-left:8px}.pipe__detail p{margin:4px 0 0!important;font-size:.95rem}
-.pipe__legend{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 0!important;font:600 .95rem var(--body)}.pipe__legend span::before{content:"";display:inline-block;width:11px;height:11px;margin-right:6px;vertical-align:-1px;border:1px solid}
-.pipe__legend .ok::before{background:#E6EDF5;border-color:#1C5A3B}.pipe__legend .prov::before{background:#FFF6D6;border-color:#F2B705}.pipe__legend .plan::before{border-style:dashed;border-color:#A9BFD8}
+.pipe__step{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:74px;padding:9px 10px;border-radius:12px;border:1px solid;background:#fff;font:600 .78rem/1.2 Assistant,sans-serif;color:var(--ink);text-align:left;cursor:pointer;transition:transform .15s}
+.pipe__step span{font:italic 700 1.1rem/1 Georgia,serif}.pipe__step:hover,.pipe__step.on{transform:translateY(-2px)}
+.pipe__step.ok{border-color:#0B7A70;background:#F1F8F6}.pipe__step.ok span{color:#006B62}
+.pipe__step.prov{border-color:#C99A2E;background:#FFF7E0}.pipe__step.prov span{color:#8A5A00}
+.pipe__step.plan{border-style:dashed;border-color:#B9AFA0;background:#fff}.pipe__step.plan span{color:var(--moss)}
+.pipe__step.on{box-shadow:0 0 0 2px #E4007C}
+.pipe__detail{margin-top:14px;min-height:64px;padding:12px 16px;background:var(--paper);border-radius:12px}.pipe__detail b{font:700 1.05rem Cambria,Georgia,serif;color:var(--forest)}.pipe__detail em{font-style:normal;font:700 .7rem Assistant,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--ochre);margin-left:8px}.pipe__detail p{margin:4px 0 0!important;font-size:.95rem}
+.pipe__legend{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 0!important;font:600 .78rem Assistant,sans-serif}.pipe__legend span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1px solid}
+.pipe__legend .ok::before{background:#F1F8F6;border-color:#0B7A70}.pipe__legend .prov::before{background:#FFF7E0;border-color:#C99A2E}.pipe__legend .plan::before{border-style:dashed;border-color:#B9AFA0}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
-.tile{background:#fff;border:1px solid var(--gold);border-top:5px solid #A9BFD8;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
-.tile__v{font:500 2rem/1.05 var(--display);color:var(--forest)}.tile__v small{font-size:.95rem;margin-left:4px;color:var(--ochre)}
-.tile__k{font:500 .95rem var(--body);color:var(--moss);margin-top:6px}.tile__d{font-size:.95rem;color:var(--moss)}
-details.more{margin:6px 0 22px}details.more summary{cursor:pointer;font:500 .95rem var(--body);color:var(--ochre);}details.more .tbl{margin-top:10px}
-.lightbox{position:fixed;inset:0;z-index:100;background:rgba(11,44,82,.86);display:flex;align-items:center;justify-content:center;padding:4vh 4vw}
+.tile{background:#fff;border:1px solid var(--gold);border-top:5px solid #E8D3AE;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.tile__v{font:700 2rem/1.05 Cambria,Georgia,serif;color:var(--forest)}.tile__v small{font-size:.95rem;margin-left:4px;color:var(--ochre)}
+.tile__k{font:700 .72rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);margin-top:6px}.tile__d{font-size:.85rem;color:var(--moss)}
+details.more{margin:6px 0 22px}details.more summary{cursor:pointer;font:700 .82rem Assistant,sans-serif;color:var(--ochre);letter-spacing:.04em}details.more .tbl{margin-top:10px}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(28,6,25,.86);display:flex;align-items:center;justify-content:center;padding:4vh 4vw}
 .lightbox[hidden]{display:none}.lightbox img{max-width:100%;max-height:90vh;background:#fff;padding:16px;border:1px solid var(--gold)}
-.lightbox__close{position:absolute;top:18px;right:22px;font:500 .95rem var(--body);color:#fff;background:none;border:1px solid rgba(255,255,255,.5);padding:7px 14px;cursor:pointer}
+.lightbox__close{position:absolute;top:18px;right:22px;font:700 .8rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:none;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:7px 14px;cursor:pointer}
 @media(max-width:980px){.flow{grid-template-columns:1fr 1fr}.flow li+li::before{display:none}.pipe__grid{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:620px){.plates.two,.tiles{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.pipe__grid{grid-template-columns:repeat(2,1fr)}.pipe__stages{display:none}.tile__v{font-size:1.7rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .95rem/1.6 var(--body);color:var(--moss)}p.pipe__stages b{font:500 .95rem var(--body);color:var(--ochre);margin:0 6px 0 14px}p.pipe__stages b:first-child{margin-left:0}
+p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .8rem/1.6 Assistant,sans-serif;color:var(--moss)}p.pipe__stages b{font:700 .68rem Assistant,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ochre);margin:0 6px 0 14px}p.pipe__stages b:first-child{margin-left:0}
 .mount img{aspect-ratio:auto!important;object-fit:contain!important;background:#000}
 .hero .mount{display:block;width:100%;cursor:zoom-in}
-.cases{padding:18px 20px 20px}.cases .tabs__list button i{font-family:var(--display)}
+.cases{padding:18px 20px 20px}.cases .tabs__list button i{font-family:Georgia,serif}
 .case{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:start}
 .case__plate{margin:0}.case__plate img{background:#000}
-.case__eyebrow{font:500 .95rem var(--body)!important;color:var(--ochre)!important;margin:4px 0 2px!important}
+.case__eyebrow{font:700 .7rem Assistant,sans-serif!important;letter-spacing:.16em;text-transform:uppercase;color:var(--ochre)!important;margin:4px 0 2px!important}
 .case h3{margin:0 0 12px!important;font-size:1.7rem!important}
-.case__lvl{display:flex;align-items:center;gap:10px;margin-bottom:14px}.case__lvl b{font:500 .95rem var(--body);color:var(--forest)}
-.case__k{font:500 .95rem var(--body)!important;color:var(--moss)!important;margin:0!important}
-.meter{display:inline-flex;gap:4px}.meter span{width:22px;height:8px;background:#E6EDF5}.meter span.on{background:#CC0066}
-.case dl{margin:0 0 14px;display:grid;grid-template-columns:1fr;gap:2px}.case dt{font:500 .95rem var(--body);color:var(--moss);margin-top:8px}.case dd{margin:0;font-size:.95rem;color:var(--ink)}
+.case__lvl{display:flex;align-items:center;gap:10px;margin-bottom:14px}.case__lvl b{font:700 .85rem Assistant,sans-serif;color:var(--forest)}
+.case__k{font:700 .68rem Assistant,sans-serif!important;letter-spacing:.14em;text-transform:uppercase;color:var(--moss)!important;margin:0!important}
+.meter{display:inline-flex;gap:4px}.meter span{width:22px;height:8px;border-radius:4px;background:#EDE3CF}.meter span.on{background:#E4007C}
+.case dl{margin:0 0 14px;display:grid;grid-template-columns:1fr;gap:2px}.case dt{font:700 .68rem Assistant,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--moss);margin-top:8px}.case dd{margin:0;font-size:.95rem;color:rgba(42,14,39,.86)}
 .route{list-style:none;margin:6px 0 10px;padding:0;display:flex;flex-direction:column;gap:6px}
-.route li{position:relative;padding:7px 12px 7px 30px;background:var(--paper);border:1px solid #E6EDF5;font:600 .95rem/1.3 var(--body)}
+.route li{position:relative;padding:7px 12px 7px 30px;background:var(--paper);border:1px solid #E5DAC4;border-radius:999px;font:600 .85rem/1.3 Assistant,sans-serif}
 .route li::before{content:"";position:absolute;left:12px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--gold)}
-.route li:last-child{background:#E6EDF5;border-color:#CC0066}.route li:last-child::before{background:#CC0066}
-.case__note{font:italic 400 .95rem/1.45 var(--display)!important;color:var(--moss)!important}
-.case__obs{margin:10px 0 0;display:flex;gap:10px;align-items:flex-end}.case__obs img{width:120px;height:120px;object-fit:cover;border:1px solid var(--gold);padding:4px;background:#fff}.case__obs figcaption{font:italic 400 .95rem var(--display);color:var(--moss)}
+.route li:last-child{background:#FCEFF6;border-color:#E4007C}.route li:last-child::before{background:#E4007C}
+.case__note{font:italic .95rem/1.45 Georgia,serif!important;color:var(--moss)!important}
+.case__obs{margin:10px 0 0;display:flex;gap:10px;align-items:flex-end}.case__obs img{width:120px;height:120px;object-fit:cover;border:1px solid var(--gold);padding:4px;background:#fff}.case__obs figcaption{font:italic .82rem Georgia,serif;color:var(--moss)}
 @media(max-width:820px){.case{grid-template-columns:1fr}}
 .tabs__panel[hidden]{display:none!important}
+
+/* readability layer, Nov 2026 */
 .brand-sub{font-size:11px!important;white-space:nowrap}
 .links a{font-size:14px!important}
 .ticker span{font-size:12.5px!important}
@@ -144,38 +139,36 @@ p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .95rem/1.6 var(-
 .plate figcaption,.case__obs figcaption,.caption,figure figcaption{font-size:14.5px!important;line-height:1.5}
 .tile__d,.route li,.case__lvl b,.toc a{font-size:15px!important}
 .article td,.article th{font-size:15px}
-.m3d{position:relative;margin:26px 0 0;aspect-ratio:16/10;background:#0B2C52 url(/images/lepanthes-3d/poster-v13.jpg) center/cover no-repeat;border:1px solid var(--gold);}
+/* ---- 3D model viewer (Fig. 6.6) ---- */
+.m3d{position:relative;margin:26px 0 0;aspect-ratio:16/10;background:#1C0619 url(/images/lepanthes-3d/poster-v13.jpg) center/cover no-repeat;border:1px solid var(--gold);box-shadow:0 0 0 4px #fff,0 0 0 5px var(--gold)}
 .m3d model-viewer{display:block;width:100%;height:100%;background:transparent;--poster-color:transparent}
-.m3d__load{white-space:nowrap;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border:0;background:#CC0066;color:#fff;font:700 15px/1 var(--body);cursor:pointer;}
-.m3d__load span{font-weight:400;opacity:.85;font-size:13px}.m3d__load:hover,.m3d__load:focus-visible{background:#CC0066;outline:2px solid #fff;outline-offset:2px}
+.m3d__load{white-space:nowrap;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border:0;border-radius:999px;background:#E4007C;color:#fff;font:700 15px/1 Assistant,"Segoe UI",sans-serif;letter-spacing:.06em;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.m3d__load span{font-weight:400;opacity:.85;font-size:13px}.m3d__load:hover,.m3d__load:focus-visible{background:#B8005F;outline:2px solid #fff;outline-offset:2px}
 .m3d.is-loading .m3d__load{pointer-events:none;opacity:.7}.m3d.is-loading .m3d__load::after{content:"…"}
 .m3d__bar{position:absolute;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px;opacity:0;pointer-events:none;transition:opacity .3s}
 .m3d.is-on .m3d__bar{opacity:1;pointer-events:auto}
-.m3d__bar button{padding:7px 13px;border:1px solid rgba(227,180,76,.7);background:rgba(11,44,82,.75);color:#FFFFFF;font:700 12.5px/1 var(--body);cursor:pointer}
-.m3d__bar button:hover,.m3d__bar button:focus-visible,.m3d__bar button[aria-pressed=true]{background:#E3B44C;color:#0B2C52;outline:none}
+.m3d__bar button{padding:7px 13px;border:1px solid rgba(226,181,74,.7);border-radius:999px;background:rgba(28,6,25,.75);color:#F6F1E7;font:700 12.5px/1 Assistant,"Segoe UI",sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.m3d__bar button:hover,.m3d__bar button:focus-visible,.m3d__bar button[aria-pressed=true]{background:#E2B54A;color:#1C0619;outline:none}
 .m3d__key{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;margin:14px 0 0!important;padding:0!important}
 .m3d__key li{display:flex;align-items:center;gap:7px;font-size:14px;margin:0!important}.m3d__key i{width:13px;height:13px;border-radius:50%;border:1px solid rgba(0,0,0,.18);display:inline-block}
 @media(max-width:640px){.m3d{aspect-ratio:4/5}.m3d__bar{left:8px;right:8px;bottom:8px}.m3d__bar button{padding:6px 10px;font-size:11.5px}}
 .m3d.is-on{background-image:none}
-.soon{font-style:italic;color:#46566C;margin:0 0 18px}.lang{display:flex;flex:0 0 auto;margin-left:18px;border:1px solid #A9BFD8;overflow:hidden;background:#fff}.lang a{padding:7px 13px;font:700 13px/1 var(--body);color:#0A2240;text-decoration:none}.lang a:hover{color:#CC0066}.lang a[aria-current]{background:#0B2C52;color:#fff}.gloss{margin:0;display:grid;grid-template-columns:minmax(160px,240px) 1fr;gap:10px 22px}.gloss dt{font:700 16px/1.45 var(--body);color:var(--forest);letter-spacing:0;text-transform:none}.gloss dd{margin:0}@media(max-width:640px){.gloss{grid-template-columns:1fr;gap:2px}.gloss dd{margin-bottom:10px}}.article code{font-size:.9em;background:#fff;padding:1px 5px;word-break:break-all}</style>
-<link rel="stylesheet" href="/orchidarc-pages.css?v=20261224">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Orchidarc", "item": "https://www.orchidarc.org/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://www.orchidarc.org/research"}, {"@type": "ListItem", "position": 3, "name": "Manual LCDP", "item": "https://www.orchidarc.org/lcdp"}]}, {"@type": "NGO", "@id": "https://www.orchidarc.org/#org", "name": "Orchidarc", "url": "https://www.orchidarc.org/", "logo": "https://www.orchidarc.org/images/logo-mark.png"}]}</script>
+.soon{font-style:italic;color:#5B4A58;margin:0 0 18px}.lang{display:flex;flex:0 0 auto;margin-left:18px;border:1px solid #D8CBB0;border-radius:999px;overflow:hidden;background:#fff}.lang a{padding:7px 13px;font:700 13px/1 Assistant,"Segoe UI",sans-serif;letter-spacing:.1em;color:#2A0E27;text-decoration:none}.lang a:hover{color:#B8005F}.lang a[aria-current]{background:#1C0619;color:#fff}.gloss{margin:0;display:grid;grid-template-columns:minmax(160px,240px) 1fr;gap:10px 22px}.gloss dt{font:700 16px/1.45 Assistant,"Segoe UI",sans-serif;color:var(--forest);letter-spacing:0;text-transform:none}.gloss dd{margin:0}@media(max-width:640px){.gloss{grid-template-columns:1fr;gap:2px}.gloss dd{margin-bottom:10px}}.article code{font-size:.9em;background:#fff;padding:1px 5px;border-radius:4px;word-break:break-all}</style>
 </head>
 <body>
-<a class="skip" href="#content">Skip to content</a>
-<div class="ticker"><a href="/expediciones"><b>Expedición de orquídeas, abril de 2027, Veracruz y Oaxaca.</b> <span>Dos grupos de cuatro personas</span></a></div>
-<header class="nav"><div class="wrap nav__inner"><a class="brand" href="/"><img class="brand__mark" src="/images/logo-mark.png" width="88" height="88" alt=""><span class="brand__text">Orchidarc</span></a><button class="nav__toggle" id="navtoggle" type="button" aria-controls="navlinks" aria-expanded="false">Menu</button><nav class="nav__links" id="navlinks" aria-label="Main"><a href="/herbarium">Species</a><a href="/research" aria-current="true">Research</a><a href="/reserve">Reserve</a><a href="/films">Films</a><a href="/expeditions">Expeditions</a><a href="/stories">Stories</a><a href="/about">About</a><a class="nav__cta" href="/take-action">Donate</a></nav></div></header>
-<main id="content">
-<section class="ph f-prussian on-dark"><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Orchidarc</a></li><li><a href="/research">Research</a></li><li aria-current="page">Manual LCDP</li></ol></nav>
-<div>
-<h1 class="ph__title">Documentación digital de <em class="latin">Orchidaceae</em> mediante LCDP</h1>
-<p class="ph__lede">Manual metodológico para la toma de decisiones, el montaje y la captura de <i>Lankester Composite Digital Plates</i>, con un caso de estudio en <i>Lepanthes</i>.</p>
+<div class="ticker"><div><span>Manual técnico · LCDP</span><span>Jardín Botánico Lankester · Orchidarc</span><span>Lankester Composite Digital Plates</span><span>Caso de estudio: Lepanthes</span></div></div>
+<nav class="nav"><div class="wrap nav-inner"><a class="brand" href="/"><img src="/images/logo-mark.png" alt="Orchidarc"><span><span class="brand-title">Orchidarc</span><span class="brand-sub">UK charity · registered 2024</span></span></a><div class="links"><a href="/films.html">Films</a><a href="/herbarium.html">Species</a><a href="/gallery.html">Gallery</a><a class="active" href="/research.html">Research</a><a href="/about.html">About</a><a href="/stories.html">Stories</a></div><div class="lang" role="group" aria-label="Idioma / Language"><a href="/lcdp.html" lang="es" hreflang="es" aria-current="page">ES</a><a href="/lcdp-en.html" lang="en" hreflang="en">EN</a></div></div></nav>
+
+<header class="hero wrap"><div class="gilt" aria-hidden="true"></div>
+<div><span class="eyebrow">Manual técnico · Diciembre de 2026</span>
+<h1>Documentación digital de <em>Orchidaceae</em> mediante LCDP</h1>
+<p class="lede">Manual metodológico para la toma de decisiones, el montaje y la captura de <i>Lankester Composite Digital Plates</i>, con un caso de estudio en <i>Lepanthes</i>.</p>
 <div class="byline">Katheryn Suncion y Andrés Ramos Roldán · Jardín Botánico Lankester · Orchidarc</div></div>
-<figure><button aria-label="Ampliar la lámina de Ornithocephalus" class="mount plate__mount" data-lightbox="/images/lcdp/lcdp-ornithocephalus-full.jpg"><img alt="Lankester Composite Digital Plate de Ornithocephalus sp. por Katheryn Suncion" fetchpriority="high" height="2071" sizes="(max-width:900px) 94vw, 1240px" src="/images/w/lcdp-lcdp-ornithocephalus-1600-1100.webp" srcset="/images/w/lcdp-lcdp-ornithocephalus-1600-640.webp 640w, /images/w/lcdp-lcdp-ornithocephalus-1600-1100.webp 1100w, /images/w/lcdp-lcdp-ornithocephalus-1600-1600.webp 1600w" width="1600"/></button><figcaption>Pl. IV · <i>Ornithocephalus</i> sp. · LCDP de K. Suncion</figcaption></figure>
-</div></section>
+<figure><button class="mount plate__mount" data-lightbox="/images/lcdp/lcdp-ornithocephalus-full.jpg" aria-label="Ampliar la lámina de Ornithocephalus"><img src="/images/lcdp/lcdp-ornithocephalus-1600.jpg" alt="Lankester Composite Digital Plate de Ornithocephalus sp. por Katheryn Suncion"></button><figcaption>Pl. IV · <i>Ornithocephalus</i> sp. · LCDP de K. Suncion</figcaption></figure>
+</header>
 <div class="wrap layout">
-<nav aria-label="Contenido" class="toc"><h2>Contenido</h2><ol><li><a href="#presentacion">Presentación</a></li><li><a href="#principios"><span>I</span>Principios</a></li><li><a href="#anatomia-de-una-lcdp"><span>II</span>Anatomía de una LCDP</a></li><li><a href="#diagnostico-y-arbol-de-decisiones"><span>III</span>Diagnóstico y árbol de decisiones</a></li><li><a href="#equipo-y-montaje"><span>IV</span>Equipo y montaje</a></li><li><a href="#captura-y-procesamiento"><span>V</span>Captura y procesamiento</a></li><li><a href="#documentacion-tridimensional"><span>VI</span>Documentación tridimensional</a></li><li><a href="#casos-de-estudio">Casos de estudio</a></li><li><a href="#caso-de-estudio-lepanthes"><span>VII</span>Caso de estudio: <i>Lepanthes</i></a></li><li><a href="#anexos">Anexos</a></li></ol></nav>
-<div class="article">
+<nav class="toc" aria-label="Contenido"><h2>Contenido</h2><ol><li><a href="#presentacion">Presentación</a></li><li><a href="#principios"><span>I</span>Principios</a></li><li><a href="#anatomia-de-una-lcdp"><span>II</span>Anatomía de una LCDP</a></li><li><a href="#diagnostico-y-arbol-de-decisiones"><span>III</span>Diagnóstico y árbol de decisiones</a></li><li><a href="#equipo-y-montaje"><span>IV</span>Equipo y montaje</a></li><li><a href="#captura-y-procesamiento"><span>V</span>Captura y procesamiento</a></li><li><a href="#documentacion-tridimensional"><span>VI</span>Documentación tridimensional</a></li><li><a href="#casos-de-estudio">Casos de estudio</a></li><li><a href="#caso-de-estudio-lepanthes"><span>VII</span>Caso de estudio: <i>Lepanthes</i></a></li><li><a href="#anexos">Anexos</a></li></ol></nav>
+<main class="article">
 <h2 id="presentacion">Presentación</h2>
 <h3>Objetivo y alcance</h3>
 <p>Este manual describe cómo decidir, montar, capturar y ensamblar una <i>Lankester Composite Digital Plate</i> (LCDP) para especies de Orchidaceae cuya morfología es difícil de registrar: flores diminutas, estructuras tridimensionales, superficies brillantes o translúcidas e información oculta en el interior de la flor. Combina un método de decisión (qué hay que documentar y por qué) con protocolos de equipo y captura (cómo hacerlo de forma que otro equipo pueda repetirlo).</p>
@@ -191,20 +184,27 @@ p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .95rem/1.6 var(-
 <tr class="alt"><td>4</td><td>Montar, iluminar y capturar</td><td>Partes IV, V y VI; Anexo B</td></tr>
 <tr><td>5</td><td>Procesar, ensamblar y archivar la lámina</td><td>Parte V, 5.4 a 5.6</td></tr>
 </table></div>
-<ol aria-label="Flujo de trabajo" class="flow"><li><a href="#diagnostico-y-arbol-de-decisiones"><span class="flow__n">1</span><span class="flow__t">Evaluar el espécimen</span><span class="flow__w">3.1 · Anexo A</span></a></li><li><a href="#anatomia-de-una-lcdp"><span class="flow__n">2</span><span class="flow__t">Definir la base y los caracteres diagnósticos</span><span class="flow__w">II · 3.2</span></a></li><li><a href="#diagnostico-y-arbol-de-decisiones"><span class="flow__n">3</span><span class="flow__t">Identificar limitaciones y elegir estrategias</span><span class="flow__w">3.3 a 3.5</span></a></li><li><a href="#equipo-y-montaje"><span class="flow__n">4</span><span class="flow__t">Montar, iluminar y capturar</span><span class="flow__w">IV · V · VI</span></a></li><li><a href="#captura-y-procesamiento"><span class="flow__n">5</span><span class="flow__t">Procesar, ensamblar y archivar</span><span class="flow__w">5.4 a 5.6</span></a></li></ol><p class="caption"><b>Figura 0.</b> Flujo de trabajo. Cada paso lleva a la parte del manual donde se desarrolla.</p>
-<div aria-hidden="true" class="star"><svg height="22" viewbox="0 0 24 24" width="22"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect height="14" width="14" x="5" y="5"></rect><rect height="14" transform="rotate(45 12 12)" width="14" x="5" y="5"></rect></g></svg></div>
+<ol class="flow" aria-label="Flujo de trabajo"><li><a href="#diagnostico-y-arbol-de-decisiones"><span class="flow__n">1</span><span class="flow__t">Evaluar el espécimen</span><span class="flow__w">3.1 · Anexo A</span></a></li><li><a href="#anatomia-de-una-lcdp"><span class="flow__n">2</span><span class="flow__t">Definir la base y los caracteres diagnósticos</span><span class="flow__w">II · 3.2</span></a></li><li><a href="#diagnostico-y-arbol-de-decisiones"><span class="flow__n">3</span><span class="flow__t">Identificar limitaciones y elegir estrategias</span><span class="flow__w">3.3 a 3.5</span></a></li><li><a href="#equipo-y-montaje"><span class="flow__n">4</span><span class="flow__t">Montar, iluminar y capturar</span><span class="flow__w">IV · V · VI</span></a></li><li><a href="#captura-y-procesamiento"><span class="flow__n">5</span><span class="flow__t">Procesar, ensamblar y archivar</span><span class="flow__w">5.4 a 5.6</span></a></li></ol><p class="caption"><b>Figura 0.</b> Flujo de trabajo. Cada paso lleva a la parte del manual donde se desarrolla.</p>
+
+
+
+<div class="star" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/></g></svg></div>
+<p class="eyebrow">Parte I</p>
 <h2 id="principios">Principios</h2>
+
 <h3>1.1 La LCDP como documento científico</h3>
 <p>Una LCDP es una lámina que integra, en una sola composición, imágenes obtenidas a distintas escalas, desde distintas orientaciones y con distintas técnicas (fotografía macro, apilado de enfoque, fotomicrografía, disección) para comunicar la morfología diagnóstica de una especie (CIJBL-UCR, 2020, 2024). Su valor no está en cada fotografía por separado, sino en cómo el conjunto organiza la información: qué se muestra, a qué escala y en relación con qué.</p>
 <p>Por eso una LCDP debe tratarse como evidencia y no como ilustración. Debe permitir que otro investigador verifique un carácter sin tener el ejemplar delante, y debe poder vincularse a un ejemplar de respaldo depositado en una colección. Las LCDP nacieron en el Jardín Botánico Lankester (Universidad de Costa Rica) como parte de sus protocolos de documentación de orquídeas. El Departamento de Investigación del CIJBL dio a conocer el método en un documento de acceso abierto, <i>LCDP – 2019</i>, que reúne el equipo básico, los elementos que se fotografían, las reglas de edición y el formato de publicación (CIJBL-UCR, 2020). La versión más reciente, <i>Lankester Composite Digital Plate (LCDP)</i>, actualizada el 26 de abril de 2024, amplía la guía con el equipo básico, los fondos, cómo fotografiar cada elemento y la ética de la edición (CIJBL-UCR, 2024).</p>
 <p>Hoy la documentación digital compuesta ya no se limita a las orquídeas. Las mismas técnicas, sobre todo el apilado de enfoque y la unión de imágenes, se aplican a otros grupos de plantas y a animales como los insectos (Verma y Saxena, 2025), y el protocolo de Lankester es uno de los antecedentes de ese trabajo.</p>
+
 <h3>1.2 La pérdida de información morfológica</h3>
 <p>Toda imagen transforma una estructura tridimensional, viva y a menudo diminuta en un registro bidimensional bajo condiciones concretas de orientación, escala, enfoque e iluminación. En esa transformación siempre se pierde algo. Este manual llama <b>pérdida de información morfológica</b> a la disminución en la capacidad de una representación para conservar uno o más caracteres presentes en el organismo.</p>
 <p>La pérdida no es necesariamente un error técnico. Una vista frontal puede registrar bien el color y la forma del perianto y aun así perder la profundidad de un mentón; una imagen de la flor completa puede perder la ornamentación del callo. Documentar consiste, entonces, en tres operaciones:</p>
-<p>1. <b>Identificar</b> qué información corre riesgo de perderse en este espécimen.<br/>
-2. <b>Decidir</b> si esa información tiene valor diagnóstico.<br/>
+<p>1. <b>Identificar</b> qué información corre riesgo de perderse en este espécimen.<br>
+2. <b>Decidir</b> si esa información tiene valor diagnóstico.<br>
 3. <b>Reducir</b> la pérdida con la estrategia mínima suficiente.</p>
 <p>Las causas de pérdida se agrupan en cinco limitaciones (tamaño, forma tridimensional, propiedades ópticas, acceso a información interna y propiedades físicas), que organizan el diagnóstico de la Parte III.</p>
+
 <h3>1.3 Seis principios</h3>
 <div class="tbl"><table>
 <tr><th>Principio</th><th>Qué exige</th><th>Consecuencia práctica</th></tr>
@@ -215,22 +215,29 @@ p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .95rem/1.6 var(-
 <tr><td><b>Pertinencia</b></td><td>Elegir la técnica según el espécimen, no por costumbre.</td><td>No existe una lámina estándar con número fijo de paneles.</td></tr>
 <tr class="alt"><td><b>Transparencia</b></td><td>Que cada decisión sea explícita y justificable.</td><td>Se registran las limitaciones del material y los pasos de procesamiento.</td></tr>
 </table></div>
+
 <h3>1.4 La regla de decisión</h3>
 <aside class="rule">
 <p class="eyebrow">Regla única</p>
 <p style="font-family: Georgia, serif; font-size: 12.5pt;"><b>Cada panel de la lámina responde a una necesidad de información que la representación existente no cubre.</b></p>
 </aside>
 <p>De esta regla se desprende todo lo demás:</p>
-<p>· La calidad de una lámina se mide por la información que conserva, no por su apariencia.<br/>
-· La planificación empieza por los caracteres que hay que mostrar, no por el equipo disponible.<br/>
-· Una vista adicional que repite información existente sobra, aunque sea una buena fotografía.<br/>
+<p>· La calidad de una lámina se mide por la información que conserva, no por su apariencia.<br>
+· La planificación empieza por los caracteres que hay que mostrar, no por el equipo disponible.<br>
+· Una vista adicional que repite información existente sobra, aunque sea una buena fotografía.<br>
 · Una misma especie puede requerir láminas distintas si cambia el objetivo del estudio.</p>
+
 <aside class="box">
 <p class="eyebrow"><i>Lepanthes</i> en esta parte</p>
 <p><i>Lepanthes</i> es un caso extremo de pérdida de información. Las flores miden a menudo pocos milímetros, los pétalos son transversalmente bilobados y el labelo, bilaminado, abraza la columna y oculta parte de ella. Una sola vista frontal pierde a la vez escala, profundidad y la relación labelo-columna, que suele ser diagnóstica. Por eso el género sirve de hilo conductor para todo el manual. El ejemplo trabajado es <i>Lepanthes</i> sp. nov., del proyecto Rufford «El Oro del Cofre».</p>
 </aside>
-<div aria-hidden="true" class="star"><svg height="22" viewbox="0 0 24 24" width="22"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect height="14" width="14" x="5" y="5"></rect><rect height="14" transform="rotate(45 12 12)" width="14" x="5" y="5"></rect></g></svg></div>
+
+
+
+<div class="star" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/></g></svg></div>
+<p class="eyebrow">Parte II</p>
 <h2 id="anatomia-de-una-lcdp">Anatomía de una LCDP</h2>
+
 <h3>2.1 Paneles canónicos</h3>
 <p>La representación base de una LCDP es el conjunto de paneles a partir del cual se evalúa si falta información. No todos son obligatorios; la tabla indica cuándo se incluyen. Los paneles siguen los elementos de la guía de Lankester (CIJBL-UCR, 2024).</p>
 <div class="tbl"><table>
@@ -245,14 +252,17 @@ p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .95rem/1.6 var(-
 <tr class="alt"><td>Polinario</td><td>Polinario completo, retirado de la antera; la capa de la antera, si es informativa.</td><td>Siempre que esté disponible; si no sale entero, se fotografía dentro de la antera.</td></tr>
 <tr><td>Detalles</td><td>Ampliaciones, fotomicrografías, secciones (como la de columna y ovario en <i>Epidendrum</i>), brácteas, callos, frutos y semillas, vistas 3D.</td><td>Solo si responden a una limitación identificada (Parte III).</td></tr>
 </table></div>
+
 <h3>2.2 Plantilla</h3>
 <p>La guía de Lankester (CIJBL-UCR, 2020, 2024) fija el formato de partida: lámina tamaño carta (215,9 × 279,4 mm), fondo negro, al menos 300 ppp y modo RGB de 16 bits.</p>
 <p>El formato final depende de la revista. Como ejemplo, en <i>Species Orchidacearum</i> se usan solo escalas horizontales, una bajo cada elemento, blancas, de 6 px de grosor y con dos topes verticales de 10 px. La medida va en Arial 12 pt blanca, centrada 20 px por encima de la escala, con el número y la unidad separados por un espacio (por ejemplo, «5 mm»). Cada elemento lleva una letra mayúscula en Arial 14 pt junto a su esquina inferior, en el orden de la descripción botánica (2.3).</p>
+
 <h3>2.3 Escalas, rotulado y pie de lámina</h3>
-<p>· Cada panel lleva su propia barra de escala, calibrada para su aumento. Una escala compartida solo es válida si los paneles tienen exactamente el mismo aumento.<br/>
-· Las letras de panel siguen el orden de la descripción botánica: planta, inflorescencia, flor, perianto, labelo, columna, capa de la antera y polinario.<br/>
-· Los valores de escala deben poder compararse a simple vista: 1, 3, 5 o 10 mm, sin decimales ni valores poco informativos como 7, 9, 11 o 13. No se mezclan escalas horizontales y verticales, y nunca se usan escalas inclinadas (CIJBL-UCR, 2020, 2024).<br/>
+<p>· Cada panel lleva su propia barra de escala, calibrada para su aumento. Una escala compartida solo es válida si los paneles tienen exactamente el mismo aumento.<br>
+· Las letras de panel siguen el orden de la descripción botánica: planta, inflorescencia, flor, perianto, labelo, columna, capa de la antera y polinario.<br>
+· Los valores de escala deben poder compararse a simple vista: 1, 3, 5 o 10 mm, sin decimales ni valores poco informativos como 7, 9, 11 o 13. No se mezclan escalas horizontales y verticales, y nunca se usan escalas inclinadas (CIJBL-UCR, 2020, 2024).<br>
 · El pie de lámina incluye: nombre científico con autor, ejemplar de respaldo (colector y número), colección o herbario de depósito, autoría de fotografías y de la composición, y la identificación de cada panel con su valor de escala.</p>
+
 <h3>2.4 Metadatos y ejemplar de respaldo</h3>
 <p>Cada LCDP se vincula a un ejemplar. Los registros de Lankester proceden casi en su totalidad de material silvestre con datos de localidad, y la lámina debe conservar esa trazabilidad.</p>
 <div class="tbl"><table>
@@ -264,6 +274,7 @@ p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .95rem/1.6 var(-
 <tr><td>Fecha de captura y estado del material</td><td>Vivo o fijado; horas desde la recolección.</td></tr>
 <tr class="alt"><td>Configuración por panel</td><td>Referencia a la ficha del Anexo B.</td></tr>
 </table></div>
+
 <h3>2.5 Estructuras florales y sus retos documentales</h3>
 <p>Esta tabla sustituye la descripción morfológica general del manual anterior. Recoge solo lo que importa para decidir cómo documentar cada estructura (Pridgeon, 2014).</p>
 <div class="tbl"><table>
@@ -277,12 +288,18 @@ p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .95rem/1.6 var(-
 <tr><td>Ovario y pedicelo</td><td>La resupinación cambia la orientación aparente de la flor.</td><td>Incluir en la vista lateral para fijar la orientación.</td></tr>
 <tr class="alt"><td>Superficies</td><td>Papilas, tricomas o brillo que la luz difusa no registra.</td><td>Iluminación dirigida o polarizada; fotomicrografía.</td></tr>
 </table></div>
+
 <aside class="box">
 <p class="eyebrow"><i>Lepanthes</i> en esta parte</p>
 <p>Paneles previstos para una LCDP de <i>Lepanthes</i>: hábito con ramicaules y vainas lepantiformes; inflorescencia en relación con la hoja; flor frontal y lateral; perianto diseccionado; pétalos bilobados en detalle; labelo bilaminado con su apéndice; columna; polinios; y, cuando corresponda, una o varias vistas del modelo 3D.</p>
 </aside>
-<div aria-hidden="true" class="star"><svg height="22" viewbox="0 0 24 24" width="22"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect height="14" width="14" x="5" y="5"></rect><rect height="14" transform="rotate(45 12 12)" width="14" x="5" y="5"></rect></g></svg></div>
+
+
+
+<div class="star" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/></g></svg></div>
+<p class="eyebrow">Parte III</p>
 <h2 id="diagnostico-y-arbol-de-decisiones">Diagnóstico y árbol de decisiones</h2>
+
 <h3>3.1 Estado del espécimen</h3>
 <p>La primera decisión es si el material sirve. La calidad de la lámina depende más de la flor elegida que de cualquier técnica posterior.</p>
 <div class="tbl"><table>
@@ -293,11 +310,13 @@ p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .95rem/1.6 var(-
 <tr class="alt"><td>Orientación natural conservada</td><td>Fotografiar la flor in situ antes de cortarla.</td></tr>
 </table></div>
 <p>La edición digital no sustituye a una buena flor: puede corregir daños y completar lo que se observó en ese mismo individuo, pero no inventa piezas ni corrige deformaciones propias del ejemplar.</p>
-<div class="plates two"><figure class="plate"><button aria-label="Ampliar Estado del espécimen" class="plate__mount" data-lightbox="/images/lcdp/lcdp-estado-especimen.svg"><img alt="Diagrama de decisión: Estado del espécimen" loading="lazy" src="/images/lcdp/lcdp-estado-especimen.svg"/></button><figcaption><span class="pl">Fig. 3.1a</span> Estado del espécimen. Diagrama de K. Suncion, redibujado.</figcaption></figure><figure class="plate"><button aria-label="Ampliar Arquitectura floral" class="plate__mount" data-lightbox="/images/lcdp/lcdp-arquitectura-floral.svg"><img alt="Diagrama de decisión: Arquitectura floral" loading="lazy" src="/images/lcdp/lcdp-arquitectura-floral.svg"/></button><figcaption><span class="pl">Fig. 3.1b</span> Arquitectura floral. Diagrama de K. Suncion, redibujado.</figcaption></figure></div>
+<div class="plates two"><figure class="plate"><button class="plate__mount" data-lightbox="/images/lcdp/lcdp-estado-especimen.svg" aria-label="Ampliar Estado del espécimen"><img src="/images/lcdp/lcdp-estado-especimen.svg" alt="Diagrama de decisión: Estado del espécimen" loading="lazy"></button><figcaption><span class="pl">Fig. 3.1a</span> Estado del espécimen. Diagrama de K. Suncion, redibujado.</figcaption></figure><figure class="plate"><button class="plate__mount" data-lightbox="/images/lcdp/lcdp-arquitectura-floral.svg" aria-label="Ampliar Arquitectura floral"><img src="/images/lcdp/lcdp-arquitectura-floral.svg" alt="Diagrama de decisión: Arquitectura floral" loading="lazy"></button><figcaption><span class="pl">Fig. 3.1b</span> Arquitectura floral. Diagrama de K. Suncion, redibujado.</figcaption></figure></div>
+
 <h3>3.2 ¿Basta la representación base?</h3>
 <p>Con los paneles base de 2.1 definidos, se listan los caracteres diagnósticos del grupo y se comprueba, uno por uno, si cada carácter se aprecia con claridad en algún panel. Solo los caracteres que no se aprecian generan una decisión adicional. Esta comprobación es el punto de entrada del árbol (3.5).</p>
 <p>El valor diagnóstico se evalúa al principio, no al final: un carácter sin valor para distinguir o caracterizar el taxón no justifica un panel adicional aunque sea difícil de ver.</p>
-<figure class="plate"><button aria-label="Ampliar ¿Basta la representación base? Punto de entrada a las cinco limitaciones" class="plate__mount" data-lightbox="/images/lcdp/lcdp-representacion-base.svg"><img alt="Diagrama de decisión: ¿Basta la representación base? Punto de entrada a las cinco limitaciones" loading="lazy" src="/images/lcdp/lcdp-representacion-base.svg"/></button><figcaption><span class="pl">Fig. 3.2</span> ¿Basta la representación base? Punto de entrada a las cinco limitaciones. Diagrama de K. Suncion, redibujado.</figcaption></figure>
+<figure class="plate"><button class="plate__mount" data-lightbox="/images/lcdp/lcdp-representacion-base.svg" aria-label="Ampliar ¿Basta la representación base? Punto de entrada a las cinco limitaciones"><img src="/images/lcdp/lcdp-representacion-base.svg" alt="Diagrama de decisión: ¿Basta la representación base? Punto de entrada a las cinco limitaciones" loading="lazy"></button><figcaption><span class="pl">Fig. 3.2</span> ¿Basta la representación base? Punto de entrada a las cinco limitaciones. Diagrama de K. Suncion, redibujado.</figcaption></figure>
+
 <h3>3.3 Las cinco limitaciones</h3>
 <p>Cuando un carácter diagnóstico no se aprecia, la causa encaja en una o varias de estas limitaciones. No son excluyentes.</p>
 <div class="tbl"><table>
@@ -308,26 +327,28 @@ p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .95rem/1.6 var(-
 <tr class="alt"><td><b>Acceso interno</b></td><td>Cavidades, piezas que cubren a otras, estructuras internas.</td><td>¿El carácter es invisible desde fuera?</td><td>Primero otra orientación; si no basta, disección, sección o corte.</td></tr>
 <tr><td><b>Propiedades físicas</b></td><td>Piezas delgadas, translúcidas, frágiles o que se deshidratan rápido.</td><td>¿La estructura cambia durante la preparación o la toma?</td><td>Captura temprana, control de humedad, luz transmitida, orden de disección.</td></tr>
 </table></div>
-<div class="tabs" data-tabs=""><p class="tabs__label">Árbol por limitación</p><div class="tabs__list" role="tablist"><button aria-controls="pan-tamano" aria-selected="true" id="tab-tamano" role="tab">Tamaño</button><button aria-controls="pan-forma" aria-selected="false" id="tab-forma" role="tab">Forma 3D</button><button aria-controls="pan-optica" aria-selected="false" id="tab-optica" role="tab">Propiedades ópticas</button><button aria-controls="pan-interna" aria-selected="false" id="tab-interna" role="tab">Acceso interno</button><button aria-controls="pan-fisica" aria-selected="false" id="tab-fisica" role="tab">Propiedades físicas</button></div><div aria-labelledby="tab-tamano" class="tabs__panel" id="pan-tamano" role="tabpanel"><p>El tamaño solo cuenta si el carácter pierde definición a la escala del panel y tiene valor diagnóstico.</p><figure class="plate"><button aria-label="Ampliar Limitación: tamaño" class="plate__mount" data-lightbox="/images/lcdp/lcdp-tamano.svg"><img alt="Diagrama de decisión: Limitación: tamaño" loading="lazy" src="/images/lcdp/lcdp-tamano.svg"/></button><figcaption><span class="pl">Fig. 3.3a</span> Limitación: tamaño. Diagrama de K. Suncion, redibujado.</figcaption></figure></div><div aria-labelledby="tab-forma" class="tabs__panel" hidden="" id="pan-forma" role="tabpanel"><p>Se añade una vista solo si muestra profundidad, relieve u orientación que la vista principal no muestra.</p><figure class="plate"><button aria-label="Ampliar Limitación: forma 3d" class="plate__mount" data-lightbox="/images/lcdp/lcdp-forma-3d.svg"><img alt="Diagrama de decisión: Limitación: forma 3d" loading="lazy" src="/images/lcdp/lcdp-forma-3d.svg"/></button><figcaption><span class="pl">Fig. 3.3b</span> Limitación: forma 3d. Diagrama de K. Suncion, redibujado.</figcaption></figure></div><div aria-labelledby="tab-optica" class="tabs__panel" hidden="" id="pan-optica" role="tabpanel"><p>La información existe en la flor pero no llega a la imagen: se corrige la captura, no el espécimen.</p><figure class="plate"><button aria-label="Ampliar Limitación: propiedades ópticas" class="plate__mount" data-lightbox="/images/lcdp/lcdp-propiedades-opticas.svg"><img alt="Diagrama de decisión: Limitación: propiedades ópticas" loading="lazy" src="/images/lcdp/lcdp-propiedades-opticas.svg"/></button><figcaption><span class="pl">Fig. 3.3c</span> Limitación: propiedades ópticas. Diagrama de K. Suncion, redibujado.</figcaption></figure></div><div aria-labelledby="tab-interna" class="tabs__panel" hidden="" id="pan-interna" role="tabpanel"><p>Antes de disecar o cortar, se prueba siempre una orientación alternativa.</p><figure class="plate"><button aria-label="Ampliar Limitación: acceso interno" class="plate__mount" data-lightbox="/images/lcdp/lcdp-acceso-interno.svg"><img alt="Diagrama de decisión: Limitación: acceso interno" loading="lazy" src="/images/lcdp/lcdp-acceso-interno.svg"/></button><figcaption><span class="pl">Fig. 3.3d</span> Limitación: acceso interno. Diagrama de K. Suncion, redibujado.</figcaption></figure></div><div aria-labelledby="tab-fisica" class="tabs__panel" hidden="" id="pan-fisica" role="tabpanel"><p>Delicadeza, poco espesor, translucidez o deshidratación: importan si cambian la estructura durante la toma.</p><figure class="plate"><button aria-label="Ampliar Limitación: propiedades físicas" class="plate__mount" data-lightbox="/images/lcdp/lcdp-propiedades-fisicas.svg"><img alt="Diagrama de decisión: Limitación: propiedades físicas" loading="lazy" src="/images/lcdp/lcdp-propiedades-fisicas.svg"/></button><figcaption><span class="pl">Fig. 3.3e</span> Limitación: propiedades físicas. Diagrama de K. Suncion, redibujado.</figcaption></figure></div></div>
+<div class="tabs" data-tabs><p class="tabs__label">Árbol por limitación</p><div class="tabs__list" role="tablist"><button role="tab" id="tab-tamano" aria-controls="pan-tamano" aria-selected="true">Tamaño</button><button role="tab" id="tab-forma" aria-controls="pan-forma" aria-selected="false">Forma 3D</button><button role="tab" id="tab-optica" aria-controls="pan-optica" aria-selected="false">Propiedades ópticas</button><button role="tab" id="tab-interna" aria-controls="pan-interna" aria-selected="false">Acceso interno</button><button role="tab" id="tab-fisica" aria-controls="pan-fisica" aria-selected="false">Propiedades físicas</button></div><div class="tabs__panel" role="tabpanel" id="pan-tamano" aria-labelledby="tab-tamano"><p>El tamaño solo cuenta si el carácter pierde definición a la escala del panel y tiene valor diagnóstico.</p><figure class="plate"><button class="plate__mount" data-lightbox="/images/lcdp/lcdp-tamano.svg" aria-label="Ampliar Limitación: tamaño"><img src="/images/lcdp/lcdp-tamano.svg" alt="Diagrama de decisión: Limitación: tamaño" loading="lazy"></button><figcaption><span class="pl">Fig. 3.3a</span> Limitación: tamaño. Diagrama de K. Suncion, redibujado.</figcaption></figure></div><div class="tabs__panel" role="tabpanel" id="pan-forma" aria-labelledby="tab-forma" hidden><p>Se añade una vista solo si muestra profundidad, relieve u orientación que la vista principal no muestra.</p><figure class="plate"><button class="plate__mount" data-lightbox="/images/lcdp/lcdp-forma-3d.svg" aria-label="Ampliar Limitación: forma 3d"><img src="/images/lcdp/lcdp-forma-3d.svg" alt="Diagrama de decisión: Limitación: forma 3d" loading="lazy"></button><figcaption><span class="pl">Fig. 3.3b</span> Limitación: forma 3d. Diagrama de K. Suncion, redibujado.</figcaption></figure></div><div class="tabs__panel" role="tabpanel" id="pan-optica" aria-labelledby="tab-optica" hidden><p>La información existe en la flor pero no llega a la imagen: se corrige la captura, no el espécimen.</p><figure class="plate"><button class="plate__mount" data-lightbox="/images/lcdp/lcdp-propiedades-opticas.svg" aria-label="Ampliar Limitación: propiedades ópticas"><img src="/images/lcdp/lcdp-propiedades-opticas.svg" alt="Diagrama de decisión: Limitación: propiedades ópticas" loading="lazy"></button><figcaption><span class="pl">Fig. 3.3c</span> Limitación: propiedades ópticas. Diagrama de K. Suncion, redibujado.</figcaption></figure></div><div class="tabs__panel" role="tabpanel" id="pan-interna" aria-labelledby="tab-interna" hidden><p>Antes de disecar o cortar, se prueba siempre una orientación alternativa.</p><figure class="plate"><button class="plate__mount" data-lightbox="/images/lcdp/lcdp-acceso-interno.svg" aria-label="Ampliar Limitación: acceso interno"><img src="/images/lcdp/lcdp-acceso-interno.svg" alt="Diagrama de decisión: Limitación: acceso interno" loading="lazy"></button><figcaption><span class="pl">Fig. 3.3d</span> Limitación: acceso interno. Diagrama de K. Suncion, redibujado.</figcaption></figure></div><div class="tabs__panel" role="tabpanel" id="pan-fisica" aria-labelledby="tab-fisica" hidden><p>Delicadeza, poco espesor, translucidez o deshidratación: importan si cambian la estructura durante la toma.</p><figure class="plate"><button class="plate__mount" data-lightbox="/images/lcdp/lcdp-propiedades-fisicas.svg" aria-label="Ampliar Limitación: propiedades físicas"><img src="/images/lcdp/lcdp-propiedades-fisicas.svg" alt="Diagrama de decisión: Limitación: propiedades físicas" loading="lazy"></button><figcaption><span class="pl">Fig. 3.3e</span> Limitación: propiedades físicas. Diagrama de K. Suncion, redibujado.</figcaption></figure></div></div>
 <p>Dos reglas evitan los errores más frecuentes. Primera: una limitación solo cuenta si afecta a un carácter diagnóstico. Segunda: antes de intervenir el espécimen (disecar o cortar) se prueba siempre una orientación alternativa.</p>
+
 <h3>3.4 Matriz maestra</h3>
 <p>Relaciona cada limitación con la estrategia, el recurso concreto y la sección del manual donde se describe el procedimiento.</p>
-<div aria-label="Filtrar por limitación" class="chips" data-filter="matriz" role="group"><button aria-pressed="true" data-g="all">Todas</button><button aria-pressed="false" data-g="T">Tamaño</button><button aria-pressed="false" data-g="3D">Forma 3D</button><button aria-pressed="false" data-g="O">Ópticas</button><button aria-pressed="false" data-g="I">Interna</button><button aria-pressed="false" data-g="F">Físicas</button></div><div class="tbl" id="matriz"><table>
+<div class="chips" data-filter="matriz" role="group" aria-label="Filtrar por limitación"><button aria-pressed="true" data-g="all">Todas</button><button aria-pressed="false" data-g="T">Tamaño</button><button aria-pressed="false" data-g="3D">Forma 3D</button><button aria-pressed="false" data-g="O">Ópticas</button><button aria-pressed="false" data-g="I">Interna</button><button aria-pressed="false" data-g="F">Físicas</button></div><div class="tbl" id="matriz"><table>
 <tr><th>Limitación</th><th>Qué se pierde</th><th>Estrategia</th><th>Recurso</th><th>Ver</th></tr>
 <tr data-g="T"><td>Tamaño</td><td>Detalle y definición</td><td>Detalle o ampliación</td><td>Macro a mayor aumento, estereomicroscopio</td><td>4.1, 4.2</td></tr>
-<tr class="alt" data-g="T"><td>Tamaño extremo</td><td>Microestructura</td><td>Fotomicrografía</td><td>Microscopio con cámara, apilado, unión de campos</td><td>5.3</td></tr>
+<tr data-g="T" class="alt"><td>Tamaño extremo</td><td>Microestructura</td><td>Fotomicrografía</td><td>Microscopio con cámara, apilado, unión de campos</td><td>5.3</td></tr>
 <tr data-g="3D"><td>Forma 3D</td><td>Volumen y profundidad</td><td>Vista complementaria</td><td>Vistas lateral, posterior, tres cuartos</td><td>2.1, 4.5</td></tr>
-<tr class="alt" data-g="3D"><td>Forma 3D compleja</td><td>Relaciones espaciales que ninguna vista resuelve</td><td>Modelo tridimensional</td><td>Flujo 3D</td><td>Parte VI</td></tr>
+<tr data-g="3D" class="alt"><td>Forma 3D compleja</td><td>Relaciones espaciales que ninguna vista resuelve</td><td>Modelo tridimensional</td><td>Flujo 3D</td><td>Parte VI</td></tr>
 <tr data-g="3D"><td>Orientación</td><td>Disposición de las piezas</td><td>Vista complementaria</td><td>Vista de relación labelo-columna; flor in situ</td><td>2.1</td></tr>
-<tr class="alt" data-g="O"><td>Relieve u ornamentación</td><td>Textura superficial</td><td>Mejora del registro o detalle</td><td>Iluminación rasante o dirigida</td><td>4.3</td></tr>
+<tr data-g="O" class="alt"><td>Relieve u ornamentación</td><td>Textura superficial</td><td>Mejora del registro o detalle</td><td>Iluminación rasante o dirigida</td><td>4.3</td></tr>
 <tr data-g="O"><td>Brillo y reflejos</td><td>Detalle bajo el reflejo</td><td>Mejora del registro</td><td>Difusión, polarización cruzada</td><td>4.3</td></tr>
-<tr class="alt" data-g="O"><td>Piezas blancas o color</td><td>Altas luces, fidelidad cromática</td><td>Mejora del registro</td><td>Exposición a la derecha controlada, carta de color, balance de blancos</td><td>4.4, 5.1</td></tr>
+<tr data-g="O" class="alt"><td>Piezas blancas o color</td><td>Altas luces, fidelidad cromática</td><td>Mejora del registro</td><td>Exposición a la derecha controlada, carta de color, balance de blancos</td><td>4.4, 5.1</td></tr>
 <tr data-g="O"><td>Profundidad de campo</td><td>Nitidez entre planos</td><td>Mejora del registro</td><td>Apilado de enfoque</td><td>5.2</td></tr>
-<tr class="alt" data-g="I"><td>Información interna</td><td>Cavidades y estructuras ocultas</td><td>Representación interna</td><td>Disección, sección, corte</td><td>4.6</td></tr>
+<tr data-g="I" class="alt"><td>Información interna</td><td>Cavidades y estructuras ocultas</td><td>Representación interna</td><td>Disección, sección, corte</td><td>4.6</td></tr>
 <tr data-g="F"><td>Translucidez</td><td>Límites y venación</td><td>Mejora del registro</td><td>Luz transmitida</td><td>4.3</td></tr>
-<tr class="alt" data-g="F"><td>Fragilidad o deshidratación</td><td>Forma original</td><td>Representación adaptada</td><td>Captura temprana, cámara húmeda, orden de disección</td><td>4.5, 4.6</td></tr>
+<tr data-g="F" class="alt"><td>Fragilidad o deshidratación</td><td>Forma original</td><td>Representación adaptada</td><td>Captura temprana, cámara húmeda, orden de disección</td><td>4.5, 4.6</td></tr>
 <tr data-g="*"><td>Varias a la vez</td><td>Más de un tipo</td><td>Combinación</td><td>Según cada fila aplicable</td><td>3.5</td></tr>
-</table></div><figure class="plate"><button aria-label="Ampliar Selección de la estrategia de representación" class="plate__mount" data-lightbox="/images/lcdp/lcdp-seleccion-estrategia.svg"><img alt="Diagrama de decisión: Selección de la estrategia de representación" loading="lazy" src="/images/lcdp/lcdp-seleccion-estrategia.svg"/></button><figcaption><span class="pl">Fig. 3.4</span> Selección de la estrategia de representación. Diagrama de K. Suncion, redibujado.</figcaption></figure>
+</table></div><figure class="plate"><button class="plate__mount" data-lightbox="/images/lcdp/lcdp-seleccion-estrategia.svg" aria-label="Ampliar Selección de la estrategia de representación"><img src="/images/lcdp/lcdp-seleccion-estrategia.svg" alt="Diagrama de decisión: Selección de la estrategia de representación" loading="lazy"></button><figcaption><span class="pl">Fig. 3.4</span> Selección de la estrategia de representación. Diagrama de K. Suncion, redibujado.</figcaption></figure>
+
 <h3>3.5 Árbol de decisiones integrado</h3>
 <p>Versión en texto del árbol. Se recorre una vez por cada carácter diagnóstico que no se aprecia en la representación base.</p>
 <div class="tbl"><table>
@@ -341,20 +362,27 @@ p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .95rem/1.6 var(-
 <tr><td>6</td><td>¿La estructura cambia durante la preparación o la toma?</td><td>Sí: captura temprana, control de humedad, luz transmitida. No: listo.</td></tr>
 <tr class="alt"><td>7</td><td>¿Se activó más de una respuesta?</td><td>Combinar, comprobando que cada panel nuevo aporta información que los demás no dan.</td></tr>
 </table></div>
-<div aria-live="polite" class="wizard" id="wizard"><div class="wizard__head"><span class="eyebrow">Árbol interactivo</span><button class="wizard__reset" type="button">Empezar de nuevo</button></div><ol class="wizard__path"></ol><div class="wizard__card"></div></div><p class="caption"><b>Figura 3.5.</b> El árbol de la tabla anterior, paso a paso. Responde para un carácter concreto; cada resultado indica la sección donde se describe la técnica.</p>
+<div class="wizard" id="wizard" aria-live="polite"><div class="wizard__head"><span class="eyebrow">Árbol interactivo</span><button class="wizard__reset" type="button">Empezar de nuevo</button></div><ol class="wizard__path"></ol><div class="wizard__card"></div></div><p class="caption"><b>Figura 3.5.</b> El árbol de la tabla anterior, paso a paso. Responde para un carácter concreto; cada resultado indica la sección donde se describe la técnica.</p>
+
 <h3>3.6 Hoja de diagnóstico</h3>
 <p>La versión imprimible de 3.1 a 3.5, para usar en la mesa de trabajo, está en el Anexo A.</p>
+
 <aside class="box">
 <p class="eyebrow"><i>Lepanthes</i> en esta parte</p>
-<p>Recorrido rápido del árbol para una flor típica de <i>Lepanthes</i>:<br/>
-· <b>Tamaño:</b> sí. Labelo y columna exigen estereomicroscopio o fotomicrografía.<br/>
-· <b>Forma 3D:</b> sí. El labelo bilaminado envuelve la columna; ninguna vista única muestra la relación.<br/>
-· <b>Acceso interno:</b> sí. La columna y el apéndice del labelo quedan parcialmente ocultos; se requiere disección.<br/>
-· <b>Propiedades físicas:</b> sí. Las piezas se deshidratan y deforman en poco tiempo tras el corte.<br/>
+<p>Recorrido rápido del árbol para una flor típica de <i>Lepanthes</i>:<br>
+· <b>Tamaño:</b> sí. Labelo y columna exigen estereomicroscopio o fotomicrografía.<br>
+· <b>Forma 3D:</b> sí. El labelo bilaminado envuelve la columna; ninguna vista única muestra la relación.<br>
+· <b>Acceso interno:</b> sí. La columna y el apéndice del labelo quedan parcialmente ocultos; se requiere disección.<br>
+· <b>Propiedades físicas:</b> sí. Las piezas se deshidratan y deforman en poco tiempo tras el corte.<br>
 Es el caso en que se combinan todas las estrategias, lo que justifica la Parte VII.</p>
 </aside>
-<div aria-hidden="true" class="star"><svg height="22" viewbox="0 0 24 24" width="22"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect height="14" width="14" x="5" y="5"></rect><rect height="14" transform="rotate(45 12 12)" width="14" x="5" y="5"></rect></g></svg></div>
+
+
+
+<div class="star" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/></g></svg></div>
+<p class="eyebrow">Parte IV</p>
 <h2 id="equipo-y-montaje">Equipo y montaje</h2>
+
 <h3>4.1 Configuraciones por escala</h3>
 <div class="tbl"><table>
 <tr><th>Escenario</th><th>Equipo del caso de estudio</th><th>Uso en la lámina</th></tr>
@@ -366,24 +394,33 @@ Es el caso en que se combinan todas las estrategias, lo que justifica la Parte V
 <p>En Lankester el equipo básico es una cámara réflex con un objetivo macro de 105 mm o similar sobre un trípode alto y estable. Para objetos grandes puede usarse un escáner, y para glándulas, polen o semillas, una cámara montada en un microscopio o estereoscopio, con apilado de enfoque (CIJBL-UCR, 2024).</p>
 <p>Caso de estudio: cámara OM System OM-1 Mark II con objetivo Laowa 60 mm 2x macro y adaptador Canon–OM, lo que da algo más de 2x, sobre un carril de enfoque de construcción propia.</p>
 <p>Hay que registrar el paso real del carril. En el caso de estudio el paso estimado por el operador (0,4 a 0,6 mm por fotograma) no coincidió con el que se dedujo del ajuste entre vistas (entre 0,12 y 0,24 mm), y forzar el valor estimado multiplicaba el error entre 10 y 20 veces. Para fijar la escala, se fotografía un micrómetro o una barra de escala con el mismo aumento.</p>
+
 <h3>4.3 Iluminación</h3>
 <p>El flash es muy recomendable: evita exposiciones largas y reduce el efecto del movimiento. Se usa con difusor, para que la luz no llegue directa, y con una superficie blanca que la refleje (CIJBL-UCR, 2024).</p>
 <p>Caso de estudio: montaje cenital con dos flashes Godox MF12. Cada flash lleva un minisoftbox de EVA negro con un panel de polipropileno blanco translúcido de 5 × 7 cm situado 2–3 cm por delante de la ventana del flash, sujeto con velcro y sin pegar nada al equipo.</p>
 <ul><li><b>Posición.</b> Los dos flashes en lados opuestos, a 25–45° sobre el plano de la platina, con los paneles a 3–5 cm de la flor y fuera del encuadre.</li><li><b>Potencia de partida.</b> En manual, flash principal a 1/32 y relleno a 1/64, ajustando según el histograma del RAW.</li><li><b>Prueba en vacío.</b> Fotografiar primero la platina sin muestra; si aparecen manchas claras rectangulares, mover o inclinar los flashes hasta sacarlas del encuadre.</li><li><b>Dos tomas complementarias.</b> Una con luz suave para el color y los patrones celulares, y otra rasante desde un solo lado para realzar papilas y relieve.</li><li><b>Destellos.</b> Los puntos blancos en la cutícula suelen ser reflejos especulares, no daño del tejido: si el brillo cambia al mover el flash, es un reflejo.</li></ul>
 <h3>4.4 Fondos y control de color</h3>
 <p>El fondo es negro, plano y parejo, con el menor reflejo y relieve posibles. En Lankester los que mejor resultado dan son equipos Apple antiguos, como un iPhone o un iPad, usados como fondo. Otros fondos negros sirven si se alejan del objeto, de modo que queden desenfocados y fuera de la luz. Un fondo limpio reduce mucho el tiempo de edición (CIJBL-UCR, 2024).</p>
+
 <p>Caso de estudio: la flor se apoya sobre un vidrio de soldador oscuro colocado sobre una base negra mate. El vidrio puede verse verdoso y actuar como espejo, de modo que la base negra debajo es imprescindible; se limpian huellas y polvo entre muestras.</p>
 <h3>4.5 Preparación y montaje del espécimen</h3>
 <p>Si se prevé un modelo 3D, el montaje debe permitir girar la flor sin desmontarla. En el caso de estudio la flor se volvió a montar entre vistas, así que cada vista tiene una pose independiente y solo pudo registrarse con puntos anatómicos; cualquier movimiento de sépalos, pétalos o láminas del labelo entre montajes se mezcla con el error de registro. Si el soporte no gira, se incluye en cada vista una referencia rígida pequeña, como la cabeza de un alfiler.</p>
+
 <p>Antes de fotografiar se limpian las dos caras de la platina, se coloca un testigo de escala y la etiqueta de la muestra queda fuera del encuadre final. El tejido se mantiene fresco y se reduce al mínimo el tiempo bajo los flashes.</p>
 <h3>4.6 Disección</h3>
 <p>Práctica de Lankester (CIJBL-UCR, 2024): el hábito y la flor se fotografían antes de disecar. Para el perianto, cada pieza se desprende entera y se coloca plana, con el sépalo dorsal arriba al centro y el labelo abajo; un sinsépalo se muestra como una unidad y el labelo puede ir a un lado. Las piezas cóncavas o revolutas se aplanan estirándolas sobre papel con un peso encima durante unos minutos; si se romperían, se toman varias vistas en lugar de extenderlas, y en casos extremos, como el labelo de <i>Mormodes</i>, el tejido puede hervirse. Si la columna y el labelo están fusionados (<i>Epidendrum</i>, <i>Vanilla</i>), se separan con cuidado por la línea de fusión. El polinario se retira entero de la antera; si no es posible, se fotografía dentro de ella.</p>
+
 <aside class="box">
 <p class="eyebrow"><i>Lepanthes</i> en esta parte</p>
 <p><i>Lepanthes</i> sp. nov. se fotografió a algo más de 2x, con la flor fresca y conservando en el encuadre pedicelo, ovario, bráctea y un botón vecino. El equipo está en 4.1 a 4.3.</p>
 </aside>
-<div aria-hidden="true" class="star"><svg height="22" viewbox="0 0 24 24" width="22"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect height="14" width="14" x="5" y="5"></rect><rect height="14" transform="rotate(45 12 12)" width="14" x="5" y="5"></rect></g></svg></div>
+
+
+
+<div class="star" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/></g></svg></div>
+<p class="eyebrow">Parte V</p>
 <h2 id="captura-y-procesamiento">Captura y procesamiento</h2>
+
 <h3>5.1 Parámetros por tipo de toma</h3>
 <p>Valores de partida del protocolo del proyecto «El Oro del Cofre» para la flor completa y las piezas al estudio macro. Se ajustan con el histograma del RAW; la profundidad de campo se completa con apilado, no cerrando el diafragma.</p>
 <div class="tbl"><table>
@@ -401,8 +438,10 @@ Es el caso en que se combinan todas las estrategias, lo que justifica la Parte V
 <p>Software del caso de estudio: Helicon Focus 8.3.11, método C. De cada pila se guarda la imagen fusionada limpia, que sirve de textura y de referencia de píxeles para esa vista.</p>
 <p>Si habrá modelo 3D, se exportan además las capas alineadas (PNG RGBA, una por fotograma, de unos 5066 × 3840 px). El canal alfa marca la región enfocada que eligió Helicon. Toda la geometría 3D se construye a partir de estas capas, no del OBJ del visor 3D de Helicon, que en el caso de estudio era un mapa de alturas de 256 × 256 con la profundidad invertida y la textura volteada y con marca de agua.</p>
 <p>Helicon imprime su marca de agua en la última capa de cada pila, en color y en alfa, así que esa capa se excluye. Conviene comprobar también la dirección de la pila: en el caso de estudio las capas exportadas iban de lejos a cerca, al revés del orden de disparo. En una superposición, la pieza que tapa a otra debe tener el índice de fotograma más cercano a la lente.</p>
+
 <h3>5.3 Fotomicrografía</h3>
 <p>Verma y Saxena (2025) describen un flujo aplicable a estructuras que exigen microscopio: una cámara réflex montada en un microscopio trinocular con objetivos plan acromáticos de 4x, 10x y 20x, disparo con cable para evitar vibraciones y flash con difusor. El paso de enfoque se calcula a partir de la profundidad de campo de cada objetivo: entre 1 y 2 µm con 20x, y entre 5 y 10 µm con 4x y 10x. Cuando la estructura no cabe en un solo campo, se toman campos solapados, se apila cada uno y después se unen en un mosaico.</p>
+
 <h3>5.4 Edición: qué se permite y qué no</h3>
 <div class="tbl"><table>
 <tr><th>Permitido</th><th>No permitido</th></tr>
@@ -414,15 +453,17 @@ Es el caso en que se combinan todas las estrategias, lo que justifica la Parte V
 <tr class="alt"><td>Corregir artefactos de apilado usando las capas originales</td><td>Componer piezas de flores distintas sin declararlo</td></tr>
 <tr><td>Completar piezas dañadas o elementos que faltan en la imagen, siempre que se hayan visto en ese mismo individuo, para acercarlo a la condición típica de la especie (CIJBL-UCR, 2024)</td><td>Ajustar colores o exposición más allá de lo que se observa en la naturaleza</td></tr>
 </table></div>
+
 <h3>5.5 Ensamblaje de la lámina y exportación</h3>
 <p>Así se ensamblan hoy las láminas en Lankester, en Adobe Photoshop (CIJBL-UCR, 2020, 2024). Una LCDP es más que un conjunto de fotografías: sigue una lógica visual que empieza en la toma y debe dar un resultado armonioso e informativo.</p>
-<p>1. <b>Archivo.</b> Se crea un archivo con el formato de 2.2 y se trabaja como PSD, con cada elemento en una capa propia.<br/>
-2. <b>Originales.</b> Cada fotografía se revela antes desde el RAW (NEF, DNG o similar), ajustando brillo, contraste y temperatura de color. Cada elemento se fotografía junto a una referencia de medida que después se sustituye por la barra de escala.<br/>
-3. <b>Disposición.</b> Se sigue el orden de lectura, de izquierda a derecha y de arriba abajo. La flor, el elemento más importante, va en la esquina superior izquierda; el hábito cierra la lámina en la esquina inferior derecha (superior derecha si la planta es péndula), y el perianto disecado suele ir en la parte inferior. Los demás elementos ocupan el espacio libre, según lo que permita cada ejemplar. Las láminas deben poder compararse entre especies: los mismos elementos, fotografiados de la misma manera y en posiciones equivalentes.<br/>
-4. <b>Orientación.</b> Se respeta la orientación natural (plantas péndulas, flores no resupinadas), cada elemento queda recto en vertical u horizontal y todos miran hacia el interior de la lámina.<br/>
-5. <b>Tamaños.</b> Lo que en la realidad es pequeño no debe superar a lo que es grande: la antera y el polinario se amplían, pero nunca por encima del hábito o de la flor, y el hábito, aunque reducido, sigue siendo uno de los elementos dominantes.<br/>
-6. <b>Espacio.</b> La lámina debe quedar llena, sin huecos grandes. Se pueden superponer elementos con una sombra si no se pierde información.<br/>
+<p>1. <b>Archivo.</b> Se crea un archivo con el formato de 2.2 y se trabaja como PSD, con cada elemento en una capa propia.<br>
+2. <b>Originales.</b> Cada fotografía se revela antes desde el RAW (NEF, DNG o similar), ajustando brillo, contraste y temperatura de color. Cada elemento se fotografía junto a una referencia de medida que después se sustituye por la barra de escala.<br>
+3. <b>Disposición.</b> Se sigue el orden de lectura, de izquierda a derecha y de arriba abajo. La flor, el elemento más importante, va en la esquina superior izquierda; el hábito cierra la lámina en la esquina inferior derecha (superior derecha si la planta es péndula), y el perianto disecado suele ir en la parte inferior. Los demás elementos ocupan el espacio libre, según lo que permita cada ejemplar. Las láminas deben poder compararse entre especies: los mismos elementos, fotografiados de la misma manera y en posiciones equivalentes.<br>
+4. <b>Orientación.</b> Se respeta la orientación natural (plantas péndulas, flores no resupinadas), cada elemento queda recto en vertical u horizontal y todos miran hacia el interior de la lámina.<br>
+5. <b>Tamaños.</b> Lo que en la realidad es pequeño no debe superar a lo que es grande: la antera y el polinario se amplían, pero nunca por encima del hábito o de la flor, y el hábito, aunque reducido, sigue siendo uno de los elementos dominantes.<br>
+6. <b>Espacio.</b> La lámina debe quedar llena, sin huecos grandes. Se pueden superponer elementos con una sombra si no se pierde información.<br>
 7. <b>Escalas y letras.</b> Se colocan según 2.2 y 2.3, cerca de su elemento y alineadas entre sí.</p>
+
 <h3>5.6 Archivo y nomenclatura de ficheros</h3>
 <p>Se guardan los RAW originales, las secuencias completas de cada pila y los TIFF o JPEG finales, sin sustituir ni borrar los originales. Cada secuencia lleva: identificador del espécimen, taxón provisional, estructura, vista, aumento, objetivo, ajuste de los flashes, escala, fecha y autor. La escala se calibra con una foto de un micrómetro en el mismo plano y la misma configuración, y se anota cualquier cambio de aumento.</p>
 <p>Nomenclatura: <code>AAAA-MM-DD_Taxón_ID_Estructura_Vista_Stack##_v01</code>. En los archivos que se comparten o publican no se incluyen coordenadas exactas.</p>
@@ -430,11 +471,17 @@ Es el caso en que se combinan todas las estrategias, lo que justifica la Parte V
 <p class="eyebrow"><i>Lepanthes</i> en esta parte</p>
 <p>Tres pilas de la misma flor: lateral (33 fotogramas), ventral (61) y frontal (23), fusionadas en Helicon Focus 8.3.11 con el método C y exportadas también como capas alineadas para el modelo 3D.</p>
 </aside>
-<div aria-hidden="true" class="star"><svg height="22" viewbox="0 0 24 24" width="22"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect height="14" width="14" x="5" y="5"></rect><rect height="14" transform="rotate(45 12 12)" width="14" x="5" y="5"></rect></g></svg></div>
+
+
+
+<div class="star" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/></g></svg></div>
+<p class="eyebrow">Parte VI</p>
 <h2 id="documentacion-tridimensional">Documentación tridimensional</h2>
-<p>Esta parte resume el método de reconstrucción tridimensional desarrollado con <i>Lepanthes</i> sp. nov. entre noviembre y diciembre de 2026. El modelo vigente es v13. El método completo, con todos sus parámetros, comprobaciones y enfoques descartados, está en la página <a href="/lepanthes-3d"><i>Lepanthes</i> en 3D</a>.</p>
+<p>Esta parte resume el método de reconstrucción tridimensional desarrollado con <i>Lepanthes</i> sp. nov. entre noviembre y diciembre de 2026. El modelo vigente es v13. El método completo, con todos sus parámetros, comprobaciones y enfoques descartados, está en la página <a href="/lepanthes-3d.html"><i>Lepanthes</i> en 3D</a>.</p>
+
 <h3>6.1 Cuándo se justifica el 3D</h3>
 <p>Un modelo tridimensional responde a la limitación de forma 3D cuando las vistas complementarias no resuelven la relación espacial entre piezas, o cuando el número de vistas necesarias haría la lámina ilegible. Como cualquier panel, se justifica por la información que añade y no por la técnica.</p>
+
 <h3>6.2 Flujo <i>Lepanthes</i> 3D</h3>
 <p>El objetivo es un modelo sólido, completo y métrico de una flor de pocos milímetros, construido a partir de tres pilas de enfoque tomadas desde tres ángulos. El cambio decisivo de la versión v13 fue sustituir la profundidad de enfoque por los contornos vistos desde cámaras calibradas como fuente de la forma: la profundidad de enfoque había dejado el ápice del sépalo dorsal 0,27 mm demasiado bajo. El orden de trabajo es fijo: geometría, después detalle de superficie y por último color.</p>
 <div class="tbl"><table>
@@ -448,9 +495,9 @@ Es el caso en que se combinan todas las estrategias, lo que justifica la Parte V
 <tr><td>7. Control</td><td>Render desde las tres cámaras junto a las fotos, ajuste de cada órgano a su contorno y comprobación de que todos los sólidos están cerrados</td></tr>
 </table></div>
 <h3>6.3 Control de calidad</h3>
-<p>Cada versión se renderiza desde las mismas tres cámaras que las fotografías y se compara con ellas y con la versión anterior (Fig. 6.1). Se mide el solape entre cada órgano y su contorno corregido y la distancia del contorno a la silueta del modelo. Frente a v12d, la mediana de las doce distancias medianas baja de 40 a 15 µm y el solape medio sube del 72 al 82 %; la distancia mejora en 11 de las 12 comparaciones y es igual en una. La tabla completa está en <a href="/lepanthes-3d#control"><i>Lepanthes</i> en 3D</a>.</p>
-<figure class="plate"><button aria-label="Ampliar la figura 6.1" class="plate__mount" data-lightbox="/images/lepanthes-3d/v13-comparison.jpg"><img alt="Fotografías lateral, ventral y frontal junto a los modelos v12d y v13 vistos desde las mismas cámaras" decoding="async" height="1440" loading="lazy" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lepanthes-3d-v13-comparison-860.webp" srcset="/images/w/lepanthes-3d-v13-comparison-480.webp 480w, /images/w/lepanthes-3d-v13-comparison-860.webp 860w, /images/w/lepanthes-3d-v13-comparison-1400.webp 1400w" width="1600"/></button><figcaption><span class="pl">Fig. 6.1</span> Las mismas tres cámaras en cada fila: fotografía, modelo v12d (noviembre) y modelo v13 (diciembre), con la misma luz.</figcaption></figure>
-<div class="m3d" data-m3d=""><model-viewer alt="Modelo tridimensional de Lepanthes sp. nov., versión v13, con color" camera-controls="" camera-orbit="-30deg 40deg 110%" camera-target="0m 0m 0m" exposure="1" interaction-prompt="none" shadow-intensity="0" src="/models/lepanthes-sp-nov-v13.glb" tone-mapping="aces" touch-action="pan-y"><button class="m3d__load" type="button">Ver el modelo 3D <span>3,5 MB</span></button></model-viewer><div aria-label="Vistas del modelo" class="m3d__bar" role="group"><button data-orbit="90deg 90deg auto" type="button">Lateral</button><button data-orbit="0deg 0deg auto" type="button">Frontal</button><button data-orbit="0deg 90deg auto" type="button">Ventral</button><button data-orbit="-30deg 40deg 110%" type="button">Oblicua</button></div></div>
+<p>Cada versión se renderiza desde las mismas tres cámaras que las fotografías y se compara con ellas y con la versión anterior (Fig. 6.1). Se mide el solape entre cada órgano y su contorno corregido y la distancia del contorno a la silueta del modelo. Frente a v12d, la mediana de las doce distancias medianas baja de 40 a 15 µm y el solape medio sube del 72 al 82 %; la distancia mejora en 11 de las 12 comparaciones y es igual en una. La tabla completa está en <a href="/lepanthes-3d.html#control"><i>Lepanthes</i> en 3D</a>.</p>
+<figure class="plate"><button class="plate__mount" data-lightbox="/images/lepanthes-3d/v13-comparison.jpg" aria-label="Ampliar la figura 6.1"><img src="/images/lepanthes-3d/v13-comparison.jpg" alt="Fotografías lateral, ventral y frontal junto a los modelos v12d y v13 vistos desde las mismas cámaras" loading="lazy"></button><figcaption><span class="pl">Fig. 6.1</span> Las mismas tres cámaras en cada fila: fotografía, modelo v12d (noviembre) y modelo v13 (diciembre), con la misma luz.</figcaption></figure>
+<div class="m3d" data-m3d><model-viewer src="/models/lepanthes-sp-nov-v13.glb" camera-controls touch-action="pan-y" interaction-prompt="none" exposure="1" shadow-intensity="0" tone-mapping="aces" camera-target="0m 0m 0m" camera-orbit="-30deg 40deg 110%" alt="Modelo tridimensional de Lepanthes sp. nov., versión v13, con color"><button type="button" class="m3d__load">Ver el modelo 3D <span>3,5 MB</span></button></model-viewer><div class="m3d__bar" role="group" aria-label="Vistas del modelo"><button type="button" data-orbit="90deg 90deg auto">Lateral</button><button type="button" data-orbit="0deg 0deg auto">Frontal</button><button type="button" data-orbit="0deg 90deg auto">Ventral</button><button type="button" data-orbit="-30deg 40deg 110%">Oblicua</button></div></div>
 <p class="caption"><b>Figura 6.2.</b> Modelo v13 de <i>Lepanthes</i> sp. nov., con el color de las fotografías. Arrastra para girarlo y usa la rueda o dos dedos para acercarte. La escala es provisional (6.5).</p>
 <h3>6.4 Integración del 3D en la LCDP</h3>
 <p>Salidas del modelo vigente (v13): modelo ligero (605 162 triángulos, con las células de los sépalos como mapa de normales) y modelo completo (2 136 778 triángulos, con las células como geometría), en glTF 2.0, en milímetros y con un objeto por órgano. Se abren en Blender con Archivo › Importar › glTF 2.0 y se ven en vista de material. En la lámina, el modelo puede entrar como renders desde las mismas cámaras que las fotografías, junto a ellas, más una vista oblicua, rotulados con la versión del modelo. Para la web se publica una copia comprimida del modelo ligero (3,5 MB): la de la Figura 6.2 y la de la página de <i>Lepanthes</i>.</p>
@@ -459,14 +506,20 @@ Es el caso en que se combinan todas las estrategias, lo que justifica la Parte V
 <p><b>Remontaje.</b> La flor se volvió a montar entre vistas. Cualquier cambio de forma entre montajes queda absorbido en el error de alineación y no se ha medido por separado. Las recomendaciones para evitarlo están en 4.2 y 4.5.</p>
 <p><b>Partes inferidas.</b> Solo el 18 % de la cara inferior de los sépalos aparece en alguna foto, y la columna entre las láminas y la parte trasera de la capucha no se ven; su forma y su color son inferidos. La altura de las células de los sépalos necesita microscopía electrónica o una foto de canto.</p>
 <p><b>Ajuste.</b> La lámina lejana sigue siendo el peor ajuste en la vista ventral (52 µm), y los ápices de sépalos y láminas quedan más romos que en las fotos. El modelo representa una sola flor.</p>
+
 <aside class="box">
 <p class="eyebrow"><i>Lepanthes</i> en esta parte</p>
 <p>El modelo muestra lo que ninguna vista aislada resuelve: el labelo como una sola estructura continua, con dos láminas en forma de barra separadas de la columna salvo en la base, y su posición respecto a pétalos y columna.</p>
 </aside>
-<div aria-hidden="true" class="star"><svg height="22" viewbox="0 0 24 24" width="22"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect height="14" width="14" x="5" y="5"></rect><rect height="14" transform="rotate(45 12 12)" width="14" x="5" y="5"></rect></g></svg></div>
+
+
+
+<div class="star" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/></g></svg></div>
+<p class="eyebrow">Casos</p>
 <h2 id="casos-de-estudio">Casos de estudio: cuatro LCDP</h2>
-<p>Cuatro especímenes reales documentados por Katheryn Suncion, ordenados de menor a mayor complejidad. Cada uno recorre el mismo proceso: observar, diagnosticar, decidir, representar e integrar. Juntos cubren las situaciones principales del manual: una representación base suficiente, una flor con arquitectura tridimensional, una flor con retos ópticos y una flor diminuta con varias limitaciones a la vez.</p><div class="tabs cases" data-tabs=""><div class="tabs__list" role="tablist"><button aria-controls="cpan-prosthechea-neglecta" aria-selected="true" id="ctab-prosthechea-neglecta" role="tab"><i>Prosthechea neglecta</i></button><button aria-controls="cpan-stanhopea-confusa" aria-selected="false" id="ctab-stanhopea-confusa" role="tab"><i>Stanhopea confusa</i></button><button aria-controls="cpan-lycaste-leucantha" aria-selected="false" id="ctab-lycaste-leucantha" role="tab"><i>Lycaste leucantha</i></button><button aria-controls="cpan-ornithocephalus" aria-selected="false" id="ctab-ornithocephalus" role="tab"><i>Ornithocephalus sp.</i></button></div><div aria-labelledby="ctab-prosthechea-neglecta" class="tabs__panel case" id="cpan-prosthechea-neglecta" role="tabpanel"><figure class="plate case__plate"><button aria-label="Ampliar la lámina de Prosthechea neglecta" class="plate__mount" data-lightbox="/images/lcdp/lcdp-prosthechea-neglecta-full.jpg"><img alt="LCDP de Prosthechea neglecta" decoding="async" height="2071" loading="lazy" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lcdp-lcdp-prosthechea-neglecta-1600-860.webp" srcset="/images/w/lcdp-lcdp-prosthechea-neglecta-1600-480.webp 480w, /images/w/lcdp-lcdp-prosthechea-neglecta-1600-860.webp 860w, /images/w/lcdp-lcdp-prosthechea-neglecta-1600-1400.webp 1400w" width="1600"/></button><figcaption><span class="pl">Pl. I</span> <i>Prosthechea neglecta</i> · LCDP de K. Suncion</figcaption></figure><div class="case__card"><p class="case__eyebrow">Caso I · Representación esencial</p><h3><i>Prosthechea neglecta</i></h3><div class="case__lvl"><span class="case__k">Complejidad</span><span class="meter"><span class="on"></span><span class=""></span><span class=""></span><span class=""></span></span><b>Bajo</b></div><dl><dt>Desafío</dt><dd>Representación estándar de una LCDP.</dd><dt>Criterios activados</dt><dd>Estado del espécimen · arquitectura floral · valor diagnóstico</dd><dt>Estrategias</dt><dd>Representación base únicamente</dd></dl><p class="case__k">Ruta en el árbol</p><ol class="route"><li>Representación base</li><li>Información suficiente</li><li>Sin estrategias complementarias</li></ol><p class="case__note">Se añadieron dos ampliaciones por la distribución de la lámina, no por necesidad documental.</p><figure class="case__obs"><img alt="Prosthechea neglecta, ejemplar observado" decoding="async" height="446" loading="lazy" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lcdp-obs-prosthechea-neglecta-297.webp" srcset="/images/w/lcdp-obs-prosthechea-neglecta-297.webp 297w" width="297"/><figcaption>Ejemplar observado</figcaption></figure></div></div><div aria-labelledby="ctab-stanhopea-confusa" class="tabs__panel case" hidden="" id="cpan-stanhopea-confusa" role="tabpanel"><figure class="plate case__plate"><button aria-label="Ampliar la lámina de Stanhopea confusa" class="plate__mount" data-lightbox="/images/lcdp/lcdp-stanhopea-confusa-full.jpg"><img alt="LCDP de Stanhopea confusa" decoding="async" height="2071" loading="lazy" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lcdp-lcdp-stanhopea-confusa-1600-860.webp" srcset="/images/w/lcdp-lcdp-stanhopea-confusa-1600-480.webp 480w, /images/w/lcdp-lcdp-stanhopea-confusa-1600-860.webp 860w, /images/w/lcdp-lcdp-stanhopea-confusa-1600-1400.webp 1400w" width="1600"/></button><figcaption><span class="pl">Pl. II</span> <i>Stanhopea confusa</i> · LCDP de K. Suncion</figcaption></figure><div class="case__card"><p class="case__eyebrow">Caso II · Arquitectura floral</p><h3><i>Stanhopea confusa</i></h3><div class="case__lvl"><span class="case__k">Complejidad</span><span class="meter"><span class="on"></span><span class="on"></span><span class="on"></span><span class=""></span></span><b>Alto</b></div><dl><dt>Desafío</dt><dd>Tridimensionalidad e información oculta en el labelo.</dd><dt>Criterios activados</dt><dd>Arquitectura floral · complejidad estructural · acceso a la información</dd><dt>Estrategias</dt><dd>Vistas complementarias (lateral, frontal y tres cuartos) y sección transversal</dd></dl><p class="case__k">Ruta en el árbol</p><ol class="route"><li>Representación base insuficiente</li><li>Tridimensionalidad → vistas complementarias</li><li>Información oculta → sección transversal</li></ol><p class="case__note">La cavidad del labelo no se aprecia desde fuera: el corte revela cavidades y glándulas.</p><figure class="case__obs"><img alt="Stanhopea confusa, ejemplar observado" decoding="async" height="384" loading="lazy" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lcdp-obs-stanhopea-confusa-575.webp" srcset="/images/w/lcdp-obs-stanhopea-confusa-480.webp 480w, /images/w/lcdp-obs-stanhopea-confusa-575.webp 575w" width="575"/><figcaption>Ejemplar observado</figcaption></figure></div></div><div aria-labelledby="ctab-lycaste-leucantha" class="tabs__panel case" hidden="" id="cpan-lycaste-leucantha" role="tabpanel"><figure class="plate case__plate"><button aria-label="Ampliar la lámina de Lycaste leucantha" class="plate__mount" data-lightbox="/images/lcdp/lcdp-lycaste-leucantha-full.jpg"><img alt="LCDP de Lycaste leucantha" decoding="async" height="2071" loading="lazy" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lcdp-lcdp-lycaste-leucantha-1600-860.webp" srcset="/images/w/lcdp-lcdp-lycaste-leucantha-1600-480.webp 480w, /images/w/lcdp-lcdp-lycaste-leucantha-1600-860.webp 860w, /images/w/lcdp-lcdp-lycaste-leucantha-1600-1400.webp 1400w" width="1600"/></button><figcaption><span class="pl">Pl. III</span> <i>Lycaste leucantha</i> · LCDP de K. Suncion</figcaption></figure><div class="case__card"><p class="case__eyebrow">Caso III · Flores blancas</p><h3><i>Lycaste leucantha</i></h3><div class="case__lvl"><span class="case__k">Complejidad</span><span class="meter"><span class="on"></span><span class="on"></span><span class=""></span><span class=""></span></span><b>Intermedio</b></div><dl><dt>Desafío</dt><dd>Propiedades ópticas de una flor blanca.</dd><dt>Criterios activados</dt><dd>Complejidad estructural · propiedades ópticas</dd><dt>Estrategias</dt><dd>Iluminación difusa, control de exposición y balance de blancos</dd></dl><p class="case__k">Ruta en el árbol</p><ol class="route"><li>Representación base: morfología visible</li><li>Propiedades ópticas: blancos, reflejos, textura</li><li>Control de captura</li></ol><p class="case__note">La información es visible, pero puede perderse por la iluminación: hay que conservar textura, volumen y blanco.</p><figure class="case__obs"><img alt="Lycaste leucantha, ejemplar observado" decoding="async" height="551" loading="lazy" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lcdp-obs-lycaste-leucantha-367.webp" srcset="/images/w/lcdp-obs-lycaste-leucantha-367.webp 367w" width="367"/><figcaption>Ejemplar observado</figcaption></figure></div></div><div aria-labelledby="ctab-ornithocephalus" class="tabs__panel case" hidden="" id="cpan-ornithocephalus" role="tabpanel"><figure class="plate case__plate"><button aria-label="Ampliar la lámina de Ornithocephalus sp." class="plate__mount" data-lightbox="/images/lcdp/lcdp-ornithocephalus-full.jpg"><img alt="LCDP de Ornithocephalus sp." decoding="async" height="2071" loading="lazy" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lcdp-lcdp-ornithocephalus-1600-860.webp" srcset="/images/w/lcdp-lcdp-ornithocephalus-1600-480.webp 480w, /images/w/lcdp-lcdp-ornithocephalus-1600-860.webp 860w, /images/w/lcdp-lcdp-ornithocephalus-1600-1400.webp 1400w" width="1600"/></button><figcaption><span class="pl">Pl. IV</span> <i>Ornithocephalus sp.</i> · LCDP de K. Suncion</figcaption></figure><div class="case__card"><p class="case__eyebrow">Caso IV · Múltiples retos documentales</p><h3><i>Ornithocephalus sp.</i></h3><div class="case__lvl"><span class="case__k">Complejidad</span><span class="meter"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></span><b>Muy alto</b></div><dl><dt>Desafío</dt><dd>Tamaño reducido, tridimensionalidad y tejidos muy delicados.</dd><dt>Criterios activados</dt><dd>Arquitectura floral · complejidad estructural · accesibilidad · valor diagnóstico</dd><dt>Estrategias</dt><dd>Macro, apilado de enfoque, vistas complementarias y control de iluminación</dd></dl><p class="case__k">Ruta en el árbol</p><ol class="route"><li>Representación base insuficiente</li><li>Tamaño → macro y detalle</li><li>3D → vistas lateral y tres cuartos</li><li>Tejidos delgados → control de luz</li><li>Profundidad → apilado</li></ol><p class="case__note">El caso más cercano a <i>Lepanthes</i>: varias limitaciones a la vez, resueltas en una sola LCDP.</p><figure class="case__obs"><img alt="Ornithocephalus sp., ejemplar observado" decoding="async" height="469" loading="lazy" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lcdp-obs-ornithocephalus-564.webp" srcset="/images/w/lcdp-obs-ornithocephalus-480.webp 480w, /images/w/lcdp-obs-ornithocephalus-564.webp 564w" width="564"/><figcaption>Ejemplar observado</figcaption></figure></div></div></div>
-<div aria-hidden="true" class="star"><svg height="22" viewbox="0 0 24 24" width="22"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect height="14" width="14" x="5" y="5"></rect><rect height="14" transform="rotate(45 12 12)" width="14" x="5" y="5"></rect></g></svg></div>
+<p>Cuatro especímenes reales documentados por Katheryn Suncion, ordenados de menor a mayor complejidad. Cada uno recorre el mismo proceso: observar, diagnosticar, decidir, representar e integrar. Juntos cubren las situaciones principales del manual: una representación base suficiente, una flor con arquitectura tridimensional, una flor con retos ópticos y una flor diminuta con varias limitaciones a la vez.</p><div class="tabs cases" data-tabs><div class="tabs__list" role="tablist"><button role="tab" id="ctab-prosthechea-neglecta" aria-controls="cpan-prosthechea-neglecta" aria-selected="true"><i>Prosthechea neglecta</i></button><button role="tab" id="ctab-stanhopea-confusa" aria-controls="cpan-stanhopea-confusa" aria-selected="false"><i>Stanhopea confusa</i></button><button role="tab" id="ctab-lycaste-leucantha" aria-controls="cpan-lycaste-leucantha" aria-selected="false"><i>Lycaste leucantha</i></button><button role="tab" id="ctab-ornithocephalus" aria-controls="cpan-ornithocephalus" aria-selected="false"><i>Ornithocephalus sp.</i></button></div><div class="tabs__panel case" role="tabpanel" id="cpan-prosthechea-neglecta" aria-labelledby="ctab-prosthechea-neglecta"><figure class="plate case__plate"><button class="plate__mount" data-lightbox="/images/lcdp/lcdp-prosthechea-neglecta-full.jpg" aria-label="Ampliar la lámina de Prosthechea neglecta"><img src="/images/lcdp/lcdp-prosthechea-neglecta-1600.jpg" alt="LCDP de Prosthechea neglecta" loading="lazy"></button><figcaption><span class="pl">Pl. I</span> <i>Prosthechea neglecta</i> · LCDP de K. Suncion</figcaption></figure><div class="case__card"><p class="case__eyebrow">Caso I · Representación esencial</p><h3><i>Prosthechea neglecta</i></h3><div class="case__lvl"><span class="case__k">Complejidad</span><span class="meter"><span class="on"></span><span class=""></span><span class=""></span><span class=""></span></span><b>Bajo</b></div><dl><dt>Desafío</dt><dd>Representación estándar de una LCDP.</dd><dt>Criterios activados</dt><dd>Estado del espécimen · arquitectura floral · valor diagnóstico</dd><dt>Estrategias</dt><dd>Representación base únicamente</dd></dl><p class="case__k">Ruta en el árbol</p><ol class="route"><li>Representación base</li><li>Información suficiente</li><li>Sin estrategias complementarias</li></ol><p class="case__note">Se añadieron dos ampliaciones por la distribución de la lámina, no por necesidad documental.</p><figure class="case__obs"><img src="/images/lcdp/obs-prosthechea-neglecta.jpg" alt="Prosthechea neglecta, ejemplar observado" loading="lazy"><figcaption>Ejemplar observado</figcaption></figure></div></div><div class="tabs__panel case" role="tabpanel" id="cpan-stanhopea-confusa" aria-labelledby="ctab-stanhopea-confusa" hidden><figure class="plate case__plate"><button class="plate__mount" data-lightbox="/images/lcdp/lcdp-stanhopea-confusa-full.jpg" aria-label="Ampliar la lámina de Stanhopea confusa"><img src="/images/lcdp/lcdp-stanhopea-confusa-1600.jpg" alt="LCDP de Stanhopea confusa" loading="lazy"></button><figcaption><span class="pl">Pl. II</span> <i>Stanhopea confusa</i> · LCDP de K. Suncion</figcaption></figure><div class="case__card"><p class="case__eyebrow">Caso II · Arquitectura floral</p><h3><i>Stanhopea confusa</i></h3><div class="case__lvl"><span class="case__k">Complejidad</span><span class="meter"><span class="on"></span><span class="on"></span><span class="on"></span><span class=""></span></span><b>Alto</b></div><dl><dt>Desafío</dt><dd>Tridimensionalidad e información oculta en el labelo.</dd><dt>Criterios activados</dt><dd>Arquitectura floral · complejidad estructural · acceso a la información</dd><dt>Estrategias</dt><dd>Vistas complementarias (lateral, frontal y tres cuartos) y sección transversal</dd></dl><p class="case__k">Ruta en el árbol</p><ol class="route"><li>Representación base insuficiente</li><li>Tridimensionalidad → vistas complementarias</li><li>Información oculta → sección transversal</li></ol><p class="case__note">La cavidad del labelo no se aprecia desde fuera: el corte revela cavidades y glándulas.</p><figure class="case__obs"><img src="/images/lcdp/obs-stanhopea-confusa.jpg" alt="Stanhopea confusa, ejemplar observado" loading="lazy"><figcaption>Ejemplar observado</figcaption></figure></div></div><div class="tabs__panel case" role="tabpanel" id="cpan-lycaste-leucantha" aria-labelledby="ctab-lycaste-leucantha" hidden><figure class="plate case__plate"><button class="plate__mount" data-lightbox="/images/lcdp/lcdp-lycaste-leucantha-full.jpg" aria-label="Ampliar la lámina de Lycaste leucantha"><img src="/images/lcdp/lcdp-lycaste-leucantha-1600.jpg" alt="LCDP de Lycaste leucantha" loading="lazy"></button><figcaption><span class="pl">Pl. III</span> <i>Lycaste leucantha</i> · LCDP de K. Suncion</figcaption></figure><div class="case__card"><p class="case__eyebrow">Caso III · Flores blancas</p><h3><i>Lycaste leucantha</i></h3><div class="case__lvl"><span class="case__k">Complejidad</span><span class="meter"><span class="on"></span><span class="on"></span><span class=""></span><span class=""></span></span><b>Intermedio</b></div><dl><dt>Desafío</dt><dd>Propiedades ópticas de una flor blanca.</dd><dt>Criterios activados</dt><dd>Complejidad estructural · propiedades ópticas</dd><dt>Estrategias</dt><dd>Iluminación difusa, control de exposición y balance de blancos</dd></dl><p class="case__k">Ruta en el árbol</p><ol class="route"><li>Representación base: morfología visible</li><li>Propiedades ópticas: blancos, reflejos, textura</li><li>Control de captura</li></ol><p class="case__note">La información es visible, pero puede perderse por la iluminación: hay que conservar textura, volumen y blanco.</p><figure class="case__obs"><img src="/images/lcdp/obs-lycaste-leucantha.jpg" alt="Lycaste leucantha, ejemplar observado" loading="lazy"><figcaption>Ejemplar observado</figcaption></figure></div></div><div class="tabs__panel case" role="tabpanel" id="cpan-ornithocephalus" aria-labelledby="ctab-ornithocephalus" hidden><figure class="plate case__plate"><button class="plate__mount" data-lightbox="/images/lcdp/lcdp-ornithocephalus-full.jpg" aria-label="Ampliar la lámina de Ornithocephalus sp."><img src="/images/lcdp/lcdp-ornithocephalus-1600.jpg" alt="LCDP de Ornithocephalus sp." loading="lazy"></button><figcaption><span class="pl">Pl. IV</span> <i>Ornithocephalus sp.</i> · LCDP de K. Suncion</figcaption></figure><div class="case__card"><p class="case__eyebrow">Caso IV · Múltiples retos documentales</p><h3><i>Ornithocephalus sp.</i></h3><div class="case__lvl"><span class="case__k">Complejidad</span><span class="meter"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></span><b>Muy alto</b></div><dl><dt>Desafío</dt><dd>Tamaño reducido, tridimensionalidad y tejidos muy delicados.</dd><dt>Criterios activados</dt><dd>Arquitectura floral · complejidad estructural · accesibilidad · valor diagnóstico</dd><dt>Estrategias</dt><dd>Macro, apilado de enfoque, vistas complementarias y control de iluminación</dd></dl><p class="case__k">Ruta en el árbol</p><ol class="route"><li>Representación base insuficiente</li><li>Tamaño → macro y detalle</li><li>3D → vistas lateral y tres cuartos</li><li>Tejidos delgados → control de luz</li><li>Profundidad → apilado</li></ol><p class="case__note">El caso más cercano a <i>Lepanthes</i>: varias limitaciones a la vez, resueltas en una sola LCDP.</p><figure class="case__obs"><img src="/images/lcdp/obs-ornithocephalus.jpg" alt="Ornithocephalus sp., ejemplar observado" loading="lazy"><figcaption>Ejemplar observado</figcaption></figure></div></div></div>
+<div class="star" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><g fill="none" stroke="#9A7420" stroke-width="1.2"><rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/></g></svg></div>
+<p class="eyebrow">Parte VII</p>
 <h2 id="caso-de-estudio-lepanthes">Caso de estudio: <i>Lepanthes</i></h2>
 <h3>7.1 Por qué <i>Lepanthes</i></h3>
 <p>Ejemplo trabajado: <i>Lepanthes</i> sp. nov., proyecto Rufford «El Oro del Cofre», noviembre de 2026. El género reúne las cinco limitaciones de la Parte III: flores de pocos milímetros, pétalos bilobados, un labelo bilaminado que abraza la columna, piezas que se deshidratan pronto tras el corte y papilas superficiales que, a este aumento, dominan la señal de profundidad.</p>
@@ -486,8 +539,9 @@ Es el caso en que se combinan todas las estrategias, lo que justifica la Parte V
 <p>Ejemplar: <i>Lepanthes</i> sp. nov., flor fresca con pedicelo, ovario, bráctea y un botón vecino en el encuadre. La localidad no se publica.</p>
 <ul><li><b>Equipo.</b> OM System OM-1 Mark II con Laowa 60 mm 2x macro y adaptador Canon–OM (algo más de 2x), sobre un carril de enfoque de construcción propia; dos flashes Godox MF12 con difusores (4.1 a 4.4).</li><li><b>Pilas.</b> Lateral (33 fotogramas), ventral (61) y frontal (23), fusionadas en Helicon Focus 8.3.11 con el método C y exportadas también como capas alineadas (5.2).</li><li><b>Montaje.</b> La flor se volvió a montar entre vistas; para un nuevo ejemplar se recomienda un solo soporte giratorio, una barra de escala en cada vista, una cuarta vista desde abajo y anotar el paso del carril (4.5).</li><li><b>Exposición.</b> Valores de partida en 5.1.</li></ul>
 <h3>7.4 Modelo 3D</h3>
-<p>Estado actual: modelo v13 de <i>Lepanthes</i> sp. nov., con cada órgano como un sólido propio, papilas, pelos y células como geometría y el color proyectado desde las fotografías (6.2 y 6.3; Figura 6.2). El método completo está en <a href="/lepanthes-3d"><i>Lepanthes</i> en 3D</a>.</p>
+<p>Estado actual: modelo v13 de <i>Lepanthes</i> sp. nov., con cada órgano como un sólido propio, papilas, pelos y células como geometría y el color proyectado desde las fotografías (6.2 y 6.3; Figura 6.2). El método completo está en <a href="/lepanthes-3d.html"><i>Lepanthes</i> en 3D</a>.</p>
 <h2 id="anexos">Anexos</h2>
+
 <h3>Anexo A. Hoja de diagnóstico</h3>
 <div class="tbl"><table>
 <tr><th>Campo</th><th>Registro</th></tr>
@@ -499,6 +553,7 @@ Es el caso en que se combinan todas las estrategias, lo que justifica la Parte V
 <tr class="alt"><td>Estrategia elegida por carácter</td><td></td></tr>
 <tr><td>Paneles resultantes</td><td></td></tr>
 </table></div>
+
 <h3>Anexo B. Ficha de configuración por panel</h3>
 <div class="tbl"><table>
 <tr><th>Campo</th><th>Valor</th></tr>
@@ -509,6 +564,7 @@ Es el caso en que se combinan todas las estrategias, lo que justifica la Parte V
 <tr><td>Apilado: paso, capas, software</td><td></td></tr>
 <tr class="alt"><td>Edición aplicada</td><td></td></tr>
 </table></div>
+
 <h3>Anexo C. Glosario</h3>
 <dl class="gloss"><dt>Apilado de enfoque</dt><dd>Fusión de una serie de fotografías tomadas a distintos planos de enfoque en una sola imagen nítida de principio a fin.</dd><dt>Aumento</dt><dd>Relación entre el tamaño de la imagen en el sensor y el del objeto. A 2x, 1 mm del objeto ocupa 2 mm del sensor.</dd><dt>Capas alineadas</dt><dd>Fotogramas de una pila ya registrados entre sí por el programa de apilado, con la región enfocada marcada en el canal alfa.</dd><dt>Contorno corregido</dt><dd>Silueta de un órgano dibujada a mano sobre una fotografía (SVG) que sirve de dato para la reconstrucción 3D.</dd><dt>Difracción</dt><dd>Pérdida de nitidez al cerrar mucho el diafragma; limita la apertura útil a altos aumentos.</dd><dt>LCDP</dt><dd><i>Lankester Composite Digital Plate</i>: lámina que reúne en una composición imágenes a distintas escalas, orientaciones y técnicas de un mismo ejemplar.</dd><dt>Luz rasante</dt><dd>Iluminación casi paralela a la superficie que realza relieve, papilas y textura.</dd><dt>Luz transmitida</dt><dd>Iluminación que atraviesa la pieza; muestra límites y venación en piezas translúcidas.</dd><dt>Papila</dt><dd>Célula epidérmica abultada, cónica o lageniforme, frecuente en pétalos y labelo de <i>Lepanthes</i>.</dd><dt>Pérdida de información morfológica</dt><dd>Disminución en la capacidad de una representación para conservar uno o más caracteres presentes en el organismo (1.2).</dd><dt>Polarización cruzada</dt><dd>Uso de filtros polarizadores cruzados en la luz y en el objetivo para eliminar reflejos especulares.</dd><dt>Representación base</dt><dd>Conjunto de paneles canónicos a partir del cual se evalúa si falta información (2.1).</dd><dt>Triangulación</dt><dd>Cálculo de la posición 3D de un punto marcado en dos fotografías con cámaras conocidas; su residuo mide la calidad de las poses.</dd><dt>Vaina lepantiforme</dt><dd>Vaina tubular y acostillada que cubre el tallo (ramicaule), con la boca ensanchada y a menudo ciliada; característica de <i>Lepanthes</i> y géneros afines.</dd></dl>
 <h3>Anexo D. Bibliografía</h3>
@@ -518,13 +574,13 @@ Es el caso en que se combinan todas las estrategias, lo que justifica la Parte V
 <p>Departamento de Investigación, Centro de Investigación Jardín Botánico Lankester (CIJBL), Universidad de Costa Rica (UCR). (2024). <i>Lankester Composite Digital Plate (LCDP)</i>. https://www.researchgate.net/publication/380151671_Lankester_Composite_Digital_Plate_LCDP</p>
 <p>Pridgeon, A. M. (2014). Introduction. En W. L. Stern (Ed.), <i>Anatomy of the monocotyledons, Volume X: Orchidaceae</i>. Oxford University Press. https://doi.org/10.1093/acprof:osobl/9780199689071.003.0001</p>
 <p>Verma, S., y Saxena, A. (2025). Advanced imaging techniques: combining focus stacking and image stitching in biological photomicrography. <i>International Journal for Multidisciplinary Research</i>, 7(1). https://doi.org/10.36948/ijfmr.2025.v07i01.37209</p>
-</div>
-</div>
-<div aria-hidden="true" class="progress"><span></span></div>
-<div class="lightbox" hidden=""><button aria-label="Cerrar" class="lightbox__close">Cerrar</button><img alt=""/></div>
+
+
 </main>
-<footer class="foot on-dark"><div class="wrap"><div class="foot__top"><div class="foot__brand"><p class="foot__name">Orchidarc</p><p>Wild orchids of Mexico through research, conservation action and film. UK registered charity 1208062.</p><p><a class="textlink" href="mailto:andresr@orchidarc.org">andresr@orchidarc.org</a></p></div><nav aria-label="Orchids"><h2>Orchids</h2><ul><li><a href="/herbarium">Species herbarium</a></li><li><a href="/mexican-orchids-at-risk">Orchids at risk</a></li><li><a href="/disappeared-orchids-mexico">Orchids lost from Mexico</a></li><li><a href="/lepanthes">Lepanthes of Mexico</a></li><li><a href="/cypripedium">Golden slippers of Veracruz</a></li><li><a href="/orquidea/">OrquIDea app</a></li></ul></nav><nav aria-label="Work"><h2>Work</h2><ul><li><a href="/research">Research</a></li><li><a href="/reserve">Reserve</a></li><li><a href="/films">Films</a></li><li><a href="/orchids-of-mexico">Orchids of Mexico, the feature</a></li><li><a href="/lcdp-en">Digital plate manual</a></li><li><a href="/gallery">Photo gallery</a></li></ul></nav><nav aria-label="Take part"><h2>Take part</h2><ul><li><a href="/take-action">Donate</a></li><li><a href="/expeditions">April 2027 expedition</a></li><li><a href="/expediciones">Expedición en español</a></li><li><a href="/store">Store</a></li><li><a href="/stories">Stories</a></li></ul></nav><nav aria-label="Orchidarc"><h2>Orchidarc</h2><ul><li><a href="/about">About</a></li><li><a href="/socials">Follow us</a></li><li><a href="/support/">Support</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></nav></div><div class="foot__bottom"><span>© 2024 to 2026 Orchidarc</span><span>Registered in England and Wales, charity no. 1208062</span></div></div></footer>
-<script src="/site.js?v=20261224" defer></script>
+</div>
+<footer class="footer"><div class="wrap"><div class="footer-grid"><div><h2>Orchidarc.</h2><p>UK-registered conservation NGO working to protect the wild orchids of Mexico through research, action and cinema.</p></div><div><h3>Research</h3><ul><li><a href="/research.html">Research overview</a></li><li><a href="/lepanthes.html">Lepanthes</a></li><li><a href="/herbarium.html">Herbarium</a></li></ul></div><div><h3>Contact</h3><ul><li><a href="mailto:andresr@orchidarc.org">andresr@orchidarc.org</a></li><li>Mexico · UK · Japan</li><li>Charity no. 1208062</li></ul></div></div><div class="copy">© Orchidarc 2024–2026 · Texto: K. Suncion y A. Ramos Roldán · Láminas LCDP: K. Suncion</div></div></footer>
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="lightbox" hidden><button class="lightbox__close" aria-label="Cerrar">Cerrar</button><img alt=""></div>
 <script>(function(){
 // progress + scrollspy
 var bar=document.querySelector('.progress span');var links=[].slice.call(document.querySelectorAll('.toc a'));
@@ -592,4 +648,5 @@ document.querySelectorAll('[data-m3d]').forEach(function(box){var mv=box.querySe
  if(go)go.addEventListener('click',start);
  bs.forEach(function(b){b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){mv.cameraOrbit=b.dataset.orbit;bs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')})})})});
 </script>
-</body></html>
+</body>
+</html>

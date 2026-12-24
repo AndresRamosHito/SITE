@@ -3,133 +3,128 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>A Lepanthes Flower in 3D: Reconstruction Method | Orchidarc</title>
-<meta name="description" content="How a Lepanthes orchid flower a few millimetres across is rebuilt in 3D from three focus-stacked photographs: cameras, outlines, papillae, colour and checks.">
+<meta name="description" content="How a Lepanthes flower a few millimetres across is reconstructed in three dimensions from three focus-stacked photographs: cameras, outlines, organs, papillae, colour and quality control. Model v13.">
+<link rel="alternate" hreflang="es" href="https://www.orchidarc.org/lepanthes-3d"><link rel="alternate" hreflang="en" href="https://www.orchidarc.org/lepanthes-3d-en">
 <link rel="canonical" href="https://www.orchidarc.org/lepanthes-3d-en">
-<link rel="alternate" hreflang="es" href="https://www.orchidarc.org/lepanthes-3d">
-<link rel="alternate" hreflang="en" href="https://www.orchidarc.org/lepanthes-3d-en">
-<link rel="alternate" hreflang="x-default" href="https://www.orchidarc.org/lepanthes-3d-en">
-<meta property="og:site_name" content="Orchidarc">
-<meta property="og:type" content="article">
-<meta property="og:title" content="A Lepanthes Flower in 3D: Reconstruction Method | Orchidarc">
-<meta property="og:description" content="How a Lepanthes orchid flower a few millimetres across is rebuilt in 3D from three focus-stacked photographs: cameras, outlines, papillae, colour and checks.">
-<meta property="og:url" content="https://www.orchidarc.org/lepanthes-3d-en">
+<meta property="og:title" content="Lepanthes in 3D · Reconstruction method">
+<meta property="og:description" content="A flower a few millimetres across, rebuilt organ by organ from three focus-stacked photographs.">
 <meta property="og:image" content="https://www.orchidarc.org/images/lepanthes-3d/poster-v13.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0B2C52">
-<link rel="icon" type="image/png" href="/images/favicon.png">
-<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-<link rel="preload" href="/fonts/besley-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/libre-franklin-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/orchidarc.css?v=20261224">
+<meta property="og:type" content="article">
+<title>Lepanthes in 3D · Reconstruction method · Orchidarc</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#FFFFFF;--ink:#0A2240;--forest:#0B2C52;--moss:#46566C;--ochre:#CC0066;--gold:#A9BFD8;--rule:var(--line);--ocre:#46566C}
-*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 var(--body)}
+:root{--paper:#F6F1E7;--ink:#2A0E27;--forest:#1C0619;--moss:#5B4A58;--ochre:#B8005F;--gold:#9A7420;--rule:rgba(42,14,39,.18);--ocre:#8A5A00}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 Assistant,"Segoe UI","Helvetica Neue",sans-serif}
 a{color:inherit}.wrap{max-width:1220px;margin:auto;padding:0 32px}
-.ticker{background:#CC0066;color:#fff;overflow:hidden}.ticker div{display:flex;gap:48px;white-space:nowrap;padding:8px 0;font:500 .95rem var(--body);}
-.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);}.nav-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand img{width:40px;height:40px;object-fit:contain;border-radius:50%}.brand-title{display:block;font:500 1.35rem/1 var(--display)}.brand-sub{display:block;margin-top:3px;font:500 .95rem var(--body);opacity:.58}.links{display:flex;gap:22px;flex-wrap:wrap;font:500 .95rem var(--body);}.links a{text-decoration:none}.links .active{color:var(--ochre);border-bottom:1px solid var(--ochre)}
-.draft{margin:28px auto 0;max-width:1156px;border:1px solid var(--gold);background:#fff;padding:12px 18px;font:600 .95rem/1.45 var(--body);color:var(--moss)}.draft b{color:var(--ochre);font-size:.95rem;margin-right:8px}
+.ticker{background:#E4007C;color:#fff;overflow:hidden}.ticker div{display:flex;gap:48px;white-space:nowrap;padding:8px 0;font:700 .68rem Assistant,"Segoe UI",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.nav{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.96);border-bottom:1px solid rgba(42,14,39,.1);backdrop-filter:blur(10px)}.nav-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand img{width:40px;height:40px;object-fit:contain;border-radius:50%}.brand-title{display:block;font:700 1.35rem/1 Cambria,Georgia,"Times New Roman",serif}.brand-sub{display:block;margin-top:3px;font:700 .62rem Assistant,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.58}.links{display:flex;gap:22px;flex-wrap:wrap;font:700 .72rem Assistant,sans-serif;letter-spacing:.1em;text-transform:uppercase}.links a{text-decoration:none}.links .active{color:var(--ochre);border-bottom:1px solid var(--ochre)}
+.draft{margin:28px auto 0;max-width:1156px;border:1px solid var(--gold);background:#fff;padding:12px 18px;font:600 .9rem/1.45 Assistant,sans-serif;color:var(--moss)}.draft b{color:var(--ochre);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;margin-right:8px}
 .hero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;padding:64px 32px 40px;position:relative}
 .hero .gilt{position:absolute;inset:24px 16px 8px;border:2px solid var(--gold);pointer-events:none}.hero .gilt::after{content:"";position:absolute;inset:6px;border:1px solid var(--gold)}
 .hero>div,.hero>figure{position:relative;z-index:1;padding:24px}
-.eyebrow{display:block;color:var(--ochre);font:500 .95rem var(--body);margin:0 0 14px}
-.hero h1{margin:0;color:var(--forest);font:500 clamp(2.4rem,5vw,4.4rem)/1 var(--display);}.hero h1 em{color:var(--ochre)}
-.lede{max-width:640px;margin:22px 0 0;color:var(--ink);font:italic 400 1.25rem/1.45 var(--display)}.byline{margin-top:20px;color:var(--ink-muted);font:500 .95rem var(--body);}
-.hero figure{margin:0}.mount{background:#fff;border:1px solid var(--gold);padding:12px}.mount img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}.hero figcaption{margin-top:10px;font:italic 400 .95rem var(--display);color:var(--moss)}
+.eyebrow{display:block;color:var(--ochre);font:700 .72rem Assistant,sans-serif;letter-spacing:.18em;text-transform:uppercase;margin:0 0 14px}
+.hero h1{margin:0;color:var(--forest);font:700 clamp(2.4rem,5vw,4.4rem)/1 Cambria,Georgia,"Times New Roman",serif;letter-spacing:-.01em}.hero h1 em{color:var(--ochre)}
+.lede{max-width:640px;margin:22px 0 0;color:rgba(42,14,39,.8);font:italic 1.25rem/1.45 Georgia,Cambria,serif}.byline{margin-top:20px;color:rgba(42,14,39,.6);font:700 .78rem Assistant,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.hero figure{margin:0}.mount{background:#fff;border:1px solid var(--gold);padding:12px}.mount img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}.hero figcaption{margin-top:10px;font:italic .95rem Georgia,serif;color:var(--moss)}
 .layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;padding-top:24px;padding-bottom:96px}
-.toc{position:sticky;top:100px;align-self:start;font:600 .95rem/1.35 var(--body)}.toc h2{font:500 .95rem var(--body);color:var(--ochre);margin:0 0 12px}.toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--gold)}.toc li a{display:block;padding:6px 0 6px 14px;text-decoration:none;color:var(--moss)}.toc li a:hover{color:var(--ochre)}.toc li span{display:inline-block;min-width:28px;font:italic 400 .95rem var(--display);color:var(--ochre)}
+.toc{position:sticky;top:100px;align-self:start;font:600 .9rem/1.35 Assistant,sans-serif}.toc h2{font:700 .72rem Assistant,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--ochre);margin:0 0 12px}.toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--gold)}.toc li a{display:block;padding:6px 0 6px 14px;text-decoration:none;color:var(--moss)}.toc li a:hover{color:var(--ochre)}.toc li span{display:inline-block;min-width:28px;font:italic 700 .9rem Georgia,serif;color:var(--ochre)}
 .article{max-width:860px}
-.article h2{margin:64px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--gold);color:var(--forest);font:500 clamp(1.9rem,3.4vw,2.8rem)/1.05 var(--display);scroll-margin-top:96px}
+.article h2{margin:64px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--gold);color:var(--forest);font:700 clamp(1.9rem,3.4vw,2.8rem)/1.05 Cambria,Georgia,serif;scroll-margin-top:96px}
 .article .eyebrow{margin-top:72px;margin-bottom:-48px}.article>h2:first-child{margin-top:0}
-.article h3{margin:36px 0 10px;color:var(--forest);font:500 1.35rem/1.2 var(--display)}
-.article p{overflow-wrap:anywhere;margin:0 0 14px;color:var(--ink)}.article i{font-family:var(--display)}
+.article h3{margin:36px 0 10px;color:var(--forest);font:700 1.35rem/1.2 Cambria,Georgia,serif}
+.article p{overflow-wrap:anywhere;margin:0 0 14px;color:rgba(42,14,39,.85)}.article i{font-family:Georgia,serif}
 .pending,.article .pending{color:var(--ocre);font-style:italic}.article p.eyebrow{color:var(--ochre)}.lede i{font-style:normal}
 .caption{font-size:.95rem;margin-top:22px!important}
 .tbl{overflow-x:auto;margin:10px 0 22px;background:#fff;border:1px solid var(--gold)}
-table{border-collapse:collapse;width:100%;font-size:.95rem;line-height:1.45}th{background:#E6EDF5;text-align:left;padding:9px 11px;border-bottom:1px solid var(--gold);font-weight:700;vertical-align:bottom}td{padding:9px 11px;border-top:1px solid #E6EDF5;vertical-align:top}tr.alt td{background:#FFFFFF}td+td,th+th{border-left:1px solid #E6EDF5}
-aside.box{margin:28px 0;background:#fff;border-top:6px solid #A9BFD8;padding:20px 24px;}aside.box .eyebrow{margin:0 0 8px!important}aside.box p{font-size:.98rem}
-aside.rule{margin:24px 0;border:1px solid var(--gold);border-top:3px solid var(--ink);background:#fff;padding:18px 22px}aside.rule p{font:500 1.2rem/1.35 var(--display);color:var(--forest)}aside.rule .eyebrow{margin:0 0 6px!important;font:500 .95rem var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.92rem;line-height:1.45}th{background:#ECE3D2;text-align:left;padding:9px 11px;border-bottom:1px solid var(--gold);font-weight:700;vertical-align:bottom}td{padding:9px 11px;border-top:1px solid #E5DAC4;vertical-align:top}tr.alt td{background:#FAF6EE}td+td,th+th{border-left:1px solid #EDE3CF}
+aside.box{margin:28px 0;background:#fff;border-radius:18px;border-top:6px solid #E8D3AE;padding:20px 24px;box-shadow:0 1px 0 rgba(42,14,39,.06)}aside.box .eyebrow{margin:0 0 8px!important}aside.box p{font-size:.98rem}
+aside.rule{margin:24px 0;border:1px solid var(--gold);border-left:4px solid var(--ochre);background:#fff;padding:18px 22px}aside.rule p{font:700 1.2rem/1.35 Cambria,Georgia,serif;color:var(--forest)}aside.rule .eyebrow{margin:0 0 6px!important;font:700 .72rem Assistant,sans-serif}
 .star{display:flex;align-items:center;gap:14px;margin:48px 0;color:var(--gold)}.star::before,.star::after{content:"";flex:1;border-top:1px solid var(--gold)}
-.footer{background:var(--forest);color:var(--paper);padding:56px 0 28px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}.footer h2{margin:0 0 12px;color:#F2B705;font:500 2.4rem/1 var(--display)}.footer h3{margin:0 0 14px;color:#F2B705;font:500 .95rem var(--body);}.footer p,.footer li{color:rgba(255,255,255,0.86)}.footer ul{list-style:none;margin:0;padding:0}.footer li{margin-bottom:9px}.copy{margin-top:42px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.45);font:500 .95rem var(--body);}
+.footer{background:var(--forest);color:var(--paper);padding:56px 0 28px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}.footer h2{margin:0 0 12px;color:#FF5FAE;font:700 2.4rem/1 Cambria,Georgia,serif}.footer h3{margin:0 0 14px;color:#FF5FAE;font:700 .72rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase}.footer p,.footer li{color:rgba(246,241,231,.72)}.footer ul{list-style:none;margin:0;padding:0}.footer li{margin-bottom:9px}.copy{margin-top:42px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);color:rgba(246,241,231,.45);font:700 .68rem Assistant,sans-serif;letter-spacing:.06em;text-transform:uppercase}
 @media(max-width:980px){.layout{grid-template-columns:minmax(0,1fr);gap:24px}.toc{position:static}.hero{grid-template-columns:1fr}.hero figure{max-width:420px}}
 @media(max-width:820px){.nav-inner{align-items:flex-start;flex-direction:column;padding:16px 0}.wrap,.hero{padding-left:20px;padding-right:20px}.footer-grid{grid-template-columns:1fr}.draft{margin-left:20px;margin-right:20px}}
-.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;pointer-events:none}.progress span{display:block;height:100%;width:0;background:#CC0066}
-.toc li a.on{color:var(--ochre);font-weight:700;border-top:3px solid var(--ink);margin-left:-1px}
+/* ---- dynamic components ---- */
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;pointer-events:none}.progress span{display:block;height:100%;width:0;background:#E4007C}
+.toc li a.on{color:var(--ochre);font-weight:700;border-left:2px solid var(--ochre);margin-left:-1px}
 .flow{list-style:none;margin:18px 0 8px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;counter-reset:f}
 .flow li{position:relative}.flow li+li::before{content:"";position:absolute;left:-10px;top:34px;width:10px;border-top:1px solid var(--gold)}
-.flow a{display:flex;flex-direction:column;gap:6px;height:100%;padding:14px 14px 16px;background:#fff;border:1px solid var(--gold);border-top:5px solid #A9BFD8;text-decoration:none;transition:transform .15s,box-shadow .15s}
-.flow a:hover{transform:translateY(-2px);}
-.flow__n{font:italic 400 1.6rem/1 var(--display);color:var(--ochre)}.flow__t{font:500 .98rem/1.25 var(--display);color:var(--forest)}.flow__w{margin-top:auto;font:500 .95rem var(--body);color:var(--moss)}
+.flow a{display:flex;flex-direction:column;gap:6px;height:100%;padding:14px 14px 16px;background:#fff;border:1px solid var(--gold);border-top:5px solid #E8D3AE;border-radius:14px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.flow a:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(42,14,39,.08)}
+.flow__n{font:italic 700 1.6rem/1 Georgia,serif;color:var(--ochre)}.flow__t{font:700 .98rem/1.25 Cambria,Georgia,serif;color:var(--forest)}.flow__w{margin-top:auto;font:700 .66rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--moss)}
 .plates.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
 .plate{margin:22px 0}.plate__mount{display:block;width:100%;padding:14px;background:#fff;border:1px solid var(--gold);cursor:zoom-in;position:relative}
 .plate__mount::before,.plate__mount::after{content:"";position:absolute;width:16px;height:16px;border:2px solid var(--gold)}
 .plate__mount::before{top:5px;left:5px;border-right:0;border-bottom:0}.plate__mount::after{bottom:5px;right:5px;border-left:0;border-top:0}
-.plate img{display:block;width:100%;height:auto}.plate figcaption{margin-top:8px;font:italic 400 .95rem/1.4 var(--display);color:var(--moss)}.plate .pl{font-style:normal;font-weight:700;color:var(--ochre);margin-right:4px}
-.tabs{margin:26px 0;background:#fff;border:1px solid var(--gold);padding:18px 20px 6px}
-.tabs__label{font:500 .95rem var(--body)!important;color:var(--ochre)!important;margin:0 0 10px!important}
+.plate img{display:block;width:100%;height:auto}.plate figcaption{margin-top:8px;font:italic .92rem/1.4 Georgia,serif;color:var(--moss)}.plate .pl{font-style:normal;font-weight:700;color:var(--ochre);margin-right:4px}
+.tabs{margin:26px 0;background:#fff;border:1px solid var(--gold);border-radius:18px;padding:18px 20px 6px}
+.tabs__label{font:700 .72rem Assistant,sans-serif!important;letter-spacing:.18em;text-transform:uppercase;color:var(--ochre)!important;margin:0 0 10px!important}
 .tabs__list{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
-.tabs__list button,.chips button{font:500 .95rem var(--body);padding:7px 14px;border:1px solid var(--gold);background:var(--paper);color:var(--ink);cursor:pointer}
-.tabs__list button[aria-selected=true],.chips button[aria-pressed=true]{background:#CC0066;border-color:#CC0066;color:#fff}
-.tabs__panel .plate{margin:8px 0 14px}.tabs__panel .plate__mount{border-color:#A9BFD8}
+.tabs__list button,.chips button{font:700 .82rem Assistant,sans-serif;padding:7px 14px;border-radius:999px;border:1px solid var(--gold);background:var(--paper);color:var(--ink);cursor:pointer}
+.tabs__list button[aria-selected=true],.chips button[aria-pressed=true]{background:#E4007C;border-color:#E4007C;color:#fff}
+.tabs__panel .plate{margin:8px 0 14px}.tabs__panel .plate__mount{border-color:#E8D3AE}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
-tr[data-g].dim td{opacity:.28}tr[data-g].hit td{background:#E6EDF5}
-.wizard{margin:18px 0 6px;background:#fff;border:1px solid var(--gold);border-top:6px solid #A9BFD8;padding:20px 24px 24px}
+tr[data-g].dim td{opacity:.28}tr[data-g].hit td{background:#FCEFF6}
+.wizard{margin:18px 0 6px;background:#fff;border:1px solid var(--gold);border-radius:18px;border-top:6px solid #E8D3AE;padding:20px 24px 24px}
 .wizard__head{display:flex;justify-content:space-between;align-items:center;gap:12px}.wizard__head .eyebrow{margin:0!important}
-.wizard__reset{font:500 .95rem var(--body);background:none;border:0;color:var(--moss);text-decoration:underline;cursor:pointer}
+.wizard__reset{font:700 .78rem Assistant,sans-serif;background:none;border:0;color:var(--moss);text-decoration:underline;cursor:pointer}
 .wizard__path{list-style:none;margin:12px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.wizard__path li{font:600 .95rem/1.3 var(--body);color:var(--moss);background:var(--paper);border:1px solid #E6EDF5;padding:4px 10px}
+.wizard__path li{font:600 .78rem/1.3 Assistant,sans-serif;color:var(--moss);background:var(--paper);border:1px solid #E5DAC4;border-radius:999px;padding:4px 10px}
 .wizard__path li b{color:var(--ochre)}
-.wizard__q{font:500 1.45rem/1.25 var(--display);color:var(--forest);margin:0 0 6px}.wizard__h{color:var(--moss);font-size:.95rem;margin:0 0 16px}
+.wizard__q{font:700 1.45rem/1.25 Cambria,Georgia,serif;color:var(--forest);margin:0 0 6px}.wizard__h{color:var(--moss);font-size:.95rem;margin:0 0 16px}
 .wizard__opts{display:flex;flex-wrap:wrap;gap:10px}
-.wizard__opts button{font:500 .95rem var(--body);padding:10px 22px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;transition:background .15s}
-.wizard__opts button:hover{background:var(--paper)}.wizard__opts button.go{background:#CC0066;border-color:#CC0066;color:#fff}
-.wizard__res{border-top:3px solid var(--ink);background:#E6EDF5;padding:14px 18px;margin-bottom:14px}
-.wizard__res strong{display:block;font:500 1.25rem/1.25 var(--display);color:var(--forest);margin-bottom:4px}.wizard__res span{color:var(--moss);font-size:.95rem}
-.wizard__res a{color:#1C5A3B;font-weight:700}
+.wizard__opts button{font:700 .95rem Assistant,sans-serif;padding:10px 22px;border-radius:999px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;transition:background .15s}
+.wizard__opts button:hover{background:var(--paper)}.wizard__opts button.go{background:#E4007C;border-color:#E4007C;color:#fff}
+.wizard__res{border-left:4px solid #0B7A70;background:#F1F8F6;padding:14px 18px;border-radius:0 12px 12px 0;margin-bottom:14px}
+.wizard__res strong{display:block;font:700 1.25rem/1.25 Cambria,Georgia,serif;color:var(--forest);margin-bottom:4px}.wizard__res span{color:var(--moss);font-size:.95rem}
+.wizard__res a{color:#006B62;font-weight:700}
 @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.wizard__card>*{animation:rise .25s ease}
-.pipe{margin:14px 0 8px;background:#fff;border:1px solid var(--gold);padding:18px 20px}
-.pipe__stages{display:flex;gap:8px;margin-bottom:10px}.pipe__stages span{border-bottom:2px solid var(--gold);padding-bottom:4px;font:500 .95rem var(--body);color:var(--moss);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pipe{margin:14px 0 8px;background:#fff;border:1px solid var(--gold);border-radius:18px;padding:18px 20px}
+.pipe__stages{display:flex;gap:8px;margin-bottom:10px}.pipe__stages span{border-bottom:2px solid var(--gold);padding-bottom:4px;font:700 .68rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pipe__grid{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
-.pipe__step{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:74px;padding:9px 10px;border:1px solid;background:#fff;font:600 .95rem/1.2 var(--body);color:var(--ink);text-align:left;cursor:pointer;transition:transform .15s}
-.pipe__step span{font:italic 400 1.1rem/1 var(--display)}.pipe__step:hover,.pipe__step.on{transform:translateY(-2px)}
-.pipe__step.ok{border-color:#1C5A3B;background:#E6EDF5}.pipe__step.ok span{color:#1C5A3B}
-.pipe__step.prov{border-color:#F2B705;background:#FFF6D6}.pipe__step.prov span{color:#46566C}
-.pipe__step.plan{border-style:dashed;border-color:#A9BFD8;background:#fff}.pipe__step.plan span{color:var(--moss)}
-.pipe__step.on{}
-.pipe__detail{margin-top:14px;min-height:64px;padding:12px 16px;background:var(--paper);}.pipe__detail b{font:500 1.05rem var(--display);color:var(--forest)}.pipe__detail em{font-style:normal;font:500 .95rem var(--body);color:var(--ochre);margin-left:8px}.pipe__detail p{margin:4px 0 0!important;font-size:.95rem}
-.pipe__legend{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 0!important;font:600 .95rem var(--body)}.pipe__legend span::before{content:"";display:inline-block;width:11px;height:11px;margin-right:6px;vertical-align:-1px;border:1px solid}
-.pipe__legend .ok::before{background:#E6EDF5;border-color:#1C5A3B}.pipe__legend .prov::before{background:#FFF6D6;border-color:#F2B705}.pipe__legend .plan::before{border-style:dashed;border-color:#A9BFD8}
+.pipe__step{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:74px;padding:9px 10px;border-radius:12px;border:1px solid;background:#fff;font:600 .78rem/1.2 Assistant,sans-serif;color:var(--ink);text-align:left;cursor:pointer;transition:transform .15s}
+.pipe__step span{font:italic 700 1.1rem/1 Georgia,serif}.pipe__step:hover,.pipe__step.on{transform:translateY(-2px)}
+.pipe__step.ok{border-color:#0B7A70;background:#F1F8F6}.pipe__step.ok span{color:#006B62}
+.pipe__step.prov{border-color:#C99A2E;background:#FFF7E0}.pipe__step.prov span{color:#8A5A00}
+.pipe__step.plan{border-style:dashed;border-color:#B9AFA0;background:#fff}.pipe__step.plan span{color:var(--moss)}
+.pipe__step.on{box-shadow:0 0 0 2px #E4007C}
+.pipe__detail{margin-top:14px;min-height:64px;padding:12px 16px;background:var(--paper);border-radius:12px}.pipe__detail b{font:700 1.05rem Cambria,Georgia,serif;color:var(--forest)}.pipe__detail em{font-style:normal;font:700 .7rem Assistant,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--ochre);margin-left:8px}.pipe__detail p{margin:4px 0 0!important;font-size:.95rem}
+.pipe__legend{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 0!important;font:600 .78rem Assistant,sans-serif}.pipe__legend span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1px solid}
+.pipe__legend .ok::before{background:#F1F8F6;border-color:#0B7A70}.pipe__legend .prov::before{background:#FFF7E0;border-color:#C99A2E}.pipe__legend .plan::before{border-style:dashed;border-color:#B9AFA0}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
-.tile{background:#fff;border:1px solid var(--gold);border-top:5px solid #A9BFD8;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
-.tile__v{font:500 2rem/1.05 var(--display);color:var(--forest)}.tile__v small{font-size:.95rem;margin-left:4px;color:var(--ochre)}
-.tile__k{font:500 .95rem var(--body);color:var(--moss);margin-top:6px}.tile__d{font-size:.95rem;color:var(--moss)}
-details.more{margin:6px 0 22px}details.more summary{cursor:pointer;font:500 .95rem var(--body);color:var(--ochre);}details.more .tbl{margin-top:10px}
-.lightbox{position:fixed;inset:0;z-index:100;background:rgba(11,44,82,.86);display:flex;align-items:center;justify-content:center;padding:4vh 4vw}
+.tile{background:#fff;border:1px solid var(--gold);border-top:5px solid #E8D3AE;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.tile__v{font:700 2rem/1.05 Cambria,Georgia,serif;color:var(--forest)}.tile__v small{font-size:.95rem;margin-left:4px;color:var(--ochre)}
+.tile__k{font:700 .72rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);margin-top:6px}.tile__d{font-size:.85rem;color:var(--moss)}
+details.more{margin:6px 0 22px}details.more summary{cursor:pointer;font:700 .82rem Assistant,sans-serif;color:var(--ochre);letter-spacing:.04em}details.more .tbl{margin-top:10px}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(28,6,25,.86);display:flex;align-items:center;justify-content:center;padding:4vh 4vw}
 .lightbox[hidden]{display:none}.lightbox img{max-width:100%;max-height:90vh;background:#fff;padding:16px;border:1px solid var(--gold)}
-.lightbox__close{position:absolute;top:18px;right:22px;font:500 .95rem var(--body);color:#fff;background:none;border:1px solid rgba(255,255,255,.5);padding:7px 14px;cursor:pointer}
+.lightbox__close{position:absolute;top:18px;right:22px;font:700 .8rem Assistant,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:none;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:7px 14px;cursor:pointer}
 @media(max-width:980px){.flow{grid-template-columns:1fr 1fr}.flow li+li::before{display:none}.pipe__grid{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:620px){.plates.two,.tiles{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.pipe__grid{grid-template-columns:repeat(2,1fr)}.pipe__stages{display:none}.tile__v{font-size:1.7rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .95rem/1.6 var(--body);color:var(--moss)}p.pipe__stages b{font:500 .95rem var(--body);color:var(--ochre);margin:0 6px 0 14px}p.pipe__stages b:first-child{margin-left:0}
+p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .8rem/1.6 Assistant,sans-serif;color:var(--moss)}p.pipe__stages b{font:700 .68rem Assistant,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ochre);margin:0 6px 0 14px}p.pipe__stages b:first-child{margin-left:0}
 .mount img{aspect-ratio:auto!important;object-fit:contain!important;background:#000}
 .hero .mount{display:block;width:100%;cursor:zoom-in}
-.cases{padding:18px 20px 20px}.cases .tabs__list button i{font-family:var(--display)}
+.cases{padding:18px 20px 20px}.cases .tabs__list button i{font-family:Georgia,serif}
 .case{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:start}
 .case__plate{margin:0}.case__plate img{background:#000}
-.case__eyebrow{font:500 .95rem var(--body)!important;color:var(--ochre)!important;margin:4px 0 2px!important}
+.case__eyebrow{font:700 .7rem Assistant,sans-serif!important;letter-spacing:.16em;text-transform:uppercase;color:var(--ochre)!important;margin:4px 0 2px!important}
 .case h3{margin:0 0 12px!important;font-size:1.7rem!important}
-.case__lvl{display:flex;align-items:center;gap:10px;margin-bottom:14px}.case__lvl b{font:500 .95rem var(--body);color:var(--forest)}
-.case__k{font:500 .95rem var(--body)!important;color:var(--moss)!important;margin:0!important}
-.meter{display:inline-flex;gap:4px}.meter span{width:22px;height:8px;background:#E6EDF5}.meter span.on{background:#CC0066}
-.case dl{margin:0 0 14px;display:grid;grid-template-columns:1fr;gap:2px}.case dt{font:500 .95rem var(--body);color:var(--moss);margin-top:8px}.case dd{margin:0;font-size:.95rem;color:var(--ink)}
+.case__lvl{display:flex;align-items:center;gap:10px;margin-bottom:14px}.case__lvl b{font:700 .85rem Assistant,sans-serif;color:var(--forest)}
+.case__k{font:700 .68rem Assistant,sans-serif!important;letter-spacing:.14em;text-transform:uppercase;color:var(--moss)!important;margin:0!important}
+.meter{display:inline-flex;gap:4px}.meter span{width:22px;height:8px;border-radius:4px;background:#EDE3CF}.meter span.on{background:#E4007C}
+.case dl{margin:0 0 14px;display:grid;grid-template-columns:1fr;gap:2px}.case dt{font:700 .68rem Assistant,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--moss);margin-top:8px}.case dd{margin:0;font-size:.95rem;color:rgba(42,14,39,.86)}
 .route{list-style:none;margin:6px 0 10px;padding:0;display:flex;flex-direction:column;gap:6px}
-.route li{position:relative;padding:7px 12px 7px 30px;background:var(--paper);border:1px solid #E6EDF5;font:600 .95rem/1.3 var(--body)}
+.route li{position:relative;padding:7px 12px 7px 30px;background:var(--paper);border:1px solid #E5DAC4;border-radius:999px;font:600 .85rem/1.3 Assistant,sans-serif}
 .route li::before{content:"";position:absolute;left:12px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--gold)}
-.route li:last-child{background:#E6EDF5;border-color:#CC0066}.route li:last-child::before{background:#CC0066}
-.case__note{font:italic 400 .95rem/1.45 var(--display)!important;color:var(--moss)!important}
-.case__obs{margin:10px 0 0;display:flex;gap:10px;align-items:flex-end}.case__obs img{width:120px;height:120px;object-fit:cover;border:1px solid var(--gold);padding:4px;background:#fff}.case__obs figcaption{font:italic 400 .95rem var(--display);color:var(--moss)}
+.route li:last-child{background:#FCEFF6;border-color:#E4007C}.route li:last-child::before{background:#E4007C}
+.case__note{font:italic .95rem/1.45 Georgia,serif!important;color:var(--moss)!important}
+.case__obs{margin:10px 0 0;display:flex;gap:10px;align-items:flex-end}.case__obs img{width:120px;height:120px;object-fit:cover;border:1px solid var(--gold);padding:4px;background:#fff}.case__obs figcaption{font:italic .82rem Georgia,serif;color:var(--moss)}
 @media(max-width:820px){.case{grid-template-columns:1fr}}
 .tabs__panel[hidden]{display:none!important}
+
+/* readability layer, Nov 2026 */
 .brand-sub{font-size:11px!important;white-space:nowrap}
 .links a{font-size:14px!important}
 .ticker span{font-size:12.5px!important}
@@ -144,42 +139,40 @@ p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .95rem/1.6 var(-
 .plate figcaption,.case__obs figcaption,.caption,figure figcaption{font-size:14.5px!important;line-height:1.5}
 .tile__d,.route li,.case__lvl b,.toc a{font-size:15px!important}
 .article td,.article th{font-size:15px}
-.m3d{position:relative;margin:26px 0 0;aspect-ratio:16/10;background:#0B2C52 url(/images/lepanthes-3d/poster-v13.jpg) center/cover no-repeat;border:1px solid var(--gold);}
+/* ---- 3D model viewer (Fig. 6.6) ---- */
+.m3d{position:relative;margin:26px 0 0;aspect-ratio:16/10;background:#1C0619 url(/images/lepanthes-3d/poster-v13.jpg) center/cover no-repeat;border:1px solid var(--gold);box-shadow:0 0 0 4px #fff,0 0 0 5px var(--gold)}
 .m3d model-viewer{display:block;width:100%;height:100%;background:transparent;--poster-color:transparent}
-.m3d__load{white-space:nowrap;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border:0;background:#CC0066;color:#fff;font:700 15px/1 var(--body);cursor:pointer;}
-.m3d__load span{font-weight:400;opacity:.85;font-size:13px}.m3d__load:hover,.m3d__load:focus-visible{background:#CC0066;outline:2px solid #fff;outline-offset:2px}
+.m3d__load{white-space:nowrap;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border:0;border-radius:999px;background:#E4007C;color:#fff;font:700 15px/1 Assistant,"Segoe UI",sans-serif;letter-spacing:.06em;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.m3d__load span{font-weight:400;opacity:.85;font-size:13px}.m3d__load:hover,.m3d__load:focus-visible{background:#B8005F;outline:2px solid #fff;outline-offset:2px}
 .m3d.is-loading .m3d__load{pointer-events:none;opacity:.7}.m3d.is-loading .m3d__load::after{content:"…"}
 .m3d__bar{position:absolute;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px;opacity:0;pointer-events:none;transition:opacity .3s}
 .m3d.is-on .m3d__bar{opacity:1;pointer-events:auto}
-.m3d__bar button{padding:7px 13px;border:1px solid rgba(227,180,76,.7);background:rgba(11,44,82,.75);color:#FFFFFF;font:700 12.5px/1 var(--body);cursor:pointer}
-.m3d__bar button:hover,.m3d__bar button:focus-visible,.m3d__bar button[aria-pressed=true]{background:#E3B44C;color:#0B2C52;outline:none}
+.m3d__bar button{padding:7px 13px;border:1px solid rgba(226,181,74,.7);border-radius:999px;background:rgba(28,6,25,.75);color:#F6F1E7;font:700 12.5px/1 Assistant,"Segoe UI",sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.m3d__bar button:hover,.m3d__bar button:focus-visible,.m3d__bar button[aria-pressed=true]{background:#E2B54A;color:#1C0619;outline:none}
 .m3d__key{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;margin:14px 0 0!important;padding:0!important}
 .m3d__key li{display:flex;align-items:center;gap:7px;font-size:14px;margin:0!important}.m3d__key i{width:13px;height:13px;border-radius:50%;border:1px solid rgba(0,0,0,.18);display:inline-block}
 @media(max-width:640px){.m3d{aspect-ratio:4/5}.m3d__bar{left:8px;right:8px;bottom:8px}.m3d__bar button{padding:6px 10px;font-size:11.5px}}
 .m3d.is-on{background-image:none}
-.soon{font-style:italic;color:#46566C;margin:0 0 18px}.lang{display:flex;flex:0 0 auto;margin-left:18px;border:1px solid #A9BFD8;overflow:hidden;background:#fff}.lang a{padding:7px 13px;font:700 13px/1 var(--body);color:#0A2240;text-decoration:none}.lang a:hover{color:#CC0066}.lang a[aria-current]{background:#0B2C52;color:#fff}.gloss{margin:0;display:grid;grid-template-columns:minmax(160px,240px) 1fr;gap:10px 22px}.gloss dt{font-weight:700;color:var(--forest)}.gloss dd{margin:0}@media(max-width:640px){.gloss{grid-template-columns:1fr;gap:2px}.gloss dd{margin-bottom:10px}}.article code{font-size:.9em;background:#fff;padding:1px 5px;word-break:break-all}.article h2 .n{color:var(--ochre);font-style:italic;margin-right:.45em}.article p.ref{padding-left:1.6em;text-indent:-1.6em;font-size:.95rem}</style>
-<link rel="stylesheet" href="/orchidarc-pages.css?v=20261224">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Orchidarc", "item": "https://www.orchidarc.org/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://www.orchidarc.org/research"}, {"@type": "ListItem", "position": 3, "name": "Lepanthes in 3D", "item": "https://www.orchidarc.org/lepanthes-3d-en"}]}, {"@type": "NGO", "@id": "https://www.orchidarc.org/#org", "name": "Orchidarc", "url": "https://www.orchidarc.org/", "logo": "https://www.orchidarc.org/images/logo-mark.png"}]}</script>
+.soon{font-style:italic;color:#5B4A58;margin:0 0 18px}.lang{display:flex;flex:0 0 auto;margin-left:18px;border:1px solid #D8CBB0;border-radius:999px;overflow:hidden;background:#fff}.lang a{padding:7px 13px;font:700 13px/1 Assistant,"Segoe UI",sans-serif;letter-spacing:.1em;color:#2A0E27;text-decoration:none}.lang a:hover{color:#B8005F}.lang a[aria-current]{background:#1C0619;color:#fff}.gloss{margin:0;display:grid;grid-template-columns:minmax(160px,240px) 1fr;gap:10px 22px}.gloss dt{font-weight:700;color:var(--forest)}.gloss dd{margin:0}@media(max-width:640px){.gloss{grid-template-columns:1fr;gap:2px}.gloss dd{margin-bottom:10px}}.article code{font-size:.9em;background:#fff;padding:1px 5px;border-radius:4px;word-break:break-all}.article h2 .n{color:var(--ochre);font-style:italic;margin-right:.45em}.article p.ref{padding-left:1.6em;text-indent:-1.6em;font-size:.95rem}</style>
 </head>
 <body>
-<a class="skip" href="#content">Skip to content</a>
-<div class="ticker"><a href="/expeditions"><b>April 2027 orchid expedition, Veracruz and Oaxaca.</b> <span>Two groups of four</span></a></div>
-<header class="nav"><div class="wrap nav__inner"><a class="brand" href="/"><img class="brand__mark" src="/images/logo-mark.png" width="88" height="88" alt=""><span class="brand__text">Orchidarc</span></a><button class="nav__toggle" id="navtoggle" type="button" aria-controls="navlinks" aria-expanded="false">Menu</button><nav class="nav__links" id="navlinks" aria-label="Main"><a href="/herbarium">Species</a><a href="/research" aria-current="true">Research</a><a href="/reserve">Reserve</a><a href="/films">Films</a><a href="/expeditions">Expeditions</a><a href="/stories">Stories</a><a href="/about">About</a><a class="nav__cta" href="/take-action">Donate</a></nav></div></header>
-<main id="content">
-<section class="ph f-prussian on-dark"><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Orchidarc</a></li><li><a href="/research">Research</a></li><li aria-current="page">Lepanthes in 3D</li></ol></nav>
-<div>
-<h1 class="ph__title">A <em class="latin">Lepanthes</em> flower in three dimensions</h1>
-<p class="ph__lede">A method for rebuilding, organ by organ, a flower a few millimetres across from three focus-stacked photographs, with its colour, its papillae and a measure of how well it fits the photos.</p>
+<div class="ticker"><div><span>Methods · Lepanthes in 3D</span><span>Model v13 · December 2026</span><span>Three stacked views</span><span>Rufford project “El Oro del Cofre”</span></div></div>
+<nav class="nav"><div class="wrap nav-inner"><a class="brand" href="/"><img src="/images/logo-mark.png" alt="Orchidarc"><span><span class="brand-title">Orchidarc</span><span class="brand-sub">UK charity · registered 2024</span></span></a><div class="links"><a href="/films.html">Films</a><a href="/herbarium.html">Species</a><a href="/gallery.html">Gallery</a><a class="active" href="/research.html">Research</a><a href="/about.html">About</a><a href="/stories.html">Stories</a></div><div class="lang" role="group" aria-label="Language / Idioma"><a href="/lepanthes-3d.html" lang="es" hreflang="es">ES</a><a href="/lepanthes-3d-en.html" lang="en" hreflang="en" aria-current="page">EN</a></div></div></nav>
+
+<header class="hero wrap"><div class="gilt" aria-hidden="true"></div>
+<div><span class="eyebrow">Methods · December 2026</span>
+<h1>A <em>Lepanthes</em> flower in three dimensions</h1>
+<p class="lede">A method for rebuilding, organ by organ, a flower a few millimetres across from three focus-stacked photographs, with its colour, its papillae and a measure of how well it fits the photos.</p>
 <div class="byline">Andrés Ramos Roldán · Orchidarc · Rufford project “El Oro del Cofre”</div></div>
-<figure><button aria-label="Enlarge the image" class="mount plate__mount" data-lightbox="/images/lepanthes-3d/poster-v13.jpg"><img alt="Colour 3D model of Lepanthes sp. nov., oblique view on a dark background" fetchpriority="high" height="1000" sizes="(max-width:900px) 94vw, 1240px" src="/images/w/lepanthes-3d-poster-v13-1100.webp" srcset="/images/w/lepanthes-3d-poster-v13-640.webp 640w, /images/w/lepanthes-3d-poster-v13-1100.webp 1100w, /images/w/lepanthes-3d-poster-v13-1600.webp 1600w" width="1600"/></button><figcaption><i>Lepanthes</i> sp. nov., model v13, oblique view.</figcaption></figure>
-</div></section>
+<figure><button class="mount plate__mount" data-lightbox="/images/lepanthes-3d/poster-v13.jpg" aria-label="Enlarge the image"><img src="/images/lepanthes-3d/poster-v13.jpg" alt="Colour 3D model of Lepanthes sp. nov., oblique view on a dark background"></button><figcaption><i>Lepanthes</i> sp. nov., model v13, oblique view.</figcaption></figure>
+</header>
 <div class="wrap layout">
-<nav aria-label="Contents" class="toc"><h2>Contents</h2><ol><li><a href="#summary">Summary</a></li><li><a href="#method"><span>1</span>The method in ten steps</a></li><li><a href="#material"><span>2</span>Material and photography</a></li><li><a href="#cameras"><span>3</span>Cameras and scale</a></li><li><a href="#morphology"><span>4</span>Morphological rules</a></li><li><a href="#geometry"><span>5</span>Geometry by organ</a></li><li><a href="#surface"><span>6</span>Surface detail</a></li><li><a href="#colour"><span>7</span>Colour</a></li><li><a href="#quality"><span>8</span>Quality control</a></li><li><a href="#discarded"><span>9</span>What did not work</a></li><li><a href="#limitations"><span>10</span>Limitations</a></li><li><a href="#files"><span>11</span>Versions and files</a></li><li><a href="#references">References</a></li></ol></nav>
-<div class="article">
+<nav class="toc" aria-label="Contents"><h2>Contents</h2><ol><li><a href="#summary">Summary</a></li><li><a href="#method"><span>1</span>The method in ten steps</a></li><li><a href="#material"><span>2</span>Material and photography</a></li><li><a href="#cameras"><span>3</span>Cameras and scale</a></li><li><a href="#morphology"><span>4</span>Morphological rules</a></li><li><a href="#geometry"><span>5</span>Geometry by organ</a></li><li><a href="#surface"><span>6</span>Surface detail</a></li><li><a href="#colour"><span>7</span>Colour</a></li><li><a href="#quality"><span>8</span>Quality control</a></li><li><a href="#discarded"><span>9</span>What did not work</a></li><li><a href="#limitations"><span>10</span>Limitations</a></li><li><a href="#files"><span>11</span>Versions and files</a></li><li><a href="#references">References</a></li></ol></nav>
+<main class="article">
 <h2 id="summary">Summary</h2>
-<p><i>Lepanthes</i> flowers are a few millimetres across, with two-lobed petals and a lip of two laminae that wraps the column. No single photograph shows how these parts fit together in space. This page describes how a three-dimensional model is built of a flower of <i>Lepanthes</i> sp. nov., a species not yet described, from the Rufford project “El Oro del Cofre”, using three focus stacks taken from three angles. The method is part of Part VI of the <a href="/lcdp-en#documentacion-tridimensional">LCDP manual</a>.</p>
+<p><i>Lepanthes</i> flowers are a few millimetres across, with two-lobed petals and a lip of two laminae that wraps the column. No single photograph shows how these parts fit together in space. This page describes how a three-dimensional model is built of a flower of <i>Lepanthes</i> sp. nov., a species not yet described, from the Rufford project “El Oro del Cofre”, using three focus stacks taken from three angles. The method is part of Part VI of the <a href="/lcdp-en.html#documentacion-tridimensional">LCDP manual</a>.</p>
 <p>Each organ is a solid of its own. Its shape comes from that organ’s outlines in the three photographs, seen through calibrated cameras; focus depth only gives the starting point. The papillae are real geometry, placed where they appear in the photos, and the colour is projected from the same images. A model is accepted only after it has been rendered from the three cameras and compared with the photographs.</p>
-<div class="m3d" data-m3d=""><model-viewer alt="Three-dimensional model of Lepanthes sp. nov., version v13, in colour" camera-controls="" camera-orbit="-30deg 40deg 110%" camera-target="0m 0m 0m" exposure="1" interaction-prompt="none" shadow-intensity="0" src="/models/lepanthes-sp-nov-v13.glb" tone-mapping="aces" touch-action="pan-y"><button class="m3d__load" type="button">View the 3D model <span>3.5 MB</span></button></model-viewer><div aria-label="Model views" class="m3d__bar" role="group"><button data-orbit="90deg 90deg auto" type="button">Lateral</button><button data-orbit="0deg 0deg auto" type="button">Frontal</button><button data-orbit="0deg 90deg auto" type="button">Ventral</button><button data-orbit="-30deg 40deg 110%" type="button">Oblique</button></div></div>
+<div class="m3d" data-m3d><model-viewer src="/models/lepanthes-sp-nov-v13.glb" camera-controls touch-action="pan-y" interaction-prompt="none" exposure="1" shadow-intensity="0" tone-mapping="aces" camera-target="0m 0m 0m" camera-orbit="-30deg 40deg 110%" alt="Three-dimensional model of Lepanthes sp. nov., version v13, in colour"><button type="button" class="m3d__load">View the 3D model <span>3.5 MB</span></button></model-viewer><div class="m3d__bar" role="group" aria-label="Model views"><button type="button" data-orbit="90deg 90deg auto">Lateral</button><button type="button" data-orbit="0deg 0deg auto">Frontal</button><button type="button" data-orbit="0deg 90deg auto">Ventral</button><button type="button" data-orbit="-30deg 40deg 110%">Oblique</button></div></div>
 <p class="caption"><b>Figure 1.</b> Model v13 of <i>Lepanthes</i> sp. nov. (light version, 605,162 triangles), in the colours of the photographs. Drag to turn it; scroll or pinch to zoom. The buttons place the camera at the three photographed views. The scale is provisional (section 10).</p>
 <div class="tiles"><div class="tile"><span class="tile__v">15 µm</span><span class="tile__k">Median distance</span><span class="tile__d">from the photographed outline to the model’s silhouette (40 µm in v12d)</span></div><div class="tile"><span class="tile__v">82%</span><span class="tile__k">Mean overlap</span><span class="tile__d">between modelled organ and outline, over twelve comparisons (72% in v12d)</span></div><div class="tile"><span class="tile__v">2–41 µm</span><span class="tile__k">Triangulation</span><span class="tile__d">residual of the landmarks between the frontal and lateral views</span></div></div>
 <h2 id="method"><span class="n">1</span>The method in ten steps</h2>
@@ -262,7 +255,7 @@ p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .95rem/1.6 var(-
 <p>The colour of unobserved faces is inferred.</p>
 <h2 id="quality"><span class="n">8</span>Quality control</h2>
 <p>Before a version is accepted: (1) render from the three cameras beside the photos, plus one oblique view and one from below; (2) fit of each organ to its corrected outline, next to the previous version; (3) every organ closed and every join in contact (in v13 all 11 solids are watertight and the joins reach 25 µm or more into their neighbour); (4) look for what the numbers miss: folds, ridges, bead-like papillae, colour patches. The view from below is compulsory: in v13 it showed a black sepal underside that no photo revealed.</p>
-<figure class="plate"><button aria-label="Enlarge figure 2" class="plate__mount" data-lightbox="/images/lepanthes-3d/v13-comparison.jpg"><img alt="Lateral, ventral and frontal photographs of the flower beside models v12d and v13 seen through the same cameras" decoding="async" height="1440" loading="lazy" sizes="(max-width:900px) 94vw, 660px" src="/images/w/lepanthes-3d-v13-comparison-860.webp" srcset="/images/w/lepanthes-3d-v13-comparison-480.webp 480w, /images/w/lepanthes-3d-v13-comparison-860.webp 860w, /images/w/lepanthes-3d-v13-comparison-1400.webp 1400w" width="1600"/></button><figcaption><span class="pl">Fig. 2</span> The same three cameras in every row: photograph, model v12d (November) and model v13 (December), in the same light.</figcaption></figure>
+<figure class="plate"><button class="plate__mount" data-lightbox="/images/lepanthes-3d/v13-comparison.jpg" aria-label="Enlarge figure 2"><img src="/images/lepanthes-3d/v13-comparison.jpg" alt="Lateral, ventral and frontal photographs of the flower beside models v12d and v13 seen through the same cameras" loading="lazy"></button><figcaption><span class="pl">Fig. 2</span> The same three cameras in every row: photograph, model v12d (November) and model v13 (December), in the same light.</figcaption></figure>
 <p><b>v12d against v13</b>, both seen through the same cameras. Overlap is intersection over union with the corrected outline; distance runs from the outline to the model’s silhouette.</p>
 <div class="tbl"><table>
 <tr><th>Organ</th><th>Photo</th><th>Overlap v12d</th><th>Overlap v13</th><th>Median v12d</th><th>Median v13</th><th>P90 v12d</th><th>P90 v13</th></tr>
@@ -309,17 +302,15 @@ p.pipe__stages{display:block;margin:0 0 12px!important;font:600 .95rem/1.6 var(-
 <p><b>Outputs.</b> Light model (605,162 triangles, sepal cells as a normal map) and full model (2,136,778 triangles, cells as geometry) in glTF 2.0, in millimetres, with one object per organ. Open them in Blender with File › Import › glTF 2.0 and view in Material Preview. Figure 1 is a copy of the light model compressed for the web (3.5 MB, textures at 2048 px).</p>
 <p><b>Reproducing it.</b> The whole process runs as one program from the three photos, the six SVG outlines and the camera poses; it takes about 16 minutes on two processor cores and has been tested from an empty folder. A rebuild is not identical to the last triangle, because sampling and decimation vary. Dependencies: numpy, scipy, OpenCV, scikit-image, shapely, trimesh, Open3D, pymeshlab, xatlas, numba and Blender (bpy). To request the full models or the code, write to <a href="mailto:andresr@orchidarc.org">andresr@orchidarc.org</a>.</p>
 <h2 id="references">References</h2>
-<p class="ref">Blanco, M. A., &amp; Barboza, G. (2005). Pseudocopulatory pollination in <i>Lepanthes</i> (Orchidaceae: Pleurothallidinae) by fungus gnats. <i>Annals of Botany</i>, 95(5), 763–772. https://doi.org/10.1093/aob/mci090</p>
-<p class="ref">Rykaczewski, M., Kapusta, M., Narajczyk, M., Łuszczek, D., Brzezicka, E., &amp; Szlachetko, D. L. (2025). Floral anatomy and ultrastructure of <i>Lepanthes calodictyon</i>, <i>L. saltatrix</i> and <i>L. tentaculata</i> (Orchidaceae). <i>BMC Plant Biology</i>, 25, 1252. https://doi.org/10.1186/s12870-025-07141-1</p>
-<p class="ref">Salazar, G. A., &amp; Soto Arenas, M. A. (1996). El género <i>Lepanthes</i> Sw. en México. <i>Orquídea (Méx.)</i>, n.s. 14, 1–231.</p>
-<p class="ref">Suncion, K., &amp; Ramos Roldán, A. (2026). Digital documentation of Orchidaceae with LCDP. Orchidarc. <a href="/lcdp-en">orchidarc.org/lcdp-en</a></p>
-</div>
-</div>
-<div aria-hidden="true" class="progress"><span></span></div>
-<div class="lightbox" hidden=""><button aria-label="Close" class="lightbox__close">Close</button><img alt=""/></div>
+<p class="ref">Blanco, M. A., & Barboza, G. (2005). Pseudocopulatory pollination in <i>Lepanthes</i> (Orchidaceae: Pleurothallidinae) by fungus gnats. <i>Annals of Botany</i>, 95(5), 763–772. https://doi.org/10.1093/aob/mci090</p>
+<p class="ref">Rykaczewski, M., Kapusta, M., Narajczyk, M., Łuszczek, D., Brzezicka, E., & Szlachetko, D. L. (2025). Floral anatomy and ultrastructure of <i>Lepanthes calodictyon</i>, <i>L. saltatrix</i> and <i>L. tentaculata</i> (Orchidaceae). <i>BMC Plant Biology</i>, 25, 1252. https://doi.org/10.1186/s12870-025-07141-1</p>
+<p class="ref">Salazar, G. A., & Soto Arenas, M. A. (1996). El género <i>Lepanthes</i> Sw. en México. <i>Orquídea (Méx.)</i>, n.s. 14, 1–231.</p>
+<p class="ref">Suncion, K., & Ramos Roldán, A. (2026). Digital documentation of Orchidaceae with LCDP. Orchidarc. <a href="/lcdp-en.html">orchidarc.org/lcdp-en</a></p>
 </main>
-<footer class="foot on-dark"><div class="wrap"><div class="foot__top"><div class="foot__brand"><p class="foot__name">Orchidarc</p><p>Wild orchids of Mexico through research, conservation action and film. UK registered charity 1208062.</p><p><a class="textlink" href="mailto:andresr@orchidarc.org">andresr@orchidarc.org</a></p></div><nav aria-label="Orchids"><h2>Orchids</h2><ul><li><a href="/herbarium">Species herbarium</a></li><li><a href="/mexican-orchids-at-risk">Orchids at risk</a></li><li><a href="/disappeared-orchids-mexico">Orchids lost from Mexico</a></li><li><a href="/lepanthes">Lepanthes of Mexico</a></li><li><a href="/cypripedium">Golden slippers of Veracruz</a></li><li><a href="/orquidea/">OrquIDea app</a></li></ul></nav><nav aria-label="Work"><h2>Work</h2><ul><li><a href="/research">Research</a></li><li><a href="/reserve">Reserve</a></li><li><a href="/films">Films</a></li><li><a href="/orchids-of-mexico">Orchids of Mexico, the feature</a></li><li><a href="/lcdp-en">Digital plate manual</a></li><li><a href="/gallery">Photo gallery</a></li></ul></nav><nav aria-label="Take part"><h2>Take part</h2><ul><li><a href="/take-action">Donate</a></li><li><a href="/expeditions">April 2027 expedition</a></li><li><a href="/expediciones">Expedición en español</a></li><li><a href="/store">Store</a></li><li><a href="/stories">Stories</a></li></ul></nav><nav aria-label="Orchidarc"><h2>Orchidarc</h2><ul><li><a href="/about">About</a></li><li><a href="/socials">Follow us</a></li><li><a href="/support/">Support</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></nav></div><div class="foot__bottom"><span>© 2024 to 2026 Orchidarc</span><span>Registered in England and Wales, charity no. 1208062</span></div></div></footer>
-<script src="/site.js?v=20261224" defer></script>
+</div>
+<footer class="footer"><div class="wrap"><div class="footer-grid"><div><h2>Orchidarc.</h2><p>UK-registered conservation NGO working to protect the wild orchids of Mexico through research, action and cinema.</p></div><div><h3>Research</h3><ul><li><a href="/research.html">Research overview</a></li><li><a href="/lepanthes.html">Lepanthes</a></li><li><a href="/herbarium.html">Herbarium</a></li></ul></div><div><h3>Contact</h3><ul><li><a href="mailto:andresr@orchidarc.org">andresr@orchidarc.org</a></li><li>Mexico · UK · Japan</li><li>Charity no. 1208062</li></ul></div></div><div class="copy">© Orchidarc 2024–2026 · Text and model: A. Ramos Roldán</div></div></footer>
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="lightbox" hidden><button class="lightbox__close" aria-label="Close">Close</button><img alt=""></div>
 <script>(function(){
 // progress + scrollspy
 var bar=document.querySelector('.progress span');var links=[].slice.call(document.querySelectorAll('.toc a'));
@@ -387,4 +378,5 @@ document.querySelectorAll('[data-m3d]').forEach(function(box){var mv=box.querySe
  if(go)go.addEventListener('click',start);
  bs.forEach(function(b){b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){mv.cameraOrbit=b.dataset.orbit;bs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')})})})});
 </script>
-</body></html>
+</body>
+</html>
