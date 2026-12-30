@@ -53,7 +53,7 @@
       Object.keys(viewOf).forEach(function (k) { viewOf[k].setAttribute('aria-pressed', k === view); });
       var some = shown().length; all.setAttribute('aria-pressed', !some);
       ORDER.forEach(function (k) { partOf[k].setAttribute('aria-pressed', !!chosen[k]); partOf[k].disabled = !!scene && !groups[k]; });
-      cut.hidden = !(groups.laminae && (apart > 0 || some && !(chosen.laminae && chosen.lip)) && (!some || chosen.laminae || chosen.lip));
+      cut.hidden = model.cut === false || !(groups.laminae && (apart > 0 || some && !(chosen.laminae && chosen.lip)) && (!some || chosen.laminae || chosen.lip));
     }
     function shown() { return Object.keys(chosen).filter(function (k) { return !scene || groups[k]; }); }
     function text() { var n = model.note || {}; note.textContent = n[lang] || n.en || ''; go.textContent = L.load; go.appendChild(el('span', '', model.mb + ' MB')); box.style.backgroundImage = live ? 'none' : 'url(' + base + model.poster + ')'; }
